@@ -1,0 +1,23 @@
+{
+  "repo": "babybuddy/babybuddy",
+  "files": [
+    "requirements.txt"
+  ],
+  "status": "ok",
+  "head": "1638cfb02e2681c5a0c2f24fdf8d20048fda995a",
+  "declared": 47,
+  "failed": [],
+  "app": [
+    {
+      "path": "src/core/migrations/0015_add_nap_field_for_sleep.py",
+      "line": 8,
+      "col": 18,
+      "severity": "error",
+      "code": "API002",
+      "message": "'models' has no attribute 'Sleep' in Django==5.2.17.",
+      "target": "django.db.models",
+      "source": "for sleep in models.Sleep.objects.all():"
+    }
+  ],
+  "dependencies": []
+}

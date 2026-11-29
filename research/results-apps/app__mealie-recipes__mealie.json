@@ -1,0 +1,2906 @@
+{
+  "repo": "mealie-recipes/mealie",
+  "status": "ok",
+  "head": "f9c4ac8caf7741c115aded0ba8306a99b9b4ab9c",
+  "declared": 44,
+  "failed": [
+    "extruct==0.18.0",
+    "python-ldap==3.4.8",
+    "recipe-scrapers==15.14.0",
+    "odfpy==1.4.1"
+  ],
+  "app": [
+    {
+      "path": "src/dev/code-generation/gen_ts_types.py",
+      "line": 10,
+      "col": 1,
+      "severity": "error",
+      "code": "API001",
+      "message": "package 'pydantic2ts' is not installed in this environment",
+      "target": "",
+      "source": "from pydantic2ts import generate_typescript_defs"
+    },
+    {
+      "path": "src/dev/code-generation/gen_ts_types.py",
+      "line": 11,
+      "col": 1,
+      "severity": "error",
+      "code": "API001",
+      "message": "package 'pydantic2ts' is not installed in this environment",
+      "target": "",
+      "source": "from pydantic2ts.cli.script import extract_pydantic_models"
+    },
+    {
+      "path": "src/dev/code-generation/gen_ts_unit_systems.py",
+      "line": 2,
+      "col": 1,
+      "severity": "error",
+      "code": "API001",
+      "message": "package 'unit_systems' is not installed in this environment",
+      "target": "",
+      "source": "from unit_systems import UnitDimension, UnitSystem, build_table"
+    },
+    {
+      "path": "src/dev/code-generation/main.py",
+      "line": 4,
+      "col": 1,
+      "severity": "error",
+      "code": "API001",
+      "message": "package 'gen_py_pytest_data_paths' is not installed in this environment",
+      "target": "",
+      "source": "import gen_py_pytest_data_paths"
+    },
+    {
+      "path": "src/dev/code-generation/main.py",
+      "line": 5,
+      "col": 1,
+      "severity": "error",
+      "code": "API001",
+      "message": "package 'gen_py_pytest_routes' is not installed in this environment",
+      "target": "",
+      "source": "import gen_py_pytest_routes"
+    },
+    {
+      "path": "src/dev/code-generation/main.py",
+      "line": 6,
+      "col": 1,
+      "severity": "error",
+      "code": "API001",
+      "message": "package 'gen_py_schema_exports' is not installed in this environment",
+      "target": "",
+      "source": "import gen_py_schema_exports"
+    },
+    {
+      "path": "src/dev/code-generation/main.py",
+      "line": 7,
+      "col": 1,
+      "severity": "error",
+      "code": "API001",
+      "message": "package 'gen_ts_locales' is not installed in this environment",
+      "target": "",
+      "source": "import gen_ts_locales"
+    },
+    {
+      "path": "src/dev/code-generation/main.py",
+      "line": 8,
+      "col": 1,
+      "severity": "error",
+      "code": "API001",
+      "message": "package 'gen_ts_types' is not installed in this environment",
+      "target": "",
+      "source": "import gen_ts_types"
+    },
+    {
+      "path": "src/dev/code-generation/main.py",
+      "line": 9,
+      "col": 1,
+      "severity": "error",
+      "code": "API001",
+      "message": "package 'gen_ts_unit_systems' is not installed in this environment",
+      "target": "",
+      "source": "import gen_ts_unit_systems"
+    },
+    {
+      "path": "src/dev/code-generation/utils/template.py",
+      "line": 6,
+      "col": 1,
+      "severity": "error",
+      "code": "API001",
+      "message": "package 'rich' is not installed in this environment",
+      "target": "",
+      "source": "from rich.logging import RichHandler"
+    },
+    {
+      "path": "src/dev/scripts/all_recipes_stress_test.py",
+      "line": 8,
+      "col": 1,
+      "severity": "error",
+      "code": "API001",
+      "message": "package 'rich' is not installed in this environment",
+      "target": "",
+      "source": "from rich.console import Console"
+    },
+    {
+      "path": "src/dev/scripts/all_recipes_stress_test.py",
+      "line": 9,
+      "col": 1,
+      "severity": "error",
+      "code": "API001",
+      "message": "package 'rich' is not installed in this environment",
+      "target": "",
+      "source": "from rich.table import Table"
+    },
+    {
+      "path": "src/mealie/alembic/versions/2022-02-21-19.56.24_6b0f5f32d602_initial_tables.py",
+      "line": 28,
+      "col": 16,
+      "severity": "warning",
+      "code": "API006",
+      "message": "'Any' has no method 'has_table' in Python 3.12: the code declares this type (a type hint or isinstance check).",
+      "target": "typing",
+      "source": "return insp.has_table(table, schema)"
+    },
+    {
+      "path": "src/mealie/alembic/versions/2026-09-24-13.16.56_27621d27c7e1_add_structured_recipe_times.py",
+      "line": 65,
+      "col": 16,
+      "severity": "error",
+      "code": "API000",
+      "message": "could not parse: multiple exception types must be parenthesized",
+      "target": "",
+      "source": "except OSError, ValueError, AttributeError:"
+    },
+    {
+      "path": "src/mealie/core/security/providers/ldap_provider.py",
+      "line": 139,
+      "col": 16,
+      "severity": "error",
+      "code": "API000",
+      "message": "could not parse: multiple exception types must be parenthesized",
+      "target": "",
+      "source": "except ldap.INVALID_CREDENTIALS, ldap.NO_SUCH_OBJECT:"
+    },
+    {
+      "path": "src/mealie/core/security/providers/openid_provider.py",
+      "line": 226,
+      "col": 9,
+      "severity": "error",
+      "code": "API001",
+      "message": "package 'httpx' is not installed in this environment",
+      "target": "",
+      "source": "import httpx"
+    },
+    {
+      "path": "src/mealie/pkgs/safehttp/fetch.py",
+      "line": 80,
+      "col": 16,
+      "severity": "error",
+      "code": "API000",
+      "message": "could not parse: multiple exception types must be parenthesized",
+      "target": "",
+      "source": "except LookupError, TypeError:"
+    },
+    {
+      "path": "src/mealie/pkgs/safehttp/flaresolverr.py",
+      "line": 3,
+      "col": 1,
+      "severity": "error",
+      "code": "API001",
+      "message": "package 'httpx' is not installed in this environment",
+      "target": "",
+      "source": "import httpx"
+    },
+    {
+      "path": "src/mealie/pkgs/safehttp/transport.py",
+      "line": 7,
+      "col": 1,
+      "severity": "error",
+      "code": "API001",
+      "message": "package 'httpx' is not installed in this environment",
+      "target": "",
+      "source": "import httpx"
+    },
+    {
+      "path": "src/mealie/pkgs/safehttp/transport.py",
+      "line": 9,
+      "col": 1,
+      "severity": "error",
+      "code": "API001",
+      "message": "package 'httpx_curl_cffi' is not installed in this environment",
+      "target": "",
+      "source": "from httpx_curl_cffi import AsyncCurlTransport, CurlTransport"
+    },
+    {
+      "path": "src/mealie/routes/admin/admin_about.py",
+      "line": 16,
+      "col": 9,
+      "severity": "error",
+      "code": "API001",
+      "message": "package 'recipe_scrapers' is not installed in this environment",
+      "target": "",
+      "source": "from recipe_scrapers import __version__ as recipe_scraper_version"
+    },
+    {
+      "path": "src/mealie/routes/auth/auth.py",
+      "line": 6,
+      "col": 1,
+      "severity": "error",
+      "code": "API001",
+      "message": "package 'httpx' is not installed in this environment",
+      "target": "",
+      "source": "import httpx"
+    },
+    {
+      "path": "src/mealie/schema/recipe/recipe_step.py",
+      "line": 42,
+      "col": 70,
+      "severity": "warning",
+      "code": "API006",
+      "message": "'Any' has no method 'is_integer' in Python 3.12: the code declares this type (a type hint or isinstance check).",
+      "target": "typing",
+      "source": "if isinstance(value, float) and 1 <= value <= 2147483647 and value.is_integer():"
+    },
+    {
+      "path": "src/mealie/services/backups_v2/alchemy_exporter.py",
+      "line": 278,
+      "col": 31,
+      "severity": "warning",
+      "code": "API006",
+      "message": "'Any' has no method 'get_table_names' in Python 3.12: the code declares this type (a type hint or isinstance check).",
+      "target": "typing",
+      "source": "for table_name in inspector.get_table_names():"
+    },
+    {
+      "path": "src/mealie/services/backups_v2/alchemy_exporter.py",
+      "line": 281,
+      "col": 29,
+      "severity": "warning",
+      "code": "API006",
+      "message": "'Any' has no method 'get_foreign_keys' in Python 3.12: the code declares this type (a type hint or isinstance check).",
+      "target": "typing",
+      "source": "for fkey in inspector.get_foreign_keys(table_name):"
+    },
+    {
+      "path": "src/mealie/services/migrations/myrecipebox.py",
+      "line": 55,
+      "col": 36,
+      "severity": "warning",
+      "code": "API006",
+      "message": "'Any' has no method 'split' in Python 3.12: the code declares this type (a type hint or isinstance check).",
+      "target": "typing",
+      "source": "vals = (x.strip() for x in input_.split(\"\\n\") if x)"
+    },
+    {
+      "path": "src/mealie/services/migrations/utils/migration_helpers.py",
+      "line": 149,
+      "col": 12,
+      "severity": "error",
+      "code": "API000",
+      "message": "could not parse: multiple exception types must be parenthesized",
+      "target": "",
+      "source": "except OSError, ValueError:"
+    },
+    {
+      "path": "src/mealie/services/openai/content.py",
+      "line": 73,
+      "col": 16,
+      "severity": "error",
+      "code": "API000",
+      "message": "could not parse: multiple exception types must be parenthesized",
+      "target": "",
+      "source": "except ValueError, TypeError:"
+    },
+    {
+      "path": "src/mealie/services/recipe/document_text_extraction.py",
+      "line": 5,
+      "col": 1,
+      "severity": "error",
+      "code": "API001",
+      "message": "package 'odf' is not installed in this environment",
+      "target": "",
+      "source": "import odf.teletype"
+    },
+    {
+      "path": "src/mealie/services/recipe/document_text_extraction.py",
+      "line": 6,
+      "col": 1,
+      "severity": "error",
+      "code": "API001",
+      "message": "package 'odf' is not installed in this environment",
+      "target": "",
+      "source": "import odf.text"
+    },
+    {
+      "path": "src/mealie/services/recipe/document_text_extraction.py",
+      "line": 8,
+      "col": 1,
+      "severity": "error",
+      "code": "API001",
+      "message": "package 'odf' is not installed in this environment",
+      "target": "",
+      "source": "from odf.opendocument import load as load_odf"
+    },
+    {
+      "path": "src/mealie/services/recipe/mealie_export.py",
+      "line": 15,
+      "col": 12,
+      "severity": "error",
+      "code": "API000",
+      "message": "could not parse: multiple exception types must be parenthesized",
+      "target": "",
+      "source": "except ValueError, RecursionError:"
+    },
+    {
+      "path": "src/mealie/services/recipe/recipe_pdf_service.py",
+      "line": 332,
+      "col": 16,
+      "severity": "error",
+      "code": "API000",
+      "message": "could not parse: multiple exception types must be parenthesized",
+      "target": "",
+      "source": "except OSError, UnidentifiedImageError:"
+    },
+    {
+      "path": "src/mealie/services/recipe/recipe_service.py",
+      "line": 618,
+      "col": 24,
+      "severity": "error",
+      "code": "API000",
+      "message": "could not parse: multiple exception types must be parenthesized",
+      "target": "",
+      "source": "except AttributeError, exceptions.NoEntryFound:"
+    },
+    {
+      "path": "src/mealie/services/scraper/cleaner.py",
+      "line": 639,
+      "col": 12,
+      "severity": "error",
+      "code": "API000",
+      "message": "could not parse: multiple exception types must be parenthesized",
+      "target": "",
+      "source": "except isodate.ISO8601Error, ValueError:"
+    },
+    {
+      "path": "src/mealie/services/scraper/scraper_strategies.py",
+      "line": 339,
+      "col": 16,
+      "severity": "error",
+      "code": "API000",
+      "message": "could not parse: multiple exception types must be parenthesized",
+      "target": "",
+      "source": "except NoSchemaFoundInWildMode, AttributeError:"
+    },
+    {
+      "path": "src/tests/conftest.py",
+      "line": 6,
+      "col": 1,
+      "severity": "error",
+      "code": "API001",
+      "message": "package 'pytest' is not installed in this environment",
+      "target": "",
+      "source": "from pytest import MonkeyPatch, fixture"
+    },
+    {
+      "path": "src/tests/fixtures/fixture_admin.py",
+      "line": 3,
+      "col": 1,
+      "severity": "error",
+      "code": "API001",
+      "message": "package 'pytest' is not installed in this environment",
+      "target": "",
+      "source": "from pytest import fixture"
+    },
+    {
+      "path": "src/tests/fixtures/fixture_admin.py",
+      "line": 32,
+      "col": 12,
+      "severity": "warning",
+      "code": "API006",
+      "message": "'Any' has no method 'get' in Python 3.12: the code declares this type (a type hint or isinstance check).",
+      "target": "typing",
+      "source": "assert user_data.get(\"admin\") is True"
+    },
+    {
+      "path": "src/tests/fixtures/fixture_admin.py",
+      "line": 33,
+      "col": 24,
+      "severity": "warning",
+      "code": "API006",
+      "message": "'Any' has no method 'get' in Python 3.12: the code declares this type (a type hint or isinstance check).",
+      "target": "typing",
+      "source": "assert (user_id := user_data.get(\"id\")) is not None"
+    },
+    {
+      "path": "src/tests/fixtures/fixture_admin.py",
+      "line": 34,
+      "col": 25,
+      "severity": "warning",
+      "code": "API006",
+      "message": "'Any' has no method 'get' in Python 3.12: the code declares this type (a type hint or isinstance check).",
+      "target": "typing",
+      "source": "assert (group_id := user_data.get(\"groupId\")) is not None"
+    },
+    {
+      "path": "src/tests/fixtures/fixture_admin.py",
+      "line": 35,
+      "col": 29,
+      "severity": "warning",
+      "code": "API006",
+      "message": "'Any' has no method 'get' in Python 3.12: the code declares this type (a type hint or isinstance check).",
+      "target": "typing",
+      "source": "assert (household_id := user_data.get(\"householdId\")) is not None"
+    },
+    {
+      "path": "src/tests/fixtures/fixture_admin.py",
+      "line": 50,
+      "col": 22,
+      "severity": "warning",
+      "code": "API006",
+      "message": "'Any' has no method 'get' in Python 3.12: the code declares this type (a type hint or isinstance check).",
+      "target": "typing",
+      "source": "username=user_data.get(\"username\"),"
+    },
+    {
+      "path": "src/tests/fixtures/fixture_admin.py",
+      "line": 51,
+      "col": 23,
+      "severity": "warning",
+      "code": "API006",
+      "message": "'Any' has no method 'get' in Python 3.12: the code declares this type (a type hint or isinstance check).",
+      "target": "typing",
+      "source": "full_name=user_data.get(\"fullName\"),"
+    },
+    {
+      "path": "src/tests/fixtures/fixture_admin.py",
+      "line": 52,
+      "col": 19,
+      "severity": "warning",
+      "code": "API006",
+      "message": "'Any' has no method 'get' in Python 3.12: the code declares this type (a type hint or isinstance check).",
+      "target": "typing",
+      "source": "email=user_data.get(\"email\"),"
+    },
+    {
+      "path": "src/tests/fixtures/fixture_database.py",
+      "line": 3,
+      "col": 1,
+      "severity": "error",
+      "code": "API001",
+      "message": "package 'pytest' is not installed in this environment",
+      "target": "",
+      "source": "import pytest"
+    },
+    {
+      "path": "src/tests/fixtures/fixture_multitenant.py",
+      "line": 3,
+      "col": 1,
+      "severity": "error",
+      "code": "API001",
+      "message": "package 'pytest' is not installed in this environment",
+      "target": "",
+      "source": "import pytest"
+    },
+    {
+      "path": "src/tests/fixtures/fixture_recipe.py",
+      "line": 5,
+      "col": 1,
+      "severity": "error",
+      "code": "API001",
+      "message": "package 'pytest' is not installed in this environment",
+      "target": "",
+      "source": "from pytest import fixture"
+    },
+    {
+      "path": "src/tests/fixtures/fixture_shopping_lists.py",
+      "line": 1,
+      "col": 1,
+      "severity": "error",
+      "code": "API001",
+      "message": "package 'pytest' is not installed in this environment",
+      "target": "",
+      "source": "import pytest"
+    },
+    {
+      "path": "src/tests/fixtures/fixture_users.py",
+      "line": 5,
+      "col": 1,
+      "severity": "error",
+      "code": "API001",
+      "message": "package 'pytest' is not installed in this environment",
+      "target": "",
+      "source": "from pytest import fixture"
+    },
+    {
+      "path": "src/tests/fixtures/fixture_users.py",
+      "line": 31,
+      "col": 15,
+      "severity": "warning",
+      "code": "API006",
+      "message": "'Any' has no method 'get' in Python 3.12: the code declares this type (a type hint or isinstance check).",
+      "target": "typing",
+      "source": "user_id = user_data.get(\"id\")"
+    },
+    {
+      "path": "src/tests/fixtures/fixture_users.py",
+      "line": 32,
+      "col": 16,
+      "severity": "warning",
+      "code": "API006",
+      "message": "'Any' has no method 'get' in Python 3.12: the code declares this type (a type hint or isinstance check).",
+      "target": "typing",
+      "source": "group_id = user_data.get(\"groupId\")"
+    },
+    {
+      "path": "src/tests/fixtures/fixture_users.py",
+      "line": 33,
+      "col": 20,
+      "severity": "warning",
+      "code": "API006",
+      "message": "'Any' has no method 'get' in Python 3.12: the code declares this type (a type hint or isinstance check).",
+      "target": "typing",
+      "source": "household_id = user_data.get(\"householdId\")"
+    },
+    {
+      "path": "src/tests/fixtures/fixture_users.py",
+      "line": 46,
+      "col": 15,
+      "severity": "warning",
+      "code": "API006",
+      "message": "'Any' has no method 'get' in Python 3.12: the code declares this type (a type hint or isinstance check).",
+      "target": "typing",
+      "source": "email=user_data.get(\"email\"),"
+    },
+    {
+      "path": "src/tests/fixtures/fixture_users.py",
+      "line": 47,
+      "col": 18,
+      "severity": "warning",
+      "code": "API006",
+      "message": "'Any' has no method 'get' in Python 3.12: the code declares this type (a type hint or isinstance check).",
+      "target": "typing",
+      "source": "username=user_data.get(\"username\"),"
+    },
+    {
+      "path": "src/tests/fixtures/fixture_users.py",
+      "line": 48,
+      "col": 19,
+      "severity": "warning",
+      "code": "API006",
+      "message": "'Any' has no method 'get' in Python 3.12: the code declares this type (a type hint or isinstance check).",
+      "target": "typing",
+      "source": "full_name=user_data.get(\"fullName\"),"
+    },
+    {
+      "path": "src/tests/fixtures/fixture_users.py",
+      "line": 232,
+      "col": 24,
+      "severity": "warning",
+      "code": "API006",
+      "message": "'Any' has no method 'get' in Python 3.12: the code declares this type (a type hint or isinstance check).",
+      "target": "typing",
+      "source": "assert (user_id := user_data.get(\"id\")) is not None"
+    },
+    {
+      "path": "src/tests/fixtures/fixture_users.py",
+      "line": 233,
+      "col": 25,
+      "severity": "warning",
+      "code": "API006",
+      "message": "'Any' has no method 'get' in Python 3.12: the code declares this type (a type hint or isinstance check).",
+      "target": "typing",
+      "source": "assert (group_id := user_data.get(\"groupId\")) is not None"
+    },
+    {
+      "path": "src/tests/fixtures/fixture_users.py",
+      "line": 234,
+      "col": 29,
+      "severity": "warning",
+      "code": "API006",
+      "message": "'Any' has no method 'get' in Python 3.12: the code declares this type (a type hint or isinstance check).",
+      "target": "typing",
+      "source": "assert (household_id := user_data.get(\"householdId\")) is not None"
+    },
+    {
+      "path": "src/tests/fixtures/fixture_users.py",
+      "line": 248,
+      "col": 19,
+      "severity": "warning",
+      "code": "API006",
+      "message": "'Any' has no method 'get' in Python 3.12: the code declares this type (a type hint or isinstance check).",
+      "target": "typing",
+      "source": "email=user_data.get(\"email\"),"
+    },
+    {
+      "path": "src/tests/fixtures/fixture_users.py",
+      "line": 249,
+      "col": 22,
+      "severity": "warning",
+      "code": "API006",
+      "message": "'Any' has no method 'get' in Python 3.12: the code declares this type (a type hint or isinstance check).",
+      "target": "typing",
+      "source": "username=user_data.get(\"username\"),"
+    },
+    {
+      "path": "src/tests/fixtures/fixture_users.py",
+      "line": 250,
+      "col": 23,
+      "severity": "warning",
+      "code": "API006",
+      "message": "'Any' has no method 'get' in Python 3.12: the code declares this type (a type hint or isinstance check).",
+      "target": "typing",
+      "source": "full_name=user_data.get(\"fullName\"),"
+    },
+    {
+      "path": "src/tests/integration_tests/admin_tests/test_admin_about.py",
+      "line": 3,
+      "col": 1,
+      "severity": "error",
+      "code": "API001",
+      "message": "package 'pytest' is not installed in this environment",
+      "target": "",
+      "source": "import pytest"
+    },
+    {
+      "path": "src/tests/integration_tests/category_tag_tool_tests/test_organizers_common.py",
+      "line": 1,
+      "col": 1,
+      "severity": "error",
+      "code": "API001",
+      "message": "package 'pytest' is not installed in this environment",
+      "target": "",
+      "source": "import pytest"
+    },
+    {
+      "path": "src/tests/integration_tests/public_explorer_tests/test_public_cookbooks.py",
+      "line": 3,
+      "col": 1,
+      "severity": "error",
+      "code": "API001",
+      "message": "package 'pytest' is not installed in this environment",
+      "target": "",
+      "source": "import pytest"
+    },
+    {
+      "path": "src/tests/integration_tests/public_explorer_tests/test_public_foods.py",
+      "line": 1,
+      "col": 1,
+      "severity": "error",
+      "code": "API001",
+      "message": "package 'pytest' is not installed in this environment",
+      "target": "",
+      "source": "import pytest"
+    },
+    {
+      "path": "src/tests/integration_tests/public_explorer_tests/test_public_households.py",
+      "line": 3,
+      "col": 1,
+      "severity": "error",
+      "code": "API001",
+      "message": "package 'pytest' is not installed in this environment",
+      "target": "",
+      "source": "import pytest"
+    },
+    {
+      "path": "src/tests/integration_tests/public_explorer_tests/test_public_organizers.py",
+      "line": 3,
+      "col": 1,
+      "severity": "error",
+      "code": "API001",
+      "message": "package 'pytest' is not installed in this environment",
+      "target": "",
+      "source": "import pytest"
+    },
+    {
+      "path": "src/tests/integration_tests/public_explorer_tests/test_public_recipes.py",
+      "line": 6,
+      "col": 1,
+      "severity": "error",
+      "code": "API001",
+      "message": "package 'pytest' is not installed in this environment",
+      "target": "",
+      "source": "import pytest"
+    },
+    {
+      "path": "src/tests/integration_tests/public_explorer_tests/test_public_visibility_filter.py",
+      "line": 1,
+      "col": 1,
+      "severity": "error",
+      "code": "API001",
+      "message": "package 'pytest' is not installed in this environment",
+      "target": "",
+      "source": "import pytest"
+    },
+    {
+      "path": "src/tests/integration_tests/recipe_migration_tests/test_recipe_migrations.py",
+      "line": 10,
+      "col": 1,
+      "severity": "error",
+      "code": "API001",
+      "message": "package 'pytest' is not installed in this environment",
+      "target": "",
+      "source": "import pytest"
+    },
+    {
+      "path": "src/tests/integration_tests/test_repository_factory.py",
+      "line": 6,
+      "col": 1,
+      "severity": "error",
+      "code": "API001",
+      "message": "package 'pytest' is not installed in this environment",
+      "target": "",
+      "source": "import pytest"
+    },
+    {
+      "path": "src/tests/integration_tests/test_route_permissions.py",
+      "line": 4,
+      "col": 1,
+      "severity": "error",
+      "code": "API001",
+      "message": "package 'pytest' is not installed in this environment",
+      "target": "",
+      "source": "import pytest"
+    },
+    {
+      "path": "src/tests/integration_tests/test_spa.py",
+      "line": 4,
+      "col": 1,
+      "severity": "error",
+      "code": "API001",
+      "message": "package 'pytest' is not installed in this environment",
+      "target": "",
+      "source": "import pytest"
+    },
+    {
+      "path": "src/tests/integration_tests/user_group_tests/test_group_registration.py",
+      "line": 22,
+      "col": 13,
+      "severity": "warning",
+      "code": "API006",
+      "message": "'Any' has no method 'get' in Python 3.12: the code declares this type (a type hint or isinstance check).",
+      "target": "typing",
+      "source": "token = response.json().get(\"access_token\")"
+    },
+    {
+      "path": "src/tests/integration_tests/user_group_tests/test_group_registration.py",
+      "line": 38,
+      "col": 13,
+      "severity": "warning",
+      "code": "API006",
+      "message": "'Any' has no method 'get' in Python 3.12: the code declares this type (a type hint or isinstance check).",
+      "target": "typing",
+      "source": "token = response.json().get(\"access_token\")"
+    },
+    {
+      "path": "src/tests/integration_tests/user_group_tests/test_group_registration.py",
+      "line": 50,
+      "col": 12,
+      "severity": "warning",
+      "code": "API006",
+      "message": "'Any' has no method 'get' in Python 3.12: the code declares this type (a type hint or isinstance check).",
+      "target": "typing",
+      "source": "assert user.get(\"canInvite\") is True"
+    },
+    {
+      "path": "src/tests/integration_tests/user_group_tests/test_group_registration.py",
+      "line": 51,
+      "col": 12,
+      "severity": "warning",
+      "code": "API006",
+      "message": "'Any' has no method 'get' in Python 3.12: the code declares this type (a type hint or isinstance check).",
+      "target": "typing",
+      "source": "assert user.get(\"canManage\") is True"
+    },
+    {
+      "path": "src/tests/integration_tests/user_group_tests/test_group_registration.py",
+      "line": 52,
+      "col": 12,
+      "severity": "warning",
+      "code": "API006",
+      "message": "'Any' has no method 'get' in Python 3.12: the code declares this type (a type hint or isinstance check).",
+      "target": "typing",
+      "source": "assert user.get(\"canOrganize\") is True"
+    },
+    {
+      "path": "src/tests/integration_tests/user_group_tests/test_group_self_service.py",
+      "line": 3,
+      "col": 1,
+      "severity": "error",
+      "code": "API001",
+      "message": "package 'pytest' is not installed in this environment",
+      "target": "",
+      "source": "import pytest"
+    },
+    {
+      "path": "src/tests/integration_tests/user_household_tests/test_group_cookbooks.py",
+      "line": 6,
+      "col": 1,
+      "severity": "error",
+      "code": "API001",
+      "message": "package 'pytest' is not installed in this environment",
+      "target": "",
+      "source": "import pytest"
+    },
+    {
+      "path": "src/tests/integration_tests/user_household_tests/test_group_invitation.py",
+      "line": 3,
+      "col": 1,
+      "severity": "error",
+      "code": "API001",
+      "message": "package 'pytest' is not installed in this environment",
+      "target": "",
+      "source": "import pytest"
+    },
+    {
+      "path": "src/tests/integration_tests/user_household_tests/test_group_mealplan.py",
+      "line": 5,
+      "col": 1,
+      "severity": "error",
+      "code": "API001",
+      "message": "package 'pytest' is not installed in this environment",
+      "target": "",
+      "source": "import pytest"
+    },
+    {
+      "path": "src/tests/integration_tests/user_household_tests/test_group_mealplan_rules.py",
+      "line": 3,
+      "col": 1,
+      "severity": "error",
+      "code": "API001",
+      "message": "package 'pytest' is not installed in this environment",
+      "target": "",
+      "source": "import pytest"
+    },
+    {
+      "path": "src/tests/integration_tests/user_household_tests/test_group_notifications.py",
+      "line": 1,
+      "col": 1,
+      "severity": "error",
+      "code": "API001",
+      "message": "package 'pytest' is not installed in this environment",
+      "target": "",
+      "source": "import pytest"
+    },
+    {
+      "path": "src/tests/integration_tests/user_household_tests/test_group_recipe_actions.py",
+      "line": 3,
+      "col": 1,
+      "severity": "error",
+      "code": "API001",
+      "message": "package 'pytest' is not installed in this environment",
+      "target": "",
+      "source": "import pytest"
+    },
+    {
+      "path": "src/tests/integration_tests/user_household_tests/test_group_shopping_list_items.py",
+      "line": 5,
+      "col": 1,
+      "severity": "error",
+      "code": "API001",
+      "message": "package 'pytest' is not installed in this environment",
+      "target": "",
+      "source": "import pytest"
+    },
+    {
+      "path": "src/tests/integration_tests/user_household_tests/test_group_shopping_lists.py",
+      "line": 3,
+      "col": 1,
+      "severity": "error",
+      "code": "API001",
+      "message": "package 'pytest' is not installed in this environment",
+      "target": "",
+      "source": "import pytest"
+    },
+    {
+      "path": "src/tests/integration_tests/user_household_tests/test_group_webhooks.py",
+      "line": 3,
+      "col": 1,
+      "severity": "error",
+      "code": "API001",
+      "message": "package 'pytest' is not installed in this environment",
+      "target": "",
+      "source": "import pytest"
+    },
+    {
+      "path": "src/tests/integration_tests/user_household_tests/test_organize_permissions.py",
+      "line": 7,
+      "col": 1,
+      "severity": "error",
+      "code": "API001",
+      "message": "package 'pytest' is not installed in this environment",
+      "target": "",
+      "source": "import pytest"
+    },
+    {
+      "path": "src/tests/integration_tests/user_recipe_tests/test_recipe_asset_from_url.py",
+      "line": 1,
+      "col": 1,
+      "severity": "error",
+      "code": "API001",
+      "message": "package 'pytest' is not installed in this environment",
+      "target": "",
+      "source": "import pytest"
+    },
+    {
+      "path": "src/tests/integration_tests/user_recipe_tests/test_recipe_bulk_action.py",
+      "line": 4,
+      "col": 1,
+      "severity": "error",
+      "code": "API001",
+      "message": "package 'pytest' is not installed in this environment",
+      "target": "",
+      "source": "import pytest"
+    },
+    {
+      "path": "src/tests/integration_tests/user_recipe_tests/test_recipe_bulk_import.py",
+      "line": 3,
+      "col": 1,
+      "severity": "error",
+      "code": "API001",
+      "message": "package 'pytest' is not installed in this environment",
+      "target": "",
+      "source": "import pytest"
+    },
+    {
+      "path": "src/tests/integration_tests/user_recipe_tests/test_recipe_bulk_import.py",
+      "line": 5,
+      "col": 1,
+      "severity": "error",
+      "code": "API001",
+      "message": "package 'pytest' is not installed in this environment",
+      "target": "",
+      "source": "from pytest import MonkeyPatch"
+    },
+    {
+      "path": "src/tests/integration_tests/user_recipe_tests/test_recipe_comments.py",
+      "line": 3,
+      "col": 1,
+      "severity": "error",
+      "code": "API001",
+      "message": "package 'pytest' is not installed in this environment",
+      "target": "",
+      "source": "import pytest"
+    },
+    {
+      "path": "src/tests/integration_tests/user_recipe_tests/test_recipe_create_enriched.py",
+      "line": 3,
+      "col": 1,
+      "severity": "error",
+      "code": "API001",
+      "message": "package 'pytest' is not installed in this environment",
+      "target": "",
+      "source": "import pytest"
+    },
+    {
+      "path": "src/tests/integration_tests/user_recipe_tests/test_recipe_create_from_ai.py",
+      "line": 7,
+      "col": 1,
+      "severity": "error",
+      "code": "API001",
+      "message": "package 'httpx' is not installed in this environment",
+      "target": "",
+      "source": "import httpx"
+    },
+    {
+      "path": "src/tests/integration_tests/user_recipe_tests/test_recipe_create_from_ai.py",
+      "line": 8,
+      "col": 1,
+      "severity": "error",
+      "code": "API001",
+      "message": "package 'pytest' is not installed in this environment",
+      "target": "",
+      "source": "import pytest"
+    },
+    {
+      "path": "src/tests/integration_tests/user_recipe_tests/test_recipe_create_from_mealie_export.py",
+      "line": 7,
+      "col": 1,
+      "severity": "error",
+      "code": "API001",
+      "message": "package 'pytest' is not installed in this environment",
+      "target": "",
+      "source": "import pytest"
+    },
+    {
+      "path": "src/tests/integration_tests/user_recipe_tests/test_recipe_create_from_mealie_export.py",
+      "line": 9,
+      "col": 1,
+      "severity": "error",
+      "code": "API001",
+      "message": "package 'httpx' is not installed in this environment",
+      "target": "",
+      "source": "from httpx import Response"
+    },
+    {
+      "path": "src/tests/integration_tests/user_recipe_tests/test_recipe_create_from_mealie_export.py",
+      "line": 10,
+      "col": 1,
+      "severity": "error",
+      "code": "API001",
+      "message": "package 'pytest' is not installed in this environment",
+      "target": "",
+      "source": "from pytest import MonkeyPatch"
+    },
+    {
+      "path": "src/tests/integration_tests/user_recipe_tests/test_recipe_create_from_mealie_export.py",
+      "line": 32,
+      "col": 5,
+      "severity": "warning",
+      "code": "API006",
+      "message": "'Any' has no method 'update' in Python 3.12: the code declares this type (a type hint or isinstance check).",
+      "target": "typing",
+      "source": "recipe.update("
+    },
+    {
+      "path": "src/tests/integration_tests/user_recipe_tests/test_recipe_create_from_openai.py",
+      "line": 3,
+      "col": 1,
+      "severity": "error",
+      "code": "API001",
+      "message": "package 'httpx' is not installed in this environment",
+      "target": "",
+      "source": "import httpx"
+    },
+    {
+      "path": "src/tests/integration_tests/user_recipe_tests/test_recipe_create_from_openai.py",
+      "line": 4,
+      "col": 1,
+      "severity": "error",
+      "code": "API001",
+      "message": "package 'pytest' is not installed in this environment",
+      "target": "",
+      "source": "import pytest"
+    },
+    {
+      "path": "src/tests/integration_tests/user_recipe_tests/test_recipe_create_from_video.py",
+      "line": 4,
+      "col": 1,
+      "severity": "error",
+      "code": "API001",
+      "message": "package 'httpx' is not installed in this environment",
+      "target": "",
+      "source": "import httpx"
+    },
+    {
+      "path": "src/tests/integration_tests/user_recipe_tests/test_recipe_create_from_video.py",
+      "line": 5,
+      "col": 1,
+      "severity": "error",
+      "code": "API001",
+      "message": "package 'pytest' is not installed in this environment",
+      "target": "",
+      "source": "import pytest"
+    },
+    {
+      "path": "src/tests/integration_tests/user_recipe_tests/test_recipe_cross_household.py",
+      "line": 3,
+      "col": 1,
+      "severity": "error",
+      "code": "API001",
+      "message": "package 'pytest' is not installed in this environment",
+      "target": "",
+      "source": "import pytest"
+    },
+    {
+      "path": "src/tests/integration_tests/user_recipe_tests/test_recipe_crud.py",
+      "line": 12,
+      "col": 1,
+      "severity": "error",
+      "code": "API001",
+      "message": "package 'pytest' is not installed in this environment",
+      "target": "",
+      "source": "import pytest"
+    },
+    {
+      "path": "src/tests/integration_tests/user_recipe_tests/test_recipe_crud.py",
+      "line": 15,
+      "col": 1,
+      "severity": "error",
+      "code": "API001",
+      "message": "package 'httpx' is not installed in this environment",
+      "target": "",
+      "source": "from httpx import Headers, Response"
+    },
+    {
+      "path": "src/tests/integration_tests/user_recipe_tests/test_recipe_crud.py",
+      "line": 16,
+      "col": 1,
+      "severity": "error",
+      "code": "API001",
+      "message": "package 'pytest' is not installed in this environment",
+      "target": "",
+      "source": "from pytest import MonkeyPatch"
+    },
+    {
+      "path": "src/tests/integration_tests/user_recipe_tests/test_recipe_crud.py",
+      "line": 17,
+      "col": 1,
+      "severity": "error",
+      "code": "API001",
+      "message": "package 'recipe_scrapers' is not installed in this environment",
+      "target": "",
+      "source": "from recipe_scrapers._schemaorg import SchemaOrg"
+    },
+    {
+      "path": "src/tests/integration_tests/user_recipe_tests/test_recipe_crud.py",
+      "line": 18,
+      "col": 1,
+      "severity": "error",
+      "code": "API001",
+      "message": "package 'recipe_scrapers' is not installed in this environment",
+      "target": "",
+      "source": "from recipe_scrapers.plugins import SchemaOrgFillPlugin"
+    },
+    {
+      "path": "src/tests/integration_tests/user_recipe_tests/test_recipe_crud.py",
+      "line": 487,
+      "col": 5,
+      "severity": "warning",
+      "code": "API006",
+      "message": "'Any' has no method 'update' in Python 3.12: the code declares this type (a type hint or isinstance check).",
+      "target": "typing",
+      "source": "recipe.update("
+    },
+    {
+      "path": "src/tests/integration_tests/user_recipe_tests/test_recipe_foods.py",
+      "line": 3,
+      "col": 1,
+      "severity": "error",
+      "code": "API001",
+      "message": "package 'pytest' is not installed in this environment",
+      "target": "",
+      "source": "import pytest"
+    },
+    {
+      "path": "src/tests/integration_tests/user_recipe_tests/test_recipe_image_assets.py",
+      "line": 4,
+      "col": 1,
+      "severity": "error",
+      "code": "API001",
+      "message": "package 'pytest' is not installed in this environment",
+      "target": "",
+      "source": "import pytest"
+    },
+    {
+      "path": "src/tests/integration_tests/user_recipe_tests/test_recipe_ingredients.py",
+      "line": 4,
+      "col": 1,
+      "severity": "error",
+      "code": "API001",
+      "message": "package 'pytest' is not installed in this environment",
+      "target": "",
+      "source": "import pytest"
+    },
+    {
+      "path": "src/tests/integration_tests/user_recipe_tests/test_recipe_ingredients.py",
+      "line": 5,
+      "col": 1,
+      "severity": "error",
+      "code": "API001",
+      "message": "package 'pytest' is not installed in this environment",
+      "target": "",
+      "source": "from pytest import MonkeyPatch"
+    },
+    {
+      "path": "src/tests/integration_tests/user_recipe_tests/test_recipe_organizer_group_scope.py",
+      "line": 3,
+      "col": 1,
+      "severity": "error",
+      "code": "API001",
+      "message": "package 'pytest' is not installed in this environment",
+      "target": "",
+      "source": "import pytest"
+    },
+    {
+      "path": "src/tests/integration_tests/user_recipe_tests/test_recipe_owner.py",
+      "line": 4,
+      "col": 1,
+      "severity": "error",
+      "code": "API001",
+      "message": "package 'pytest' is not installed in this environment",
+      "target": "",
+      "source": "import pytest"
+    },
+    {
+      "path": "src/tests/integration_tests/user_recipe_tests/test_recipe_ratings.py",
+      "line": 4,
+      "col": 1,
+      "severity": "error",
+      "code": "API001",
+      "message": "package 'pytest' is not installed in this environment",
+      "target": "",
+      "source": "import pytest"
+    },
+    {
+      "path": "src/tests/integration_tests/user_recipe_tests/test_recipe_share_tokens.py",
+      "line": 6,
+      "col": 1,
+      "severity": "error",
+      "code": "API001",
+      "message": "package 'pytest' is not installed in this environment",
+      "target": "",
+      "source": "import pytest"
+    },
+    {
+      "path": "src/tests/integration_tests/user_recipe_tests/test_recipe_share_tokens.py",
+      "line": 186,
+      "col": 5,
+      "severity": "warning",
+      "code": "API006",
+      "message": "'Any' has no method 'update' in Python 3.12: the code declares this type (a type hint or isinstance check).",
+      "target": "typing",
+      "source": "payload.update("
+    },
+    {
+      "path": "src/tests/integration_tests/user_recipe_tests/test_recipe_step_duration.py",
+      "line": 8,
+      "col": 1,
+      "severity": "error",
+      "code": "API001",
+      "message": "package 'pytest' is not installed in this environment",
+      "target": "",
+      "source": "import pytest"
+    },
+    {
+      "path": "src/tests/integration_tests/user_recipe_tests/test_recipe_step_duration_migration.py",
+      "line": 40,
+      "col": 34,
+      "severity": "warning",
+      "code": "API006",
+      "message": "'Any' has no method 'get_columns' in Python 3.12: the code declares this type (a type hint or isinstance check).",
+      "target": "typing",
+      "source": "column = next(c for c in inspect(engine).get_columns(\"recipe_instructions\") if c[\"name\"] == \"duration_seconds\")"
+    },
+    {
+      "path": "src/tests/integration_tests/user_recipe_tests/test_recipe_suggestions.py",
+      "line": 5,
+      "col": 1,
+      "severity": "error",
+      "code": "API001",
+      "message": "package 'pytest' is not installed in this environment",
+      "target": "",
+      "source": "import pytest"
+    },
+    {
+      "path": "src/tests/integration_tests/user_recipe_tests/test_recipe_timeline_events.py",
+      "line": 4,
+      "col": 1,
+      "severity": "error",
+      "code": "API001",
+      "message": "package 'pytest' is not installed in this environment",
+      "target": "",
+      "source": "import pytest"
+    },
+    {
+      "path": "src/tests/integration_tests/user_recipe_tests/test_recipe_units.py",
+      "line": 1,
+      "col": 1,
+      "severity": "error",
+      "code": "API001",
+      "message": "package 'pytest' is not installed in this environment",
+      "target": "",
+      "source": "import pytest"
+    },
+    {
+      "path": "src/tests/integration_tests/user_tests/test_oidc_logout.py",
+      "line": 4,
+      "col": 1,
+      "severity": "error",
+      "code": "API001",
+      "message": "package 'httpx' is not installed in this environment",
+      "target": "",
+      "source": "import httpx"
+    },
+    {
+      "path": "src/tests/integration_tests/user_tests/test_oidc_logout.py",
+      "line": 5,
+      "col": 1,
+      "severity": "error",
+      "code": "API001",
+      "message": "package 'pytest' is not installed in this environment",
+      "target": "",
+      "source": "import pytest"
+    },
+    {
+      "path": "src/tests/integration_tests/user_tests/test_oidc_logout.py",
+      "line": 8,
+      "col": 1,
+      "severity": "error",
+      "code": "API001",
+      "message": "package 'pytest' is not installed in this environment",
+      "target": "",
+      "source": "from pytest import MonkeyPatch"
+    },
+    {
+      "path": "src/tests/integration_tests/user_tests/test_oidc_native.py",
+      "line": 4,
+      "col": 1,
+      "severity": "error",
+      "code": "API001",
+      "message": "package 'pytest' is not installed in this environment",
+      "target": "",
+      "source": "from pytest import MonkeyPatch"
+    },
+    {
+      "path": "src/tests/integration_tests/user_tests/test_reverse_proxy_login.py",
+      "line": 1,
+      "col": 1,
+      "severity": "error",
+      "code": "API001",
+      "message": "package 'pytest' is not installed in this environment",
+      "target": "",
+      "source": "import pytest"
+    },
+    {
+      "path": "src/tests/integration_tests/user_tests/test_reverse_proxy_login.py",
+      "line": 3,
+      "col": 1,
+      "severity": "error",
+      "code": "API001",
+      "message": "package 'pytest' is not installed in this environment",
+      "target": "",
+      "source": "from pytest import MonkeyPatch"
+    },
+    {
+      "path": "src/tests/integration_tests/user_tests/test_reverse_proxy_login.py",
+      "line": 48,
+      "col": 12,
+      "severity": "warning",
+      "code": "API006",
+      "message": "'Any' has no method 'get' in Python 3.12: the code declares this type (a type hint or isinstance check).",
+      "target": "typing",
+      "source": "assert data.get(\"access_token\") is not None"
+    },
+    {
+      "path": "src/tests/integration_tests/user_tests/test_reverse_proxy_login.py",
+      "line": 63,
+      "col": 12,
+      "severity": "warning",
+      "code": "API006",
+      "message": "'Any' has no method 'get' in Python 3.12: the code declares this type (a type hint or isinstance check).",
+      "target": "typing",
+      "source": "assert response.json().get(\"access_token\") is not None"
+    },
+    {
+      "path": "src/tests/integration_tests/user_tests/test_user_api_token.py",
+      "line": 5,
+      "col": 1,
+      "severity": "error",
+      "code": "API001",
+      "message": "package 'pytest' is not installed in this environment",
+      "target": "",
+      "source": "from pytest import fixture"
+    },
+    {
+      "path": "src/tests/integration_tests/user_tests/test_user_crud.py",
+      "line": 1,
+      "col": 1,
+      "severity": "error",
+      "code": "API001",
+      "message": "package 'pytest' is not installed in this environment",
+      "target": "",
+      "source": "import pytest"
+    },
+    {
+      "path": "src/tests/integration_tests/user_tests/test_user_crud.py",
+      "line": 58,
+      "col": 16,
+      "severity": "warning",
+      "code": "API006",
+      "message": "'Any' has no method 'copy' in Python 3.12: the code declares this type (a type hint or isinstance check).",
+      "target": "typing",
+      "source": "tmp_user = user.copy()"
+    },
+    {
+      "path": "src/tests/integration_tests/user_tests/test_user_crud.py",
+      "line": 72,
+      "col": 20,
+      "severity": "warning",
+      "code": "API006",
+      "message": "'Any' has no method 'copy' in Python 3.12: the code declares this type (a type hint or isinstance check).",
+      "target": "typing",
+      "source": "tmp_user = user.copy()"
+    },
+    {
+      "path": "src/tests/integration_tests/user_tests/test_user_crud.py",
+      "line": 78,
+      "col": 16,
+      "severity": "warning",
+      "code": "API006",
+      "message": "'Any' has no method 'copy' in Python 3.12: the code declares this type (a type hint or isinstance check).",
+      "target": "typing",
+      "source": "tmp_user = user.copy()"
+    },
+    {
+      "path": "src/tests/integration_tests/user_tests/test_user_crud.py",
+      "line": 84,
+      "col": 16,
+      "severity": "warning",
+      "code": "API006",
+      "message": "'Any' has no method 'copy' in Python 3.12: the code declares this type (a type hint or isinstance check).",
+      "target": "typing",
+      "source": "tmp_user = user.copy()"
+    },
+    {
+      "path": "src/tests/integration_tests/user_tests/test_user_crud.py",
+      "line": 99,
+      "col": 16,
+      "severity": "warning",
+      "code": "API006",
+      "message": "'Any' has no method 'copy' in Python 3.12: the code declares this type (a type hint or isinstance check).",
+      "target": "typing",
+      "source": "tmp_user = admin.copy()"
+    },
+    {
+      "path": "src/tests/integration_tests/user_tests/test_user_crud.py",
+      "line": 105,
+      "col": 16,
+      "severity": "warning",
+      "code": "API006",
+      "message": "'Any' has no method 'copy' in Python 3.12: the code declares this type (a type hint or isinstance check).",
+      "target": "typing",
+      "source": "tmp_user = user.copy()"
+    },
+    {
+      "path": "src/tests/integration_tests/user_tests/test_user_crud.py",
+      "line": 113,
+      "col": 20,
+      "severity": "warning",
+      "code": "API006",
+      "message": "'Any' has no method 'copy' in Python 3.12: the code declares this type (a type hint or isinstance check).",
+      "target": "typing",
+      "source": "tmp_user = admin.copy()"
+    },
+    {
+      "path": "src/tests/integration_tests/user_tests/test_user_login.py",
+      "line": 5,
+      "col": 1,
+      "severity": "error",
+      "code": "API001",
+      "message": "package 'pytest' is not installed in this environment",
+      "target": "",
+      "source": "import pytest"
+    },
+    {
+      "path": "src/tests/integration_tests/user_tests/test_user_login.py",
+      "line": 272,
+      "col": 12,
+      "severity": "warning",
+      "code": "API006",
+      "message": "'Any' has no method 'get' in Python 3.12: the code declares this type (a type hint or isinstance check).",
+      "target": "typing",
+      "source": "assert data.get(\"access_token\") is not None"
+    },
+    {
+      "path": "src/tests/integration_tests/user_tests/test_user_login.py",
+      "line": 274,
+      "col": 90,
+      "severity": "warning",
+      "code": "API006",
+      "message": "'Any' has no method 'get' in Python 3.12: the code declares this type (a type hint or isinstance check).",
+      "target": "typing",
+      "source": "response = api_client.get(api_routes.users_self, headers={\"Authorization\": f\"Bearer {data.get('access_token')}\"})"
+    },
+    {
+      "path": "src/tests/integration_tests/user_tests/test_user_login.py",
+      "line": 278,
+      "col": 12,
+      "severity": "warning",
+      "code": "API006",
+      "message": "'Any' has no method 'get' in Python 3.12: the code declares this type (a type hint or isinstance check).",
+      "target": "typing",
+      "source": "assert data.get(\"username\") == \"bender\""
+    },
+    {
+      "path": "src/tests/integration_tests/user_tests/test_user_login.py",
+      "line": 279,
+      "col": 12,
+      "severity": "warning",
+      "code": "API006",
+      "message": "'Any' has no method 'get' in Python 3.12: the code declares this type (a type hint or isinstance check).",
+      "target": "typing",
+      "source": "assert data.get(\"fullName\") == \"Bender Bending Rodr\u00edguez\""
+    },
+    {
+      "path": "src/tests/integration_tests/user_tests/test_user_login.py",
+      "line": 280,
+      "col": 12,
+      "severity": "warning",
+      "code": "API006",
+      "message": "'Any' has no method 'get' in Python 3.12: the code declares this type (a type hint or isinstance check).",
+      "target": "typing",
+      "source": "assert data.get(\"email\") == \"bender@planetexpress.com\""
+    },
+    {
+      "path": "src/tests/integration_tests/user_tests/test_user_login.py",
+      "line": 281,
+      "col": 12,
+      "severity": "warning",
+      "code": "API006",
+      "message": "'Any' has no method 'get' in Python 3.12: the code declares this type (a type hint or isinstance check).",
+      "target": "typing",
+      "source": "assert data.get(\"admin\") is False"
+    },
+    {
+      "path": "src/tests/integration_tests/user_tests/test_user_login.py",
+      "line": 301,
+      "col": 12,
+      "severity": "warning",
+      "code": "API006",
+      "message": "'Any' has no method 'get' in Python 3.12: the code declares this type (a type hint or isinstance check).",
+      "target": "typing",
+      "source": "assert data.get(\"access_token\") is not None"
+    },
+    {
+      "path": "src/tests/integration_tests/user_tests/test_user_login.py",
+      "line": 303,
+      "col": 90,
+      "severity": "warning",
+      "code": "API006",
+      "message": "'Any' has no method 'get' in Python 3.12: the code declares this type (a type hint or isinstance check).",
+      "target": "typing",
+      "source": "response = api_client.get(api_routes.users_self, headers={\"Authorization\": f\"Bearer {data.get('access_token')}\"})"
+    },
+    {
+      "path": "src/tests/integration_tests/user_tests/test_user_login.py",
+      "line": 307,
+      "col": 12,
+      "severity": "warning",
+      "code": "API006",
+      "message": "'Any' has no method 'get' in Python 3.12: the code declares this type (a type hint or isinstance check).",
+      "target": "typing",
+      "source": "assert data.get(\"username\") == \"professor\""
+    },
+    {
+      "path": "src/tests/integration_tests/user_tests/test_user_login.py",
+      "line": 308,
+      "col": 12,
+      "severity": "warning",
+      "code": "API006",
+      "message": "'Any' has no method 'get' in Python 3.12: the code declares this type (a type hint or isinstance check).",
+      "target": "typing",
+      "source": "assert data.get(\"fullName\") == \"Hubert J. Farnsworth\""
+    },
+    {
+      "path": "src/tests/integration_tests/user_tests/test_user_login.py",
+      "line": 309,
+      "col": 12,
+      "severity": "warning",
+      "code": "API006",
+      "message": "'Any' has no method 'get' in Python 3.12: the code declares this type (a type hint or isinstance check).",
+      "target": "typing",
+      "source": "assert data.get(\"email\") in [\"professor@planetexpress.com\", \"hubert@planetexpress.com\"]"
+    },
+    {
+      "path": "src/tests/integration_tests/user_tests/test_user_login.py",
+      "line": 310,
+      "col": 12,
+      "severity": "warning",
+      "code": "API006",
+      "message": "'Any' has no method 'get' in Python 3.12: the code declares this type (a type hint or isinstance check).",
+      "target": "typing",
+      "source": "assert data.get(\"admin\") is True"
+    },
+    {
+      "path": "src/tests/integration_tests/user_tests/test_user_login.py",
+      "line": 333,
+      "col": 12,
+      "severity": "warning",
+      "code": "API006",
+      "message": "'Any' has no method 'get' in Python 3.12: the code declares this type (a type hint or isinstance check).",
+      "target": "typing",
+      "source": "assert data.get(\"access_token\") is not None"
+    },
+    {
+      "path": "src/tests/integration_tests/user_tests/test_user_login.py",
+      "line": 335,
+      "col": 90,
+      "severity": "warning",
+      "code": "API006",
+      "message": "'Any' has no method 'get' in Python 3.12: the code declares this type (a type hint or isinstance check).",
+      "target": "typing",
+      "source": "response = api_client.get(api_routes.users_self, headers={\"Authorization\": f\"Bearer {data.get('access_token')}\"})"
+    },
+    {
+      "path": "src/tests/integration_tests/user_tests/test_user_login.py",
+      "line": 339,
+      "col": 12,
+      "severity": "warning",
+      "code": "API006",
+      "message": "'Any' has no method 'get' in Python 3.12: the code declares this type (a type hint or isinstance check).",
+      "target": "typing",
+      "source": "assert data.get(\"username\") == \"bender\""
+    },
+    {
+      "path": "src/tests/integration_tests/user_tests/test_user_login.py",
+      "line": 340,
+      "col": 12,
+      "severity": "warning",
+      "code": "API006",
+      "message": "'Any' has no method 'get' in Python 3.12: the code declares this type (a type hint or isinstance check).",
+      "target": "typing",
+      "source": "assert data.get(\"fullName\") == \"Bender Bending Rodr\u00edguez\""
+    },
+    {
+      "path": "src/tests/integration_tests/user_tests/test_user_login.py",
+      "line": 341,
+      "col": 12,
+      "severity": "warning",
+      "code": "API006",
+      "message": "'Any' has no method 'get' in Python 3.12: the code declares this type (a type hint or isinstance check).",
+      "target": "typing",
+      "source": "assert data.get(\"email\") == \"bender@planetexpress.com\""
+    },
+    {
+      "path": "src/tests/integration_tests/user_tests/test_user_login.py",
+      "line": 342,
+      "col": 12,
+      "severity": "warning",
+      "code": "API006",
+      "message": "'Any' has no method 'get' in Python 3.12: the code declares this type (a type hint or isinstance check).",
+      "target": "typing",
+      "source": "assert data.get(\"admin\") is False"
+    },
+    {
+      "path": "src/tests/integration_tests/user_tests/test_user_login.py",
+      "line": 360,
+      "col": 12,
+      "severity": "warning",
+      "code": "API006",
+      "message": "'Any' has no method 'get' in Python 3.12: the code declares this type (a type hint or isinstance check).",
+      "target": "typing",
+      "source": "assert data.get(\"access_token\") is not None"
+    },
+    {
+      "path": "src/tests/integration_tests/user_tests/test_user_login.py",
+      "line": 362,
+      "col": 90,
+      "severity": "warning",
+      "code": "API006",
+      "message": "'Any' has no method 'get' in Python 3.12: the code declares this type (a type hint or isinstance check).",
+      "target": "typing",
+      "source": "response = api_client.get(api_routes.users_self, headers={\"Authorization\": f\"Bearer {data.get('access_token')}\"})"
+    },
+    {
+      "path": "src/tests/integration_tests/user_tests/test_user_login.py",
+      "line": 366,
+      "col": 12,
+      "severity": "warning",
+      "code": "API006",
+      "message": "'Any' has no method 'get' in Python 3.12: the code declares this type (a type hint or isinstance check).",
+      "target": "typing",
+      "source": "assert data.get(\"username\") == \"bender\""
+    },
+    {
+      "path": "src/tests/integration_tests/user_tests/test_user_login.py",
+      "line": 367,
+      "col": 12,
+      "severity": "warning",
+      "code": "API006",
+      "message": "'Any' has no method 'get' in Python 3.12: the code declares this type (a type hint or isinstance check).",
+      "target": "typing",
+      "source": "assert data.get(\"fullName\") == \"Bender Bending Rodr\u00edguez\""
+    },
+    {
+      "path": "src/tests/integration_tests/user_tests/test_user_login.py",
+      "line": 368,
+      "col": 12,
+      "severity": "warning",
+      "code": "API006",
+      "message": "'Any' has no method 'get' in Python 3.12: the code declares this type (a type hint or isinstance check).",
+      "target": "typing",
+      "source": "assert data.get(\"email\") == \"bender@planetexpress.com\""
+    },
+    {
+      "path": "src/tests/integration_tests/user_tests/test_user_login.py",
+      "line": 369,
+      "col": 12,
+      "severity": "warning",
+      "code": "API006",
+      "message": "'Any' has no method 'get' in Python 3.12: the code declares this type (a type hint or isinstance check).",
+      "target": "typing",
+      "source": "assert data.get(\"admin\") is False"
+    },
+    {
+      "path": "src/tests/integration_tests/user_tests/test_user_login.py",
+      "line": 386,
+      "col": 12,
+      "severity": "warning",
+      "code": "API006",
+      "message": "'Any' has no method 'get' in Python 3.12: the code declares this type (a type hint or isinstance check).",
+      "target": "typing",
+      "source": "assert data.get(\"access_token\") is not None"
+    },
+    {
+      "path": "src/tests/integration_tests/user_tests/test_user_login.py",
+      "line": 388,
+      "col": 90,
+      "severity": "warning",
+      "code": "API006",
+      "message": "'Any' has no method 'get' in Python 3.12: the code declares this type (a type hint or isinstance check).",
+      "target": "typing",
+      "source": "response = api_client.get(api_routes.users_self, headers={\"Authorization\": f\"Bearer {data.get('access_token')}\"})"
+    },
+    {
+      "path": "src/tests/integration_tests/user_tests/test_user_login.py",
+      "line": 392,
+      "col": 12,
+      "severity": "warning",
+      "code": "API006",
+      "message": "'Any' has no method 'get' in Python 3.12: the code declares this type (a type hint or isinstance check).",
+      "target": "typing",
+      "source": "assert data.get(\"username\") == \"amy\""
+    },
+    {
+      "path": "src/tests/integration_tests/user_tests/test_user_login.py",
+      "line": 393,
+      "col": 12,
+      "severity": "warning",
+      "code": "API006",
+      "message": "'Any' has no method 'get' in Python 3.12: the code declares this type (a type hint or isinstance check).",
+      "target": "typing",
+      "source": "assert data.get(\"fullName\") == \"Amy Wong\""
+    },
+    {
+      "path": "src/tests/integration_tests/user_tests/test_user_login.py",
+      "line": 394,
+      "col": 12,
+      "severity": "warning",
+      "code": "API006",
+      "message": "'Any' has no method 'get' in Python 3.12: the code declares this type (a type hint or isinstance check).",
+      "target": "typing",
+      "source": "assert data.get(\"email\") == \"amy@planetexpress.com\""
+    },
+    {
+      "path": "src/tests/integration_tests/user_tests/test_user_login.py",
+      "line": 395,
+      "col": 12,
+      "severity": "warning",
+      "code": "API006",
+      "message": "'Any' has no method 'get' in Python 3.12: the code declares this type (a type hint or isinstance check).",
+      "target": "typing",
+      "source": "assert data.get(\"admin\") is False"
+    },
+    {
+      "path": "src/tests/integration_tests/user_tests/test_user_login.py",
+      "line": 412,
+      "col": 12,
+      "severity": "warning",
+      "code": "API006",
+      "message": "'Any' has no method 'get' in Python 3.12: the code declares this type (a type hint or isinstance check).",
+      "target": "typing",
+      "source": "assert data.get(\"access_token\") is not None"
+    },
+    {
+      "path": "src/tests/integration_tests/user_tests/test_user_login.py",
+      "line": 414,
+      "col": 90,
+      "severity": "warning",
+      "code": "API006",
+      "message": "'Any' has no method 'get' in Python 3.12: the code declares this type (a type hint or isinstance check).",
+      "target": "typing",
+      "source": "response = api_client.get(api_routes.users_self, headers={\"Authorization\": f\"Bearer {data.get('access_token')}\"})"
+    },
+    {
+      "path": "src/tests/integration_tests/user_tests/test_user_login.py",
+      "line": 418,
+      "col": 12,
+      "severity": "warning",
+      "code": "API006",
+      "message": "'Any' has no method 'get' in Python 3.12: the code declares this type (a type hint or isinstance check).",
+      "target": "typing",
+      "source": "assert data.get(\"username\") == \"bender\""
+    },
+    {
+      "path": "src/tests/integration_tests/user_tests/test_user_login.py",
+      "line": 419,
+      "col": 12,
+      "severity": "warning",
+      "code": "API006",
+      "message": "'Any' has no method 'get' in Python 3.12: the code declares this type (a type hint or isinstance check).",
+      "target": "typing",
+      "source": "assert data.get(\"fullName\") == \"Bender Bending Rodr\u00edguez\""
+    },
+    {
+      "path": "src/tests/integration_tests/user_tests/test_user_login.py",
+      "line": 420,
+      "col": 12,
+      "severity": "warning",
+      "code": "API006",
+      "message": "'Any' has no method 'get' in Python 3.12: the code declares this type (a type hint or isinstance check).",
+      "target": "typing",
+      "source": "assert data.get(\"email\") == \"bender@planetexpress.com\""
+    },
+    {
+      "path": "src/tests/integration_tests/user_tests/test_user_login.py",
+      "line": 421,
+      "col": 12,
+      "severity": "warning",
+      "code": "API006",
+      "message": "'Any' has no method 'get' in Python 3.12: the code declares this type (a type hint or isinstance check).",
+      "target": "typing",
+      "source": "assert data.get(\"admin\") is False"
+    },
+    {
+      "path": "src/tests/integration_tests/user_tests/test_user_login.py",
+      "line": 441,
+      "col": 12,
+      "severity": "warning",
+      "code": "API006",
+      "message": "'Any' has no method 'get' in Python 3.12: the code declares this type (a type hint or isinstance check).",
+      "target": "typing",
+      "source": "assert data.get(\"access_token\") is not None"
+    },
+    {
+      "path": "src/tests/integration_tests/user_tests/test_user_login.py",
+      "line": 443,
+      "col": 90,
+      "severity": "warning",
+      "code": "API006",
+      "message": "'Any' has no method 'get' in Python 3.12: the code declares this type (a type hint or isinstance check).",
+      "target": "typing",
+      "source": "response = api_client.get(api_routes.users_self, headers={\"Authorization\": f\"Bearer {data.get('access_token')}\"})"
+    },
+    {
+      "path": "src/tests/integration_tests/user_tests/test_user_login.py",
+      "line": 447,
+      "col": 12,
+      "severity": "warning",
+      "code": "API006",
+      "message": "'Any' has no method 'get' in Python 3.12: the code declares this type (a type hint or isinstance check).",
+      "target": "typing",
+      "source": "assert data.get(\"username\") == \"professor\""
+    },
+    {
+      "path": "src/tests/integration_tests/user_tests/test_user_login.py",
+      "line": 448,
+      "col": 12,
+      "severity": "warning",
+      "code": "API006",
+      "message": "'Any' has no method 'get' in Python 3.12: the code declares this type (a type hint or isinstance check).",
+      "target": "typing",
+      "source": "assert data.get(\"fullName\") == \"Hubert J. Farnsworth\""
+    },
+    {
+      "path": "src/tests/integration_tests/user_tests/test_user_login.py",
+      "line": 449,
+      "col": 12,
+      "severity": "warning",
+      "code": "API006",
+      "message": "'Any' has no method 'get' in Python 3.12: the code declares this type (a type hint or isinstance check).",
+      "target": "typing",
+      "source": "assert data.get(\"email\") in [\"professor@planetexpress.com\", \"hubert@planetexpress.com\"]"
+    },
+    {
+      "path": "src/tests/integration_tests/user_tests/test_user_login.py",
+      "line": 450,
+      "col": 12,
+      "severity": "warning",
+      "code": "API006",
+      "message": "'Any' has no method 'get' in Python 3.12: the code declares this type (a type hint or isinstance check).",
+      "target": "typing",
+      "source": "assert data.get(\"admin\") is True"
+    },
+    {
+      "path": "src/tests/integration_tests/user_tests/test_user_password_services.py",
+      "line": 4,
+      "col": 1,
+      "severity": "error",
+      "code": "API001",
+      "message": "package 'pytest' is not installed in this environment",
+      "target": "",
+      "source": "import pytest"
+    },
+    {
+      "path": "src/tests/multitenant_tests/test_multitenant_cases.py",
+      "line": 1,
+      "col": 1,
+      "severity": "error",
+      "code": "API001",
+      "message": "package 'pytest' is not installed in this environment",
+      "target": "",
+      "source": "import pytest"
+    },
+    {
+      "path": "src/tests/unit_tests/core/security/auth_cache/test_auth_cache.py",
+      "line": 5,
+      "col": 1,
+      "severity": "error",
+      "code": "API001",
+      "message": "package 'pytest' is not installed in this environment",
+      "target": "",
+      "source": "import pytest"
+    },
+    {
+      "path": "src/tests/unit_tests/core/security/auth_cache/test_auth_cache_integration.py",
+      "line": 3,
+      "col": 1,
+      "severity": "error",
+      "code": "API001",
+      "message": "package 'pytest' is not installed in this environment",
+      "target": "",
+      "source": "import pytest"
+    },
+    {
+      "path": "src/tests/unit_tests/core/security/providers/test_openid_provider.py",
+      "line": 7,
+      "col": 1,
+      "severity": "error",
+      "code": "API001",
+      "message": "package 'httpx' is not installed in this environment",
+      "target": "",
+      "source": "import httpx"
+    },
+    {
+      "path": "src/tests/unit_tests/core/security/providers/test_openid_provider.py",
+      "line": 8,
+      "col": 1,
+      "severity": "error",
+      "code": "API001",
+      "message": "package 'pytest' is not installed in this environment",
+      "target": "",
+      "source": "import pytest"
+    },
+    {
+      "path": "src/tests/unit_tests/core/security/providers/test_openid_provider.py",
+      "line": 10,
+      "col": 1,
+      "severity": "error",
+      "code": "API001",
+      "message": "package 'pytest' is not installed in this environment",
+      "target": "",
+      "source": "from pytest import MonkeyPatch, Session"
+    },
+    {
+      "path": "src/tests/unit_tests/core/security/providers/test_reverse_proxy_provider.py",
+      "line": 1,
+      "col": 1,
+      "severity": "error",
+      "code": "API001",
+      "message": "package 'pytest' is not installed in this environment",
+      "target": "",
+      "source": "import pytest"
+    },
+    {
+      "path": "src/tests/unit_tests/core/security/providers/test_reverse_proxy_provider.py",
+      "line": 2,
+      "col": 1,
+      "severity": "error",
+      "code": "API001",
+      "message": "package 'pytest' is not installed in this environment",
+      "target": "",
+      "source": "from pytest import MonkeyPatch"
+    },
+    {
+      "path": "src/tests/unit_tests/core/settings/test_branding.py",
+      "line": 3,
+      "col": 1,
+      "severity": "error",
+      "code": "API001",
+      "message": "package 'pytest' is not installed in this environment",
+      "target": "",
+      "source": "from pytest import MonkeyPatch"
+    },
+    {
+      "path": "src/tests/unit_tests/core/test_dependencies.py",
+      "line": 3,
+      "col": 1,
+      "severity": "error",
+      "code": "API001",
+      "message": "package 'pytest' is not installed in this environment",
+      "target": "",
+      "source": "import pytest"
+    },
+    {
+      "path": "src/tests/unit_tests/core/test_release_checker.py",
+      "line": 3,
+      "col": 1,
+      "severity": "error",
+      "code": "API001",
+      "message": "package 'pytest' is not installed in this environment",
+      "target": "",
+      "source": "import pytest"
+    },
+    {
+      "path": "src/tests/unit_tests/core/test_security.py",
+      "line": 1,
+      "col": 1,
+      "severity": "error",
+      "code": "API001",
+      "message": "package 'pytest' is not installed in this environment",
+      "target": "",
+      "source": "from pytest import MonkeyPatch"
+    },
+    {
+      "path": "src/tests/unit_tests/ingredient_parser/test_unit_utils.py",
+      "line": 2,
+      "col": 1,
+      "severity": "error",
+      "code": "API001",
+      "message": "package 'pytest' is not installed in this environment",
+      "target": "",
+      "source": "import pytest"
+    },
+    {
+      "path": "src/tests/unit_tests/pkgs/safehttp/test_fetch.py",
+      "line": 4,
+      "col": 1,
+      "severity": "error",
+      "code": "API001",
+      "message": "package 'httpx' is not installed in this environment",
+      "target": "",
+      "source": "import httpx"
+    },
+    {
+      "path": "src/tests/unit_tests/pkgs/safehttp/test_fetch.py",
+      "line": 5,
+      "col": 1,
+      "severity": "error",
+      "code": "API001",
+      "message": "package 'pytest' is not installed in this environment",
+      "target": "",
+      "source": "import pytest"
+    },
+    {
+      "path": "src/tests/unit_tests/pkgs/safehttp/test_flaresolverr.py",
+      "line": 1,
+      "col": 1,
+      "severity": "error",
+      "code": "API001",
+      "message": "package 'httpx' is not installed in this environment",
+      "target": "",
+      "source": "import httpx"
+    },
+    {
+      "path": "src/tests/unit_tests/pkgs/safehttp/test_flaresolverr.py",
+      "line": 2,
+      "col": 1,
+      "severity": "error",
+      "code": "API001",
+      "message": "package 'pytest' is not installed in this environment",
+      "target": "",
+      "source": "import pytest"
+    },
+    {
+      "path": "src/tests/unit_tests/pkgs/safehttp/test_transport.py",
+      "line": 6,
+      "col": 1,
+      "severity": "error",
+      "code": "API001",
+      "message": "package 'httpx' is not installed in this environment",
+      "target": "",
+      "source": "import httpx"
+    },
+    {
+      "path": "src/tests/unit_tests/pkgs/safehttp/test_transport.py",
+      "line": 7,
+      "col": 1,
+      "severity": "error",
+      "code": "API001",
+      "message": "package 'pytest' is not installed in this environment",
+      "target": "",
+      "source": "import pytest"
+    },
+    {
+      "path": "src/tests/unit_tests/pkgs/test_archive.py",
+      "line": 6,
+      "col": 1,
+      "severity": "error",
+      "code": "API001",
+      "message": "package 'pytest' is not installed in this environment",
+      "target": "",
+      "source": "import pytest"
+    },
+    {
+      "path": "src/tests/unit_tests/repository_tests/test_cookbook_repository.py",
+      "line": 3,
+      "col": 1,
+      "severity": "error",
+      "code": "API001",
+      "message": "package 'pytest' is not installed in this environment",
+      "target": "",
+      "source": "import pytest"
+    },
+    {
+      "path": "src/tests/unit_tests/repository_tests/test_pagination.py",
+      "line": 8,
+      "col": 1,
+      "severity": "error",
+      "code": "API001",
+      "message": "package 'pytest' is not installed in this environment",
+      "target": "",
+      "source": "import pytest"
+    },
+    {
+      "path": "src/tests/unit_tests/repository_tests/test_pagination.py",
+      "line": 12,
+      "col": 1,
+      "severity": "error",
+      "code": "API001",
+      "message": "package 'freezegun' is not installed in this environment",
+      "target": "",
+      "source": "from freezegun import freeze_time"
+    },
+    {
+      "path": "src/tests/unit_tests/repository_tests/test_query_filter_builder.py",
+      "line": 1,
+      "col": 1,
+      "severity": "error",
+      "code": "API001",
+      "message": "package 'pytest' is not installed in this environment",
+      "target": "",
+      "source": "import pytest"
+    },
+    {
+      "path": "src/tests/unit_tests/repository_tests/test_recipe_repository.py",
+      "line": 5,
+      "col": 1,
+      "severity": "error",
+      "code": "API001",
+      "message": "package 'pytest' is not installed in this environment",
+      "target": "",
+      "source": "import pytest"
+    },
+    {
+      "path": "src/tests/unit_tests/repository_tests/test_search.py",
+      "line": 3,
+      "col": 1,
+      "severity": "error",
+      "code": "API001",
+      "message": "package 'pytest' is not installed in this environment",
+      "target": "",
+      "source": "import pytest"
+    },
+    {
+      "path": "src/tests/unit_tests/repository_tests/test_unit_repository.py",
+      "line": 3,
+      "col": 1,
+      "severity": "error",
+      "code": "API001",
+      "message": "package 'pytest' is not installed in this environment",
+      "target": "",
+      "source": "import pytest"
+    },
+    {
+      "path": "src/tests/unit_tests/schema_tests/test_ai_providers.py",
+      "line": 3,
+      "col": 1,
+      "severity": "error",
+      "code": "API001",
+      "message": "package 'pytest' is not installed in this environment",
+      "target": "",
+      "source": "import pytest"
+    },
+    {
+      "path": "src/tests/unit_tests/schema_tests/test_ingredient_substitutions.py",
+      "line": 3,
+      "col": 1,
+      "severity": "error",
+      "code": "API001",
+      "message": "package 'pytest' is not installed in this environment",
+      "target": "",
+      "source": "import pytest"
+    },
+    {
+      "path": "src/tests/unit_tests/schema_tests/test_meal_plan.py",
+      "line": 3,
+      "col": 1,
+      "severity": "error",
+      "code": "API001",
+      "message": "package 'pytest' is not installed in this environment",
+      "target": "",
+      "source": "import pytest"
+    },
+    {
+      "path": "src/tests/unit_tests/schema_tests/test_openai_base.py",
+      "line": 2,
+      "col": 1,
+      "severity": "error",
+      "code": "API001",
+      "message": "package 'pytest' is not installed in this environment",
+      "target": "",
+      "source": "import pytest"
+    },
+    {
+      "path": "src/tests/unit_tests/schema_tests/test_recipe.py",
+      "line": 4,
+      "col": 1,
+      "severity": "error",
+      "code": "API001",
+      "message": "package 'pytest' is not installed in this environment",
+      "target": "",
+      "source": "import pytest"
+    },
+    {
+      "path": "src/tests/unit_tests/schema_tests/test_recipe_timeline_event_timestamp.py",
+      "line": 4,
+      "col": 1,
+      "severity": "error",
+      "code": "API001",
+      "message": "package 'freezegun' is not installed in this environment",
+      "target": "",
+      "source": "from freezegun import freeze_time"
+    },
+    {
+      "path": "src/tests/unit_tests/services_tests/ingredient_parser/conftest.py",
+      "line": 1,
+      "col": 1,
+      "severity": "error",
+      "code": "API001",
+      "message": "package 'pytest' is not installed in this environment",
+      "target": "",
+      "source": "import pytest"
+    },
+    {
+      "path": "src/tests/unit_tests/services_tests/ingredient_parser/test_brute_parser.py",
+      "line": 3,
+      "col": 1,
+      "severity": "error",
+      "code": "API001",
+      "message": "package 'pytest' is not installed in this environment",
+      "target": "",
+      "source": "import pytest"
+    },
+    {
+      "path": "src/tests/unit_tests/services_tests/ingredient_parser/test_nlp_parser.py",
+      "line": 6,
+      "col": 1,
+      "severity": "error",
+      "code": "API001",
+      "message": "package 'pytest' is not installed in this environment",
+      "target": "",
+      "source": "import pytest"
+    },
+    {
+      "path": "src/tests/unit_tests/services_tests/ingredient_parser/test_openai_parser.py",
+      "line": 7,
+      "col": 1,
+      "severity": "error",
+      "code": "API001",
+      "message": "package 'pytest' is not installed in this environment",
+      "target": "",
+      "source": "import pytest"
+    },
+    {
+      "path": "src/tests/unit_tests/services_tests/scraper_tests/test_cleaner.py",
+      "line": 5,
+      "col": 1,
+      "severity": "error",
+      "code": "API001",
+      "message": "package 'pytest' is not installed in this environment",
+      "target": "",
+      "source": "import pytest"
+    },
+    {
+      "path": "src/tests/unit_tests/services_tests/scraper_tests/test_cleaner.py",
+      "line": 6,
+      "col": 1,
+      "severity": "error",
+      "code": "API001",
+      "message": "package 'recipe_scrapers' is not installed in this environment",
+      "target": "",
+      "source": "from recipe_scrapers import scrape_html"
+    },
+    {
+      "path": "src/tests/unit_tests/services_tests/scraper_tests/test_cleaner_parts.py",
+      "line": 5,
+      "col": 1,
+      "severity": "error",
+      "code": "API001",
+      "message": "package 'pytest' is not installed in this environment",
+      "target": "",
+      "source": "import pytest"
+    },
+    {
+      "path": "src/tests/unit_tests/services_tests/scraper_tests/test_scraper.py",
+      "line": 3,
+      "col": 1,
+      "severity": "error",
+      "code": "API001",
+      "message": "package 'pytest' is not installed in this environment",
+      "target": "",
+      "source": "import pytest"
+    },
+    {
+      "path": "src/tests/unit_tests/services_tests/scraper_tests/test_scraper_flaresolverr_fallback.py",
+      "line": 3,
+      "col": 1,
+      "severity": "error",
+      "code": "API001",
+      "message": "package 'httpx' is not installed in this environment",
+      "target": "",
+      "source": "import httpx"
+    },
+    {
+      "path": "src/tests/unit_tests/services_tests/scraper_tests/test_scraper_flaresolverr_fallback.py",
+      "line": 4,
+      "col": 1,
+      "severity": "error",
+      "code": "API001",
+      "message": "package 'pytest' is not installed in this environment",
+      "target": "",
+      "source": "import pytest"
+    },
+    {
+      "path": "src/tests/unit_tests/services_tests/scraper_tests/test_scraper_strategies.py",
+      "line": 4,
+      "col": 1,
+      "severity": "error",
+      "code": "API001",
+      "message": "package 'pytest' is not installed in this environment",
+      "target": "",
+      "source": "import pytest"
+    },
+    {
+      "path": "src/tests/unit_tests/services_tests/scraper_tests/test_scraper_strategies.py",
+      "line": 5,
+      "col": 1,
+      "severity": "error",
+      "code": "API001",
+      "message": "package 'recipe_scrapers' is not installed in this environment",
+      "target": "",
+      "source": "from recipe_scrapers import scrape_html"
+    },
+    {
+      "path": "src/tests/unit_tests/services_tests/scraper_tests/test_url_identity.py",
+      "line": 4,
+      "col": 1,
+      "severity": "error",
+      "code": "API001",
+      "message": "package 'httpx' is not installed in this environment",
+      "target": "",
+      "source": "import httpx"
+    },
+    {
+      "path": "src/tests/unit_tests/services_tests/scraper_tests/test_url_identity.py",
+      "line": 5,
+      "col": 1,
+      "severity": "error",
+      "code": "API001",
+      "message": "package 'pytest' is not installed in this environment",
+      "target": "",
+      "source": "import pytest"
+    },
+    {
+      "path": "src/tests/unit_tests/services_tests/test_compile_source.py",
+      "line": 4,
+      "col": 1,
+      "severity": "error",
+      "code": "API001",
+      "message": "package 'httpx' is not installed in this environment",
+      "target": "",
+      "source": "import httpx"
+    },
+    {
+      "path": "src/tests/unit_tests/services_tests/test_compile_source.py",
+      "line": 5,
+      "col": 1,
+      "severity": "error",
+      "code": "API001",
+      "message": "package 'pytest' is not installed in this environment",
+      "target": "",
+      "source": "import pytest"
+    },
+    {
+      "path": "src/tests/unit_tests/services_tests/test_email_service.py",
+      "line": 4,
+      "col": 1,
+      "severity": "error",
+      "code": "API001",
+      "message": "package 'pytest' is not installed in this environment",
+      "target": "",
+      "source": "import pytest"
+    },
+    {
+      "path": "src/tests/unit_tests/services_tests/test_enrich_instructions.py",
+      "line": 3,
+      "col": 1,
+      "severity": "error",
+      "code": "API001",
+      "message": "package 'pytest' is not installed in this environment",
+      "target": "",
+      "source": "import pytest"
+    },
+    {
+      "path": "src/tests/unit_tests/services_tests/test_mealie_export.py",
+      "line": 3,
+      "col": 1,
+      "severity": "error",
+      "code": "API001",
+      "message": "package 'pytest' is not installed in this environment",
+      "target": "",
+      "source": "import pytest"
+    },
+    {
+      "path": "src/tests/unit_tests/services_tests/test_migration_extract_zip.py",
+      "line": 4,
+      "col": 1,
+      "severity": "error",
+      "code": "API001",
+      "message": "package 'pytest' is not installed in this environment",
+      "target": "",
+      "source": "import pytest"
+    },
+    {
+      "path": "src/tests/unit_tests/services_tests/test_openai_service.py",
+      "line": 9,
+      "col": 1,
+      "severity": "error",
+      "code": "API001",
+      "message": "package 'httpx' is not installed in this environment",
+      "target": "",
+      "source": "import httpx"
+    },
+    {
+      "path": "src/tests/unit_tests/services_tests/test_openai_service.py",
+      "line": 11,
+      "col": 1,
+      "severity": "error",
+      "code": "API001",
+      "message": "package 'pytest' is not installed in this environment",
+      "target": "",
+      "source": "import pytest"
+    },
+    {
+      "path": "src/tests/unit_tests/services_tests/test_organizer_resolver.py",
+      "line": 1,
+      "col": 1,
+      "severity": "error",
+      "code": "API001",
+      "message": "package 'pytest' is not installed in this environment",
+      "target": "",
+      "source": "import pytest"
+    },
+    {
+      "path": "src/tests/unit_tests/services_tests/test_recipe_data_service.py",
+      "line": 4,
+      "col": 1,
+      "severity": "error",
+      "code": "API001",
+      "message": "package 'httpx' is not installed in this environment",
+      "target": "",
+      "source": "import httpx"
+    },
+    {
+      "path": "src/tests/unit_tests/services_tests/test_recipe_data_service.py",
+      "line": 5,
+      "col": 1,
+      "severity": "error",
+      "code": "API001",
+      "message": "package 'pytest' is not installed in this environment",
+      "target": "",
+      "source": "import pytest"
+    },
+    {
+      "path": "src/tests/unit_tests/services_tests/test_recipe_import_workflow.py",
+      "line": 5,
+      "col": 1,
+      "severity": "error",
+      "code": "API001",
+      "message": "package 'httpx' is not installed in this environment",
+      "target": "",
+      "source": "import httpx"
+    },
+    {
+      "path": "src/tests/unit_tests/services_tests/test_recipe_import_workflow.py",
+      "line": 6,
+      "col": 1,
+      "severity": "error",
+      "code": "API001",
+      "message": "package 'pytest' is not installed in this environment",
+      "target": "",
+      "source": "import pytest"
+    },
+    {
+      "path": "src/tests/unit_tests/services_tests/test_transcription.py",
+      "line": 3,
+      "col": 1,
+      "severity": "error",
+      "code": "API001",
+      "message": "package 'pytest' is not installed in this environment",
+      "target": "",
+      "source": "import pytest"
+    },
+    {
+      "path": "src/tests/unit_tests/services_tests/test_translate_recipe.py",
+      "line": 4,
+      "col": 1,
+      "severity": "error",
+      "code": "API001",
+      "message": "package 'pytest' is not installed in this environment",
+      "target": "",
+      "source": "import pytest"
+    },
+    {
+      "path": "src/tests/unit_tests/services_tests/user_services/test_user_service.py",
+      "line": 3,
+      "col": 1,
+      "severity": "error",
+      "code": "API001",
+      "message": "package 'pytest' is not installed in this environment",
+      "target": "",
+      "source": "import pytest"
+    },
+    {
+      "path": "src/tests/unit_tests/test_body_size_limit_middleware.py",
+      "line": 3,
+      "col": 1,
+      "severity": "error",
+      "code": "API001",
+      "message": "package 'pytest' is not installed in this environment",
+      "target": "",
+      "source": "import pytest"
+    },
+    {
+      "path": "src/tests/unit_tests/test_clear_legacy_organizer_join_tables_migration.py",
+      "line": 48,
+      "col": 24,
+      "severity": "warning",
+      "code": "API006",
+      "message": "'Any' has no method 'has_table' in Python 3.12: the code declares this type (a type hint or isinstance check).",
+      "target": "typing",
+      "source": "assert inspector.has_table(table), f\"{table} should be kept\""
+    },
+    {
+      "path": "src/tests/unit_tests/test_code_generation.py",
+      "line": 7,
+      "col": 1,
+      "severity": "error",
+      "code": "API001",
+      "message": "package 'pytest' is not installed in this environment",
+      "target": "",
+      "source": "import pytest"
+    },
+    {
+      "path": "src/tests/unit_tests/test_code_generation.py",
+      "line": 9,
+      "col": 1,
+      "severity": "error",
+      "code": "API001",
+      "message": "package 'pydantic2ts' is not installed in this environment",
+      "target": "",
+      "source": "from pydantic2ts.cli.script import generate_json_schema_v2"
+    },
+    {
+      "path": "src/tests/unit_tests/test_config.py",
+      "line": 7,
+      "col": 1,
+      "severity": "error",
+      "code": "API001",
+      "message": "package 'pytest' is not installed in this environment",
+      "target": "",
+      "source": "import pytest"
+    },
+    {
+      "path": "src/tests/unit_tests/test_drop_recipe_cook_time_migration.py",
+      "line": 43,
+      "col": 53,
+      "severity": "warning",
+      "code": "API006",
+      "message": "'Any' has no method 'get_columns' in Python 3.12: the code declares this type (a type hint or isinstance check).",
+      "target": "typing",
+      "source": "columns = {column[\"name\"] for column in sa.inspect(connection).get_columns(\"recipes\")}"
+    },
+    {
+      "path": "src/tests/unit_tests/test_locale_config.py",
+      "line": 1,
+      "col": 1,
+      "severity": "error",
+      "code": "API001",
+      "message": "package 'pytest' is not installed in this environment",
+      "target": "",
+      "source": "import pytest"
+    },
+    {
+      "path": "src/tests/unit_tests/test_main.py",
+      "line": 6,
+      "col": 1,
+      "severity": "error",
+      "code": "API001",
+      "message": "package 'pytest' is not installed in this environment",
+      "target": "",
+      "source": "import pytest"
+    },
+    {
+      "path": "src/tests/unit_tests/test_meal_plan_recipe_scale_migration.py",
+      "line": 14,
+      "col": 42,
+      "severity": "warning",
+      "code": "API006",
+      "message": "'Any' has no method 'get_columns' in Python 3.12: the code declares this type (a type hint or isinstance check).",
+      "target": "typing",
+      "source": "return {column[\"name\"] for column in sa.inspect(connection).get_columns(\"group_meal_plans\")}"
+    },
+    {
+      "path": "src/tests/unit_tests/test_oidc_native_client.py",
+      "line": 4,
+      "col": 1,
+      "severity": "error",
+      "code": "API001",
+      "message": "package 'pytest' is not installed in this environment",
+      "target": "",
+      "source": "from pytest import LogCaptureFixture, MonkeyPatch"
+    },
+    {
+      "path": "src/tests/unit_tests/test_oidc_redirect_url.py",
+      "line": 1,
+      "col": 1,
+      "severity": "error",
+      "code": "API001",
+      "message": "package 'pytest' is not installed in this environment",
+      "target": "",
+      "source": "import pytest"
+    },
+    {
+      "path": "src/tests/unit_tests/test_oidc_ssl.py",
+      "line": 4,
+      "col": 1,
+      "severity": "error",
+      "code": "API001",
+      "message": "package 'pytest' is not installed in this environment",
+      "target": "",
+      "source": "from pytest import MonkeyPatch"
+    },
+    {
+      "path": "src/tests/unit_tests/test_recipe_parser.py",
+      "line": 1,
+      "col": 1,
+      "severity": "error",
+      "code": "API001",
+      "message": "package 'pytest' is not installed in this environment",
+      "target": "",
+      "source": "import pytest"
+    },
+    {
+      "path": "src/tests/unit_tests/test_recipe_step_duration.py",
+      "line": 6,
+      "col": 1,
+      "severity": "error",
+      "code": "API001",
+      "message": "package 'pytest' is not installed in this environment",
+      "target": "",
+      "source": "import pytest"
+    },
+    {
+      "path": "src/tests/unit_tests/test_security.py",
+      "line": 5,
+      "col": 1,
+      "severity": "error",
+      "code": "API001",
+      "message": "package 'ldap' is not installed in this environment",
+      "target": "",
+      "source": "import ldap"
+    },
+    {
+      "path": "src/tests/unit_tests/test_security.py",
+      "line": 6,
+      "col": 1,
+      "severity": "error",
+      "code": "API001",
+      "message": "package 'pytest' is not installed in this environment",
+      "target": "",
+      "source": "import pytest"
+    },
+    {
+      "path": "src/tests/unit_tests/test_security.py",
+      "line": 8,
+      "col": 1,
+      "severity": "error",
+      "code": "API001",
+      "message": "package 'pytest' is not installed in this environment",
+      "target": "",
+      "source": "from pytest import MonkeyPatch"
+    },
+    {
+      "path": "src/tests/unit_tests/test_spa_recipe_ingredients.py",
+      "line": 3,
+      "col": 1,
+      "severity": "error",
+      "code": "API001",
+      "message": "package 'pytest' is not installed in this environment",
+      "target": "",
+      "source": "import pytest"
+    },
+    {
+      "path": "src/tests/unit_tests/test_spa_static_files.py",
+      "line": 11,
+      "col": 1,
+      "severity": "error",
+      "code": "API001",
+      "message": "package 'pytest' is not installed in this environment",
+      "target": "",
+      "source": "import pytest"
+    },
+    {
+      "path": "src/tests/unit_tests/test_structured_recipe_times_migration.py",
+      "line": 4,
+      "col": 1,
+      "severity": "error",
+      "code": "API001",
+      "message": "package 'pytest' is not installed in this environment",
+      "target": "",
+      "source": "import pytest"
+    },
+    {
+      "path": "src/tests/unit_tests/test_utils.py",
+      "line": 1,
+      "col": 1,
+      "severity": "error",
+      "code": "API001",
+      "message": "package 'pytest' is not installed in this environment",
+      "target": "",
+      "source": "import pytest"
+    },
+    {
+      "path": "src/tests/unit_tests/validator_tests/test_create_plan_entry.py",
+      "line": 4,
+      "col": 1,
+      "severity": "error",
+      "code": "API001",
+      "message": "package 'pytest' is not installed in this environment",
+      "target": "",
+      "source": "import pytest"
+    },
+    {
+      "path": "src/tests/unit_tests/validator_tests/test_registration_validators.py",
+      "line": 1,
+      "col": 1,
+      "severity": "error",
+      "code": "API001",
+      "message": "package 'pytest' is not installed in this environment",
+      "target": "",
+      "source": "import pytest"
+    },
+    {
+      "path": "src/tests/utils/assertion_helpers.py",
+      "line": 1,
+      "col": 1,
+      "severity": "error",
+      "code": "API001",
+      "message": "package 'httpx' is not installed in this environment",
+      "target": "",
+      "source": "from httpx import Response"
+    },
+    {
+      "path": "src/tests/utils/routes/test_mixins.py",
+      "line": 5,
+      "col": 1,
+      "severity": "error",
+      "code": "API001",
+      "message": "package 'pytest' is not installed in this environment",
+      "target": "",
+      "source": "import pytest"
+    }
+  ],
+  "dependencies": [
+    {
+      "path": "alembic/util/sqla_compat.py",
+      "line": 293,
+      "col": 31,
+      "severity": "warning",
+      "code": "API101",
+      "message": "alembic==1.20.1: 'sqltypes.Variant' is deprecated in SQLAlchemy==2.1.9: deprecated.  symbol is present for backwards-compatibility with",
+      "target": "sqlalchemy.sql.type_api",
+      "source": ""
+    },
+    {
+      "path": "fastapi/_compat/v2.py",
+      "line": 52,
+      "col": 12,
+      "severity": "warning",
+      "code": "API101",
+      "message": "fastapi==0.165.0: '_pydantic_typing_extra.eval_type_lenient' is deprecated in pydantic==2.14.4: `eval_type_lenient()` is deprecated, use `try_eval_type()` instead.",
+      "target": "pydantic._internal._typing_extra",
+      "source": ""
+    },
+    {
+      "path": "fastapi/encoders.py",
+      "line": 36,
+      "col": 5,
+      "severity": "warning",
+      "code": "API101",
+      "message": "fastapi==0.165.0: 'pydantic.color.Color' is deprecated in pydantic==2.14.4: The `Color` class is deprecated, use `pydantic_extra_types` instead. See https://pydantic.dev/docs/validation/latest/api/pydantic-extra-types/pydantic_extra_types_color/.",
+      "target": "pydantic.color",
+      "source": ""
+    },
+    {
+      "path": "nltk/classify/maxent.py",
+      "line": 1074,
+      "col": 24,
+      "severity": "error",
+      "code": "API002",
+      "message": "nltk==3.10.4: 'numpy' has no attribute 'NINF' in numpy==2.5.5.",
+      "target": "numpy",
+      "source": ""
+    },
+    {
+      "path": "nltk/classify/maxent.py",
+      "line": 1196,
+      "col": 24,
+      "severity": "error",
+      "code": "API002",
+      "message": "nltk==3.10.4: 'numpy' has no attribute 'NINF' in numpy==2.5.5.",
+      "target": "numpy",
+      "source": ""
+    },
+    {
+      "path": "nltk/cli.py",
+      "line": 45,
+      "col": 10,
+      "severity": "warning",
+      "code": "API101",
+      "message": "nltk==3.10.4: 'click.get_text_stream' is deprecated in click==8.5.1: 8.5.0 Will be removed in Click 9.0.",
+      "target": "click.utils",
+      "source": ""
+    },
+    {
+      "path": "nltk/cli.py",
+      "line": 46,
+      "col": 14,
+      "severity": "warning",
+      "code": "API101",
+      "message": "nltk==3.10.4: 'click.get_text_stream' is deprecated in click==8.5.1: 8.5.0 Will be removed in Click 9.0.",
+      "target": "click.utils",
+      "source": ""
+    },
+    {
+      "path": "openai/_compat.py",
+      "line": 127,
+      "col": 16,
+      "severity": "warning",
+      "code": "API101",
+      "message": "openai==3.58.0: 'BaseModel.json' is deprecated in pydantic==2.14.4: The `json` method is deprecated; use `model_dump_json` instead.",
+      "target": "pydantic.main",
+      "source": ""
+    },
+    {
+      "path": "openai/_compat.py",
+      "line": 160,
+      "col": 9,
+      "severity": "warning",
+      "code": "API101",
+      "message": "openai==3.58.0: 'BaseModel.dict' is deprecated in pydantic==2.14.4: The `dict` method is deprecated; use `model_dump` instead.",
+      "target": "pydantic.main",
+      "source": ""
+    },
+    {
+      "path": "openai/_models.py",
+      "line": 121,
+      "col": 22,
+      "severity": "warning",
+      "code": "API101",
+      "message": "openai==3.58.0: 'pydantic.BaseConfig' is deprecated in pydantic==2.14.4: BaseConfig is deprecated. Use the `pydantic.ConfigDict` instead.",
+      "target": "pydantic.deprecated.config",
+      "source": ""
+    },
+    {
+      "path": "openai/_models.py",
+      "line": 122,
+      "col": 26,
+      "severity": "warning",
+      "code": "API101",
+      "message": "openai==3.58.0: 'pydantic.Extra' is deprecated in pydantic==2.14.4: Extra is deprecated. Use literal values instead (e.g. `extra='allow'`)",
+      "target": "pydantic.deprecated.config",
+      "source": ""
+    },
+    {
+      "path": "openai/_models.py",
+      "line": 124,
+      "col": 10,
+      "severity": "warning",
+      "code": "API101",
+      "message": "openai==3.58.0: 'pydantic.root_validator' is deprecated in pydantic==2.14.4: Pydantic V1 style `@root_validator` validators are deprecated. You should migrate to Pydantic V2 style `@model_validator` validators, see the migration guide for more details",
+      "target": "pydantic.deprecated.class_validators",
+      "source": ""
+    },
+    {
+      "path": "openai/_models.py",
+      "line": 995,
+      "col": 22,
+      "severity": "warning",
+      "code": "API101",
+      "message": "openai==3.58.0: 'pydantic.BaseConfig' is deprecated in pydantic==2.14.4: BaseConfig is deprecated. Use the `pydantic.ConfigDict` instead.",
+      "target": "pydantic.deprecated.config",
+      "source": ""
+    }
+  ]
+}

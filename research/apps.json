@@ -1,0 +1,15 @@
+[
+  {"repo": "inventree/InvenTree", "files": ["src/backend/requirements.txt"], "code": "src/backend"},
+  {"repo": "TandoorRecipes/recipes", "files": ["requirements.txt"]},
+  {"repo": "kiwitcms/Kiwi", "files": ["requirements/base.txt"]},
+  {"repo": "dgtlmoon/changedetection.io", "files": ["requirements.txt"]},
+  {"repo": "janeczku/calibre-web", "files": ["requirements.txt"]},
+  {"repo": "searxng/searxng", "files": ["requirements.txt"]},
+  {"repo": "apache/superset", "files": ["requirements/base.txt"], "code": "superset"},
+  {"repo": "babybuddy/babybuddy", "files": ["requirements.txt"]},
+  {"repo": "taigaio/taiga-back", "files": ["requirements.txt"]},
+  {"repo": "saleor/saleor"},
+  {"repo": "WeblateOrg/weblate"},
+  {"repo": "ArchiveBox/ArchiveBox"},
+  {"repo": "mealie-recipes/mealie"}
+]

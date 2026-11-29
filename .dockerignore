@@ -5,3 +5,4 @@
 !research/run_check.py
 **/__pycache__
 !research/known_breaks.py
+!research/apps.py

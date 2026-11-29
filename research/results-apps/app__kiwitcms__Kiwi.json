@@ -1,0 +1,978 @@
+{
+  "repo": "kiwitcms/Kiwi",
+  "files": [
+    "requirements/base.txt"
+  ],
+  "status": "ok",
+  "head": "ac8b8f57be51bc300040ac9c61a5c02c12e6faf5",
+  "declared": 26,
+  "failed": [
+    "django-simple-captcha==0.8.0",
+    "django-vinaigrette==2.0.1",
+    "python-bugzilla==3.3.0",
+    "uWSGI==2.0.31"
+  ],
+  "app": [
+    {
+      "path": "src/kiwi_lint/api_distinct.py",
+      "line": 5,
+      "col": 1,
+      "severity": "error",
+      "code": "API001",
+      "message": "package 'pylint' is not installed in this environment",
+      "target": "",
+      "source": "from pylint import checkers"
+    },
+    {
+      "path": "src/kiwi_lint/auto_field.py",
+      "line": 1,
+      "col": 1,
+      "severity": "error",
+      "code": "API001",
+      "message": "package 'pylint' is not installed in this environment",
+      "target": "",
+      "source": "from pylint import checkers"
+    },
+    {
+      "path": "src/kiwi_lint/auto_field.py",
+      "line": 2,
+      "col": 1,
+      "severity": "error",
+      "code": "API001",
+      "message": "package 'pylint' is not installed in this environment",
+      "target": "",
+      "source": "from pylint.checkers import utils"
+    },
+    {
+      "path": "src/kiwi_lint/bulk_create.py",
+      "line": 5,
+      "col": 1,
+      "severity": "error",
+      "code": "API001",
+      "message": "package 'pylint' is not installed in this environment",
+      "target": "",
+      "source": "from pylint import checkers"
+    },
+    {
+      "path": "src/kiwi_lint/bulk_create.py",
+      "line": 6,
+      "col": 1,
+      "severity": "error",
+      "code": "API001",
+      "message": "package 'pylint' is not installed in this environment",
+      "target": "",
+      "source": "from pylint.checkers import utils"
+    },
+    {
+      "path": "src/kiwi_lint/datetime.py",
+      "line": 7,
+      "col": 1,
+      "severity": "error",
+      "code": "API001",
+      "message": "package 'astroid' is not installed in this environment",
+      "target": "",
+      "source": "from astroid import nodes"
+    },
+    {
+      "path": "src/kiwi_lint/datetime.py",
+      "line": 8,
+      "col": 1,
+      "severity": "error",
+      "code": "API001",
+      "message": "package 'pylint' is not installed in this environment",
+      "target": "",
+      "source": "from pylint import checkers"
+    },
+    {
+      "path": "src/kiwi_lint/db_column.py",
+      "line": 1,
+      "col": 1,
+      "severity": "error",
+      "code": "API001",
+      "message": "package 'pylint' is not installed in this environment",
+      "target": "",
+      "source": "from pylint import checkers"
+    },
+    {
+      "path": "src/kiwi_lint/db_column.py",
+      "line": 2,
+      "col": 1,
+      "severity": "error",
+      "code": "API001",
+      "message": "package 'pylint' is not installed in this environment",
+      "target": "",
+      "source": "from pylint.checkers import utils"
+    },
+    {
+      "path": "src/kiwi_lint/docstring.py",
+      "line": 7,
+      "col": 1,
+      "severity": "error",
+      "code": "API001",
+      "message": "package 'pylint' is not installed in this environment",
+      "target": "",
+      "source": "from pylint import checkers"
+    },
+    {
+      "path": "src/kiwi_lint/docstring.py",
+      "line": 8,
+      "col": 1,
+      "severity": "error",
+      "code": "API001",
+      "message": "package 'pylint' is not installed in this environment",
+      "target": "",
+      "source": "from pylint.checkers import utils"
+    },
+    {
+      "path": "src/kiwi_lint/dunder_attributes.py",
+      "line": 5,
+      "col": 1,
+      "severity": "error",
+      "code": "API001",
+      "message": "package 'astroid' is not installed in this environment",
+      "target": "",
+      "source": "import astroid"
+    },
+    {
+      "path": "src/kiwi_lint/dunder_attributes.py",
+      "line": 6,
+      "col": 1,
+      "severity": "error",
+      "code": "API001",
+      "message": "package 'pylint' is not installed in this environment",
+      "target": "",
+      "source": "from pylint import checkers"
+    },
+    {
+      "path": "src/kiwi_lint/dunder_attributes.py",
+      "line": 7,
+      "col": 1,
+      "severity": "error",
+      "code": "API001",
+      "message": "package 'pylint' is not installed in this environment",
+      "target": "",
+      "source": "from pylint.checkers import utils"
+    },
+    {
+      "path": "src/kiwi_lint/empty.py",
+      "line": 7,
+      "col": 1,
+      "severity": "error",
+      "code": "API001",
+      "message": "package 'astroid' is not installed in this environment",
+      "target": "",
+      "source": "import astroid"
+    },
+    {
+      "path": "src/kiwi_lint/empty.py",
+      "line": 8,
+      "col": 1,
+      "severity": "error",
+      "code": "API001",
+      "message": "package 'pylint' is not installed in this environment",
+      "target": "",
+      "source": "from pylint import checkers"
+    },
+    {
+      "path": "src/kiwi_lint/empty.py",
+      "line": 9,
+      "col": 1,
+      "severity": "error",
+      "code": "API001",
+      "message": "package 'pylint' is not installed in this environment",
+      "target": "",
+      "source": "from pylint.checkers import utils"
+    },
+    {
+      "path": "src/kiwi_lint/forms.py",
+      "line": 1,
+      "col": 1,
+      "severity": "error",
+      "code": "API001",
+      "message": "package 'pylint' is not installed in this environment",
+      "target": "",
+      "source": "from pylint import checkers"
+    },
+    {
+      "path": "src/kiwi_lint/forms.py",
+      "line": 2,
+      "col": 1,
+      "severity": "error",
+      "code": "API001",
+      "message": "package 'pylint_django' is not installed in this environment",
+      "target": "",
+      "source": "from pylint_django.utils import node_is_subclass"
+    },
+    {
+      "path": "src/kiwi_lint/generic_foreign_key.py",
+      "line": 1,
+      "col": 1,
+      "severity": "error",
+      "code": "API001",
+      "message": "package 'astroid' is not installed in this environment",
+      "target": "",
+      "source": "import astroid"
+    },
+    {
+      "path": "src/kiwi_lint/generic_foreign_key.py",
+      "line": 2,
+      "col": 1,
+      "severity": "error",
+      "code": "API001",
+      "message": "package 'pylint' is not installed in this environment",
+      "target": "",
+      "source": "from pylint.checkers import BaseChecker, utils"
+    },
+    {
+      "path": "src/kiwi_lint/list_comprehension.py",
+      "line": 5,
+      "col": 1,
+      "severity": "error",
+      "code": "API001",
+      "message": "package 'pylint' is not installed in this environment",
+      "target": "",
+      "source": "from pylint import checkers"
+    },
+    {
+      "path": "src/kiwi_lint/list_comprehension.py",
+      "line": 6,
+      "col": 1,
+      "severity": "error",
+      "code": "API001",
+      "message": "package 'pylint' is not installed in this environment",
+      "target": "",
+      "source": "from pylint.checkers import utils"
+    },
+    {
+      "path": "src/kiwi_lint/missing_permissions.py",
+      "line": 5,
+      "col": 1,
+      "severity": "error",
+      "code": "API001",
+      "message": "package 'astroid' is not installed in this environment",
+      "target": "",
+      "source": "import astroid"
+    },
+    {
+      "path": "src/kiwi_lint/missing_permissions.py",
+      "line": 6,
+      "col": 1,
+      "severity": "error",
+      "code": "API001",
+      "message": "package 'pylint' is not installed in this environment",
+      "target": "",
+      "source": "from pylint import checkers"
+    },
+    {
+      "path": "src/kiwi_lint/nested_definition.py",
+      "line": 5,
+      "col": 1,
+      "severity": "error",
+      "code": "API001",
+      "message": "package 'astroid' is not installed in this environment",
+      "target": "",
+      "source": "import astroid"
+    },
+    {
+      "path": "src/kiwi_lint/nested_definition.py",
+      "line": 6,
+      "col": 1,
+      "severity": "error",
+      "code": "API001",
+      "message": "package 'pylint' is not installed in this environment",
+      "target": "",
+      "source": "from pylint import checkers"
+    },
+    {
+      "path": "src/kiwi_lint/nested_definition.py",
+      "line": 7,
+      "col": 1,
+      "severity": "error",
+      "code": "API001",
+      "message": "package 'pylint' is not installed in this environment",
+      "target": "",
+      "source": "from pylint.checkers import utils"
+    },
+    {
+      "path": "src/kiwi_lint/objects_update.py",
+      "line": 5,
+      "col": 1,
+      "severity": "error",
+      "code": "API001",
+      "message": "package 'pylint' is not installed in this environment",
+      "target": "",
+      "source": "from pylint import checkers"
+    },
+    {
+      "path": "src/kiwi_lint/objects_update.py",
+      "line": 6,
+      "col": 1,
+      "severity": "error",
+      "code": "API001",
+      "message": "package 'pylint' is not installed in this environment",
+      "target": "",
+      "source": "from pylint.checkers import utils"
+    },
+    {
+      "path": "src/kiwi_lint/one_to_one_field.py",
+      "line": 1,
+      "col": 1,
+      "severity": "error",
+      "code": "API001",
+      "message": "package 'pylint' is not installed in this environment",
+      "target": "",
+      "source": "from pylint import checkers"
+    },
+    {
+      "path": "src/kiwi_lint/one_to_one_field.py",
+      "line": 2,
+      "col": 1,
+      "severity": "error",
+      "code": "API001",
+      "message": "package 'pylint' is not installed in this environment",
+      "target": "",
+      "source": "from pylint.checkers import utils"
+    },
+    {
+      "path": "src/kiwi_lint/raw_sql.py",
+      "line": 5,
+      "col": 1,
+      "severity": "error",
+      "code": "API001",
+      "message": "package 'astroid' is not installed in this environment",
+      "target": "",
+      "source": "import astroid"
+    },
+    {
+      "path": "src/kiwi_lint/raw_sql.py",
+      "line": 6,
+      "col": 1,
+      "severity": "error",
+      "code": "API001",
+      "message": "package 'pylint' is not installed in this environment",
+      "target": "",
+      "source": "from pylint import checkers"
+    },
+    {
+      "path": "src/kiwi_lint/raw_sql.py",
+      "line": 7,
+      "col": 1,
+      "severity": "error",
+      "code": "API001",
+      "message": "package 'pylint' is not installed in this environment",
+      "target": "",
+      "source": "from pylint.checkers import utils"
+    },
+    {
+      "path": "src/kiwi_lint/similar_string.py",
+      "line": 5,
+      "col": 1,
+      "severity": "error",
+      "code": "API001",
+      "message": "package 'astroid' is not installed in this environment",
+      "target": "",
+      "source": "import astroid"
+    },
+    {
+      "path": "src/kiwi_lint/similar_string.py",
+      "line": 6,
+      "col": 1,
+      "severity": "error",
+      "code": "API001",
+      "message": "package 'pylint' is not installed in this environment",
+      "target": "",
+      "source": "from pylint.checkers import BaseChecker, utils"
+    },
+    {
+      "path": "src/kiwi_lint/similar_string.py",
+      "line": 7,
+      "col": 1,
+      "severity": "error",
+      "code": "API001",
+      "message": "package 'textdistance' is not installed in this environment",
+      "target": "",
+      "source": "from textdistance import levenshtein"
+    },
+    {
+      "path": "src/kiwi_lint/tags.py",
+      "line": 5,
+      "col": 1,
+      "severity": "error",
+      "code": "API001",
+      "message": "package 'astroid' is not installed in this environment",
+      "target": "",
+      "source": "import astroid"
+    },
+    {
+      "path": "src/kiwi_lint/tags.py",
+      "line": 6,
+      "col": 1,
+      "severity": "error",
+      "code": "API001",
+      "message": "package 'pylint' is not installed in this environment",
+      "target": "",
+      "source": "from pylint import checkers"
+    },
+    {
+      "path": "src/kiwi_lint/tags.py",
+      "line": 7,
+      "col": 1,
+      "severity": "error",
+      "code": "API001",
+      "message": "package 'pylint' is not installed in this environment",
+      "target": "",
+      "source": "from pylint.checkers import utils"
+    },
+    {
+      "path": "src/kiwi_lint/utils.py",
+      "line": 5,
+      "col": 1,
+      "severity": "error",
+      "code": "API001",
+      "message": "package 'astroid' is not installed in this environment",
+      "target": "",
+      "source": "import astroid"
+    },
+    {
+      "path": "src/kiwi_lint/views.py",
+      "line": 11,
+      "col": 1,
+      "severity": "error",
+      "code": "API001",
+      "message": "package 'pylint' is not installed in this environment",
+      "target": "",
+      "source": "from pylint import checkers"
+    },
+    {
+      "path": "src/setup.py",
+      "line": 3,
+      "col": 1,
+      "severity": "error",
+      "code": "API001",
+      "message": "package 'setuptools' is not installed in this environment",
+      "target": "",
+      "source": "from setuptools import find_namespace_packages, setup"
+    },
+    {
+      "path": "src/tcms/bugs/tests/factory.py",
+      "line": 4,
+      "col": 1,
+      "severity": "error",
+      "code": "API001",
+      "message": "package 'factory' is not installed in this environment",
+      "target": "",
+      "source": "import factory"
+    },
+    {
+      "path": "src/tcms/bugs/tests/factory.py",
+      "line": 5,
+      "col": 1,
+      "severity": "error",
+      "code": "API001",
+      "message": "package 'factory' is not installed in this environment",
+      "target": "",
+      "source": "from factory.django import DjangoModelFactory"
+    },
+    {
+      "path": "src/tcms/core/tests/test_collectstatic.py",
+      "line": 6,
+      "col": 1,
+      "severity": "error",
+      "code": "API001",
+      "message": "package 'parameterized' is not installed in this environment",
+      "target": "",
+      "source": "from parameterized import parameterized"
+    },
+    {
+      "path": "src/tcms/core/tests/test_views.py",
+      "line": 15,
+      "col": 1,
+      "severity": "error",
+      "code": "API001",
+      "message": "package 'parameterized' is not installed in this environment",
+      "target": "",
+      "source": "from parameterized import parameterized"
+    },
+    {
+      "path": "src/tcms/issuetracker/bugzilla_integration.py",
+      "line": 6,
+      "col": 1,
+      "severity": "error",
+      "code": "API001",
+      "message": "package 'bugzilla' is not installed in this environment",
+      "target": "",
+      "source": "import bugzilla"
+    },
+    {
+      "path": "src/tcms/issuetracker/bugzilla_integration.py",
+      "line": 7,
+      "col": 1,
+      "severity": "error",
+      "code": "API001",
+      "message": "package 'bugzilla' is not installed in this environment",
+      "target": "",
+      "source": "from bugzilla.exceptions import BugzillaError"
+    },
+    {
+      "path": "src/tcms/kiwi_attachments/tests/test_validators.py",
+      "line": 7,
+      "col": 1,
+      "severity": "error",
+      "code": "API001",
+      "message": "package 'parameterized' is not installed in this environment",
+      "target": "",
+      "source": "from parameterized import parameterized"
+    },
+    {
+      "path": "src/tcms/kiwi_auth/forms.py",
+      "line": 2,
+      "col": 1,
+      "severity": "error",
+      "code": "API001",
+      "message": "package 'captcha' is not installed in this environment",
+      "target": "",
+      "source": "from captcha import fields"
+    },
+    {
+      "path": "src/tcms/kiwi_auth/tests/test_views.py",
+      "line": 116,
+      "col": 17,
+      "severity": "error",
+      "code": "API001",
+      "message": "package 'captcha' is not installed in this environment",
+      "target": "",
+      "source": "from captcha.conf import settings as captcha_settings"
+    },
+    {
+      "path": "src/tcms/kiwi_auth/tests/test_views.py",
+      "line": 421,
+      "col": 13,
+      "severity": "error",
+      "code": "API001",
+      "message": "package 'captcha' is not installed in this environment",
+      "target": "",
+      "source": "from captcha.conf import settings as captcha_settings"
+    },
+    {
+      "path": "src/tcms/kiwi_auth/tests/test_views.py",
+      "line": 459,
+      "col": 13,
+      "severity": "error",
+      "code": "API001",
+      "message": "package 'captcha' is not installed in this environment",
+      "target": "",
+      "source": "from captcha.conf import settings as captcha_settings"
+    },
+    {
+      "path": "src/tcms/rpc/handlers.py",
+      "line": 64,
+      "col": 26,
+      "severity": "error",
+      "code": "API002",
+      "message": "'__class__' has no attribute 'normalize' in Python 3.12.",
+      "target": "builtins",
+      "source": "return {key: __class__.normalize(val) for key, val in value.items()}"
+    },
+    {
+      "path": "src/tcms/rpc/handlers.py",
+      "line": 68,
+      "col": 31,
+      "severity": "error",
+      "code": "API002",
+      "message": "'__class__' has no attribute 'normalize' in Python 3.12.",
+      "target": "builtins",
+      "source": "result.append(__class__.normalize(item))"
+    },
+    {
+      "path": "src/tcms/rpc/handlers.py",
+      "line": 71,
+      "col": 20,
+      "severity": "error",
+      "code": "API002",
+      "message": "'__class__' has no attribute 'normalize_text' in Python 3.12.",
+      "target": "builtins",
+      "source": "return __class__.normalize_text(value)"
+    },
+    {
+      "path": "src/tcms/rpc/handlers.py",
+      "line": 88,
+      "col": 31,
+      "severity": "error",
+      "code": "API002",
+      "message": "'__class__' has no attribute 'escape' in Python 3.12.",
+      "target": "builtins",
+      "source": "result[key] = __class__.escape(val)"
+    },
+    {
+      "path": "src/tcms/rpc/handlers.py",
+      "line": 93,
+      "col": 31,
+      "severity": "error",
+      "code": "API002",
+      "message": "'__class__' has no attribute 'escape' in Python 3.12.",
+      "target": "builtins",
+      "source": "result.append(__class__.escape(item))"
+    },
+    {
+      "path": "src/tcms/rpc/handlers.py",
+      "line": 98,
+      "col": 31,
+      "severity": "error",
+      "code": "API002",
+      "message": "'__class__' has no attribute 'escape' in Python 3.12.",
+      "target": "builtins",
+      "source": "result.append(__class__.escape(item))"
+    },
+    {
+      "path": "src/tcms/rpc/handlers.py",
+      "line": 100,
+      "col": 16,
+      "severity": "error",
+      "code": "API002",
+      "message": "'__class__' has no attribute 'escape_value' in Python 3.12.",
+      "target": "builtins",
+      "source": "return __class__.escape_value(value)"
+    },
+    {
+      "path": "src/tcms/rpc/handlers.py",
+      "line": 110,
+      "col": 28,
+      "severity": "error",
+      "code": "API002",
+      "message": "'__class__' has no attribute 'dict_keys' in Python 3.12.",
+      "target": "builtins",
+      "source": "yield from __class__.dict_keys(value, depth + 1)"
+    },
+    {
+      "path": "src/tcms/rpc/handlers.py",
+      "line": 113,
+      "col": 28,
+      "severity": "error",
+      "code": "API002",
+      "message": "'__class__' has no attribute 'dict_keys' in Python 3.12.",
+      "target": "builtins",
+      "source": "yield from __class__.dict_keys(value, depth + 1)"
+    },
+    {
+      "path": "src/tcms/rpc/handlers.py",
+      "line": 147,
+      "col": 30,
+      "severity": "error",
+      "code": "API002",
+      "message": "'__class__' has no attribute 'dict_keys' in Python 3.12.",
+      "target": "builtins",
+      "source": "keys_to_check = list(__class__.dict_keys(args))"
+    },
+    {
+      "path": "src/tcms/rpc/handlers.py",
+      "line": 148,
+      "col": 30,
+      "severity": "error",
+      "code": "API002",
+      "message": "'__class__' has no attribute 'dict_keys' in Python 3.12.",
+      "target": "builtins",
+      "source": "keys_to_check.extend(__class__.dict_keys(kwargs))"
+    },
+    {
+      "path": "src/tcms/rpc/handlers.py",
+      "line": 201,
+      "col": 16,
+      "severity": "error",
+      "code": "API002",
+      "message": "'__class__' has no attribute 'normalize' in Python 3.12.",
+      "target": "builtins",
+      "source": "data = __class__.normalize(data)"
+    },
+    {
+      "path": "src/tcms/rpc/handlers.py",
+      "line": 202,
+      "col": 16,
+      "severity": "error",
+      "code": "API002",
+      "message": "'__class__' has no attribute 'escape' in Python 3.12.",
+      "target": "builtins",
+      "source": "data = __class__.escape(data)"
+    },
+    {
+      "path": "src/tcms/rpc/tests/test_bugtracker.py",
+      "line": 9,
+      "col": 1,
+      "severity": "error",
+      "code": "API001",
+      "message": "package 'parameterized' is not installed in this environment",
+      "target": "",
+      "source": "from parameterized import parameterized"
+    },
+    {
+      "path": "src/tcms/rpc/tests/test_handlers.py",
+      "line": 7,
+      "col": 1,
+      "severity": "error",
+      "code": "API001",
+      "message": "package 'parameterized' is not installed in this environment",
+      "target": "",
+      "source": "from parameterized import parameterized"
+    },
+    {
+      "path": "src/tcms/rpc/tests/test_testcase.py",
+      "line": 7,
+      "col": 1,
+      "severity": "error",
+      "code": "API001",
+      "message": "package 'tcms_api' is not installed in this environment",
+      "target": "",
+      "source": "import tcms_api"
+    },
+    {
+      "path": "src/tcms/rpc/tests/test_testcase.py",
+      "line": 12,
+      "col": 1,
+      "severity": "error",
+      "code": "API001",
+      "message": "package 'parameterized' is not installed in this environment",
+      "target": "",
+      "source": "from parameterized import parameterized"
+    },
+    {
+      "path": "src/tcms/rpc/tests/test_testplan.py",
+      "line": 6,
+      "col": 1,
+      "severity": "error",
+      "code": "API001",
+      "message": "package 'tcms_api' is not installed in this environment",
+      "target": "",
+      "source": "import tcms_api"
+    },
+    {
+      "path": "src/tcms/rpc/tests/test_testrun.py",
+      "line": 6,
+      "col": 1,
+      "severity": "error",
+      "code": "API001",
+      "message": "package 'tcms_api' is not installed in this environment",
+      "target": "",
+      "source": "import tcms_api"
+    },
+    {
+      "path": "src/tcms/rpc/tests/utils.py",
+      "line": 4,
+      "col": 1,
+      "severity": "error",
+      "code": "API001",
+      "message": "package 'tcms_api' is not installed in this environment",
+      "target": "",
+      "source": "import tcms_api"
+    },
+    {
+      "path": "src/tcms/testcases/models.py",
+      "line": 4,
+      "col": 1,
+      "severity": "error",
+      "code": "API001",
+      "message": "package 'vinaigrette' is not installed in this environment",
+      "target": "",
+      "source": "import vinaigrette"
+    },
+    {
+      "path": "src/tcms/testcases/tests/test_admin.py",
+      "line": 5,
+      "col": 1,
+      "severity": "error",
+      "code": "API001",
+      "message": "package 'parameterized' is not installed in this environment",
+      "target": "",
+      "source": "from parameterized import parameterized"
+    },
+    {
+      "path": "src/tcms/testcases/tests/test_models.py",
+      "line": 11,
+      "col": 1,
+      "severity": "error",
+      "code": "API001",
+      "message": "package 'parameterized' is not installed in this environment",
+      "target": "",
+      "source": "from parameterized import parameterized"
+    },
+    {
+      "path": "src/tcms/testplans/tests/tests.py",
+      "line": 9,
+      "col": 1,
+      "severity": "error",
+      "code": "API001",
+      "message": "package 'parameterized' is not installed in this environment",
+      "target": "",
+      "source": "from parameterized import parameterized"
+    },
+    {
+      "path": "src/tcms/testruns/models.py",
+      "line": 5,
+      "col": 1,
+      "severity": "error",
+      "code": "API001",
+      "message": "package 'vinaigrette' is not installed in this environment",
+      "target": "",
+      "source": "import vinaigrette"
+    },
+    {
+      "path": "src/tcms/testruns/tests/test_admin.py",
+      "line": 6,
+      "col": 1,
+      "severity": "error",
+      "code": "API001",
+      "message": "package 'parameterized' is not installed in this environment",
+      "target": "",
+      "source": "from parameterized import parameterized"
+    },
+    {
+      "path": "src/tcms/testruns/tests/test_models.py",
+      "line": 9,
+      "col": 1,
+      "severity": "error",
+      "code": "API001",
+      "message": "package 'parameterized' is not installed in this environment",
+      "target": "",
+      "source": "from parameterized import parameterized"
+    },
+    {
+      "path": "src/tcms/tests/factories.py",
+      "line": 4,
+      "col": 1,
+      "severity": "error",
+      "code": "API001",
+      "message": "package 'factory' is not installed in this environment",
+      "target": "",
+      "source": "import factory"
+    },
+    {
+      "path": "src/tcms/tests/factories.py",
+      "line": 8,
+      "col": 1,
+      "severity": "error",
+      "code": "API001",
+      "message": "package 'factory' is not installed in this environment",
+      "target": "",
+      "source": "from factory.django import DjangoModelFactory"
+    },
+    {
+      "path": "src/tcms/urls.py",
+      "line": 7,
+      "col": 1,
+      "severity": "error",
+      "code": "API001",
+      "message": "package 'captcha' is not installed in this environment",
+      "target": "",
+      "source": "from captcha import urls as captcha_urls"
+    },
+    {
+      "path": "src/tests/performance/api_write_test.py",
+      "line": 8,
+      "col": 1,
+      "severity": "error",
+      "code": "API001",
+      "message": "package 'base' is not installed in this environment",
+      "target": "",
+      "source": "from base import LoggedInTestCase"
+    },
+    {
+      "path": "src/tests/performance/api_write_test.py",
+      "line": 9,
+      "col": 1,
+      "severity": "error",
+      "code": "API001",
+      "message": "package 'locust' is not installed in this environment",
+      "target": "",
+      "source": "from locust import task"
+    },
+    {
+      "path": "src/tests/performance/api_write_test.py",
+      "line": 10,
+      "col": 1,
+      "severity": "error",
+      "code": "API001",
+      "message": "package 'locust' is not installed in this environment",
+      "target": "",
+      "source": "from locust.exception import StopUser"
+    },
+    {
+      "path": "src/tests/performance/base.py",
+      "line": 8,
+      "col": 1,
+      "severity": "error",
+      "code": "API001",
+      "message": "package 'locust' is not installed in this environment",
+      "target": "",
+      "source": "from locust import FastHttpUser, between, task"
+    },
+    {
+      "path": "src/tests/performance/base.py",
+      "line": 9,
+      "col": 1,
+      "severity": "error",
+      "code": "API001",
+      "message": "package 'locust_plugins' is not installed in this environment",
+      "target": "",
+      "source": "from locust_plugins.users.playwright import PlaywrightUser"
+    },
+    {
+      "path": "src/tests/performance/web_simulation_test.py",
+      "line": 9,
+      "col": 1,
+      "severity": "error",
+      "code": "API001",
+      "message": "package 'gevent' is not installed in this environment",
+      "target": "",
+      "source": "import gevent"
+    },
+    {
+      "path": "src/tests/performance/web_simulation_test.py",
+      "line": 10,
+      "col": 1,
+      "severity": "error",
+      "code": "API001",
+      "message": "package 'base' is not installed in this environment",
+      "target": "",
+      "source": "from base import BrowserTestCase"
+    },
+    {
+      "path": "src/tests/performance/web_simulation_test.py",
+      "line": 11,
+      "col": 1,
+      "severity": "error",
+      "code": "API001",
+      "message": "package 'locust' is not installed in this environment",
+      "target": "",
+      "source": "from locust import between, task"
+    },
+    {
+      "path": "src/tests/performance/web_simulation_test.py",
+      "line": 12,
+      "col": 1,
+      "severity": "error",
+      "code": "API001",
+      "message": "package 'locust_plugins' is not installed in this environment",
+      "target": "",
+      "source": "from locust_plugins.users.playwright import pw"
+    },
+    {
+      "path": "src/tests/performance/web_simulation_test.py",
+      "line": 13,
+      "col": 1,
+      "severity": "error",
+      "code": "API001",
+      "message": "package 'playwright' is not installed in this environment",
+      "target": "",
+      "source": "from playwright.async_api import expect"
+    },
+    {
+      "path": "src/tests/test_utf8_uploads.py",
+      "line": 18,
+      "col": 1,
+      "severity": "error",
+      "code": "API001",
+      "message": "package 'tcms_api' is not installed in this environment",
+      "target": "",
+      "source": "from tcms_api import TCMS"
+    }
+  ],
+  "dependencies": []
+}

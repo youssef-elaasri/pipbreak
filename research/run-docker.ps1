@@ -9,7 +9,7 @@
 # Neither stage gets credentials or sees your files: only the sample (read-only), a Docker volume
 # for checkouts, and the results folder.
 param(
-    [ValidateSet("agents", "upgrades", "open", "targets", "known")][string]$Study = "agents",
+    [ValidateSet("agents", "upgrades", "open", "targets", "apps", "known")][string]$Study = "agents",
     [string]$Python = "3.13",
     [string]$Only,
     [int]$Limit
@@ -23,6 +23,7 @@ $script, $sample, $results = switch ($Study) {
     "upgrades" { "/app/research/upgrades.py", "upgrades.json", "results-upgrades" }
     "open"     { "/app/research/upgrades.py", "upgrades-open.json", "results-open" }  # still-open bump PRs
     "targets"  { "/app/research/upgrades.py", "upgrades-targets.json", "results-targets" }  # hand-picked PRs
+    "apps"     { "/app/research/apps.py", "apps.json", "results-apps" }  # whole apps, one environment each
     "known"    { "/app/research/known_breaks.py", "known_breaks.py", "results-known" }  # cases live in the script
 }
 

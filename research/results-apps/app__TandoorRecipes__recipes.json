@@ -1,0 +1,410 @@
+{
+  "repo": "TandoorRecipes/recipes",
+  "files": [
+    "requirements.txt"
+  ],
+  "status": "ok",
+  "head": "22b5841a7828f56c75b32567c45f50bd6c46acbc",
+  "declared": 64,
+  "failed": [
+    "microdata==0.8.0",
+    "recipe-scrapers==15.13.0",
+    "python-ldap==3.4.7",
+    "django-auth-ldap==5.3.0",
+    "frappe-client==0.1.0.dev0"
+  ],
+  "app": [
+    {
+      "path": "src/cookbook/helper/recipe_url_import.py",
+      "line": 10,
+      "col": 1,
+      "severity": "error",
+      "code": "API001",
+      "message": "package 'recipe_scrapers' is not installed in this environment",
+      "target": "",
+      "source": "from recipe_scrapers._utils import get_host_name, get_minutes"
+    },
+    {
+      "path": "src/cookbook/integration/cooklang.py",
+      "line": 4,
+      "col": 1,
+      "severity": "error",
+      "code": "API001",
+      "message": "package 'recipe_scrapers' is not installed in this environment",
+      "target": "",
+      "source": "from recipe_scrapers._utils import get_minutes"
+    },
+    {
+      "path": "src/cookbook/integration/gourmet.py",
+      "line": 13,
+      "col": 1,
+      "severity": "error",
+      "code": "API001",
+      "message": "package 'recipe_scrapers' is not installed in this environment",
+      "target": "",
+      "source": "from recipe_scrapers import scrape_html"
+    },
+    {
+      "path": "src/cookbook/tests/other/test_automations.py",
+      "line": 7,
+      "col": 1,
+      "severity": "error",
+      "code": "API001",
+      "message": "package 'recipe_scrapers' is not installed in this environment",
+      "target": "",
+      "source": "from recipe_scrapers import scrape_html"
+    },
+    {
+      "path": "src/cookbook/tests/other/test_theming.py",
+      "line": 27,
+      "col": 49,
+      "severity": "warning",
+      "code": "API005",
+      "message": "'RequestFactory' object may have no attribute 'user' in Django==5.2.18: it is never assigned in the class.",
+      "target": "",
+      "source": "up = UserPreference.objects.filter(user=request.user).first()"
+    },
+    {
+      "path": "src/cookbook/views/api.py",
+      "line": 50,
+      "col": 1,
+      "severity": "error",
+      "code": "API001",
+      "message": "package 'recipe_scrapers' is not installed in this environment",
+      "target": "",
+      "source": "from recipe_scrapers import scrape_html"
+    },
+    {
+      "path": "src/cookbook/views/api.py",
+      "line": 51,
+      "col": 1,
+      "severity": "error",
+      "code": "API001",
+      "message": "package 'recipe_scrapers' is not installed in this environment",
+      "target": "",
+      "source": "from recipe_scrapers._exceptions import NoSchemaFoundInWildMode"
+    },
+    {
+      "path": "src/recipes/settings.py",
+      "line": 363,
+      "col": 5,
+      "severity": "error",
+      "code": "API001",
+      "message": "package 'ldap' is not installed in this environment",
+      "target": "",
+      "source": "import ldap"
+    },
+    {
+      "path": "src/recipes/settings.py",
+      "line": 364,
+      "col": 5,
+      "severity": "error",
+      "code": "API001",
+      "message": "package 'django_auth_ldap' is not installed in this environment",
+      "target": "",
+      "source": "from django_auth_ldap.config import LDAPSearch"
+    }
+  ],
+  "dependencies": [
+    {
+      "path": "huggingface_hub/utils/_runtime.py",
+      "line": 217,
+      "col": 9,
+      "severity": "warning",
+      "code": "API101",
+      "message": "huggingface_hub==1.33.0: 'pydantic.validator' is deprecated in pydantic==2.14.4: Pydantic V1 style `@validator` validators are deprecated. You should migrate to Pydantic V2 style `@field_validator` validators, see the migration guide for more details",
+      "target": "pydantic.deprecated.class_validators",
+      "source": ""
+    },
+    {
+      "path": "litellm/caching/valkey_semantic_cache.py",
+      "line": 27,
+      "col": 1,
+      "severity": "error",
+      "code": "API001",
+      "message": "litellm==1.106.2: module 'redis.commands.search.indexDefinition' does not exist in redis==8.1.0. Did you mean 'index_definition'?",
+      "target": "redis.commands.search",
+      "source": ""
+    },
+    {
+      "path": "litellm/types/llms/base.py",
+      "line": 58,
+      "col": 20,
+      "severity": "warning",
+      "code": "API101",
+      "message": "litellm==1.106.2: 'LiteLLMPydanticObjectBase.dict' is deprecated in pydantic==2.14.4: The `dict` method is deprecated; use `model_dump` instead.",
+      "target": "pydantic.main",
+      "source": ""
+    },
+    {
+      "path": "litellm/types/llms/base.py",
+      "line": 112,
+      "col": 20,
+      "severity": "warning",
+      "code": "API101",
+      "message": "litellm==1.106.2: 'HiddenParams.dict' is deprecated in pydantic==2.14.4: The `dict` method is deprecated; use `model_dump` instead.",
+      "target": "pydantic.main",
+      "source": ""
+    },
+    {
+      "path": "litellm/types/utils.py",
+      "line": 1543,
+      "col": 20,
+      "severity": "warning",
+      "code": "API101",
+      "message": "litellm==1.106.2: 'Message.dict' is deprecated in pydantic==2.14.4: The `dict` method is deprecated; use `model_dump` instead.",
+      "target": "pydantic.main",
+      "source": ""
+    },
+    {
+      "path": "litellm/types/utils.py",
+      "line": 1722,
+      "col": 91,
+      "severity": "warning",
+      "code": "API101",
+      "message": "litellm==1.106.2: 'BaseModel.dict' is deprecated in pydantic==2.14.4: The `dict` method is deprecated; use `model_dump` instead.",
+      "target": "pydantic.main",
+      "source": ""
+    },
+    {
+      "path": "litellm/types/utils.py",
+      "line": 2225,
+      "col": 20,
+      "severity": "warning",
+      "code": "API101",
+      "message": "litellm==1.106.2: 'ModelResponseStream.dict' is deprecated in pydantic==2.14.4: The `dict` method is deprecated; use `model_dump` instead.",
+      "target": "pydantic.main",
+      "source": ""
+    },
+    {
+      "path": "litellm/types/utils.py",
+      "line": 2257,
+      "col": 86,
+      "severity": "warning",
+      "code": "API101",
+      "message": "litellm==1.106.2: 'BaseModel.dict' is deprecated in pydantic==2.14.4: The `dict` method is deprecated; use `model_dump` instead.",
+      "target": "pydantic.main",
+      "source": ""
+    },
+    {
+      "path": "litellm/types/utils.py",
+      "line": 2324,
+      "col": 20,
+      "severity": "warning",
+      "code": "API101",
+      "message": "litellm==1.106.2: 'ModelResponse.dict' is deprecated in pydantic==2.14.4: The `dict` method is deprecated; use `model_dump` instead.",
+      "target": "pydantic.main",
+      "source": ""
+    },
+    {
+      "path": "litellm/types/utils.py",
+      "line": 2426,
+      "col": 20,
+      "severity": "warning",
+      "code": "API101",
+      "message": "litellm==1.106.2: 'EmbeddingResponse.dict' is deprecated in pydantic==2.14.4: The `dict` method is deprecated; use `model_dump` instead.",
+      "target": "pydantic.main",
+      "source": ""
+    },
+    {
+      "path": "litellm/types/utils.py",
+      "line": 2477,
+      "col": 20,
+      "severity": "warning",
+      "code": "API101",
+      "message": "litellm==1.106.2: 'TextChoices.dict' is deprecated in pydantic==2.14.4: The `dict` method is deprecated; use `model_dump` instead.",
+      "target": "pydantic.main",
+      "source": ""
+    },
+    {
+      "path": "litellm/types/utils.py",
+      "line": 2649,
+      "col": 20,
+      "severity": "warning",
+      "code": "API101",
+      "message": "litellm==1.106.2: 'ImageObject.dict' is deprecated in pydantic==2.14.4: The `dict` method is deprecated; use `model_dump` instead.",
+      "target": "pydantic.main",
+      "source": ""
+    },
+    {
+      "path": "litellm/types/utils.py",
+      "line": 2795,
+      "col": 20,
+      "severity": "warning",
+      "code": "API101",
+      "message": "litellm==1.106.2: 'ImageResponse.dict' is deprecated in pydantic==2.14.4: The `dict` method is deprecated; use `model_dump` instead.",
+      "target": "pydantic.main",
+      "source": ""
+    },
+    {
+      "path": "litellm/types/utils.py",
+      "line": 2855,
+      "col": 20,
+      "severity": "warning",
+      "code": "API101",
+      "message": "litellm==1.106.2: 'TranscriptionResponse.dict' is deprecated in pydantic==2.14.4: The `dict` method is deprecated; use `model_dump` instead.",
+      "target": "pydantic.main",
+      "source": ""
+    },
+    {
+      "path": "openai/_compat.py",
+      "line": 130,
+      "col": 16,
+      "severity": "warning",
+      "code": "API101",
+      "message": "openai==2.54.0: 'BaseModel.json' is deprecated in pydantic==2.14.4: The `json` method is deprecated; use `model_dump_json` instead.",
+      "target": "pydantic.main",
+      "source": ""
+    },
+    {
+      "path": "openai/_compat.py",
+      "line": 163,
+      "col": 9,
+      "severity": "warning",
+      "code": "API101",
+      "message": "openai==2.54.0: 'BaseModel.dict' is deprecated in pydantic==2.14.4: The `dict` method is deprecated; use `model_dump` instead.",
+      "target": "pydantic.main",
+      "source": ""
+    },
+    {
+      "path": "openai/_models.py",
+      "line": 120,
+      "col": 22,
+      "severity": "warning",
+      "code": "API101",
+      "message": "openai==2.54.0: 'pydantic.BaseConfig' is deprecated in pydantic==2.14.4: BaseConfig is deprecated. Use the `pydantic.ConfigDict` instead.",
+      "target": "pydantic.deprecated.config",
+      "source": ""
+    },
+    {
+      "path": "openai/_models.py",
+      "line": 121,
+      "col": 26,
+      "severity": "warning",
+      "code": "API101",
+      "message": "openai==2.54.0: 'pydantic.Extra' is deprecated in pydantic==2.14.4: Extra is deprecated. Use literal values instead (e.g. `extra='allow'`)",
+      "target": "pydantic.deprecated.config",
+      "source": ""
+    },
+    {
+      "path": "openai/_models.py",
+      "line": 963,
+      "col": 22,
+      "severity": "warning",
+      "code": "API101",
+      "message": "openai==2.54.0: 'pydantic.BaseConfig' is deprecated in pydantic==2.14.4: BaseConfig is deprecated. Use the `pydantic.ConfigDict` instead.",
+      "target": "pydantic.deprecated.config",
+      "source": ""
+    },
+    {
+      "path": "pytest_django/fixtures.py",
+      "line": 107,
+      "col": 16,
+      "severity": "warning",
+      "code": "API101",
+      "message": "pytest-django==4.11.1: 'Config.getvalue' is deprecated in pytest==9.0.3: Deprecated, use getoption() instead.",
+      "target": "_pytest.config",
+      "source": ""
+    },
+    {
+      "path": "pytest_django/fixtures.py",
+      "line": 113,
+      "col": 22,
+      "severity": "warning",
+      "code": "API101",
+      "message": "pytest-django==4.11.1: 'Config.getvalue' is deprecated in pytest==9.0.3: Deprecated, use getoption() instead.",
+      "target": "_pytest.config",
+      "source": ""
+    },
+    {
+      "path": "pytest_django/fixtures.py",
+      "line": 120,
+      "col": 23,
+      "severity": "warning",
+      "code": "API101",
+      "message": "pytest-django==4.11.1: 'Config.getvalue' is deprecated in pytest==9.0.3: Deprecated, use getoption() instead.",
+      "target": "_pytest.config",
+      "source": ""
+    },
+    {
+      "path": "pytest_django/fixtures.py",
+      "line": 619,
+      "col": 9,
+      "severity": "warning",
+      "code": "API101",
+      "message": "pytest-django==4.11.1: 'Config.getvalue' is deprecated in pytest==9.0.3: Deprecated, use getoption() instead.",
+      "target": "_pytest.config",
+      "source": ""
+    },
+    {
+      "path": "xdist/dsession.py",
+      "line": 55,
+      "col": 29,
+      "severity": "warning",
+      "code": "API101",
+      "message": "pytest-xdist==3.8.0: 'Config.getvalue' is deprecated in pytest==9.0.3: Deprecated, use getoption() instead.",
+      "target": "_pytest.config",
+      "source": ""
+    },
+    {
+      "path": "xdist/dsession.py",
+      "line": 113,
+      "col": 16,
+      "severity": "warning",
+      "code": "API101",
+      "message": "pytest-xdist==3.8.0: 'Config.getvalue' is deprecated in pytest==9.0.3: Deprecated, use getoption() instead.",
+      "target": "_pytest.config",
+      "source": ""
+    },
+    {
+      "path": "xdist/plugin.py",
+      "line": 269,
+      "col": 8,
+      "severity": "warning",
+      "code": "API101",
+      "message": "pytest-xdist==3.8.0: 'Config.getvalue' is deprecated in pytest==9.0.3: Deprecated, use getoption() instead.",
+      "target": "_pytest.config",
+      "source": ""
+    },
+    {
+      "path": "xdist/plugin.py",
+      "line": 330,
+      "col": 11,
+      "severity": "warning",
+      "code": "API101",
+      "message": "pytest-xdist==3.8.0: 'Config.getvalue' is deprecated in pytest==9.0.3: Deprecated, use getoption() instead.",
+      "target": "_pytest.config",
+      "source": ""
+    },
+    {
+      "path": "xdist/remote.py",
+      "line": 242,
+      "col": 12,
+      "severity": "warning",
+      "code": "API101",
+      "message": "pytest-xdist==3.8.0: 'Config.getvalue' is deprecated in pytest==9.0.3: Deprecated, use getoption() instead.",
+      "target": "_pytest.config",
+      "source": ""
+    },
+    {
+      "path": "xdist/remote.py",
+      "line": 393,
+      "col": 31,
+      "severity": "warning",
+      "code": "API101",
+      "message": "pytest-xdist==3.8.0: 'Config.getvalue' is deprecated in pytest==9.0.3: Deprecated, use getoption() instead.",
+      "target": "_pytest.config",
+      "source": ""
+    },
+    {
+      "path": "xdist/workermanage.py",
+      "line": 28,
+      "col": 21,
+      "severity": "warning",
+      "code": "API101",
+      "message": "pytest-xdist==3.8.0: 'Config.getvalue' is deprecated in pytest==9.0.3: Deprecated, use getoption() instead.",
+      "target": "_pytest.config",
+      "source": ""
+    }
+  ]
+}

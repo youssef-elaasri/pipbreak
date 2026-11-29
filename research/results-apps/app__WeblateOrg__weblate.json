@@ -1,0 +1,1713 @@
+{
+  "repo": "WeblateOrg/weblate",
+  "status": "ok",
+  "head": "4adea3f678764a127e327eee4b0ad1aa1348455e",
+  "declared": 93,
+  "failed": [
+    "borgbackup==1.4.5"
+  ],
+  "app": [
+    {
+      "path": "src/.devcontainer/doctor.py",
+      "line": 24,
+      "col": 1,
+      "severity": "error",
+      "code": "API001",
+      "message": "package 'readiness' is not installed in this environment",
+      "target": "",
+      "source": "from readiness import check_image, check_preparation, check_tools, record_preparation"
+    },
+    {
+      "path": "src/.devcontainer/environment.py",
+      "line": 318,
+      "col": 13,
+      "severity": "error",
+      "code": "API001",
+      "message": "package 'migration' is not installed in this environment",
+      "target": "",
+      "source": "from migration import migration_test  # ruff: ignore[import-outside-top-level]"
+    },
+    {
+      "path": "src/.devcontainer/migration.py",
+      "line": 17,
+      "col": 1,
+      "severity": "error",
+      "code": "API001",
+      "message": "package 'environment' is not installed in this environment",
+      "target": "",
+      "source": "from environment import Environment, configuration, git"
+    },
+    {
+      "path": "src/.devcontainer/ocr_smoke.py",
+      "line": 13,
+      "col": 1,
+      "severity": "error",
+      "code": "API001",
+      "message": "package 'environment' is not installed in this environment",
+      "target": "",
+      "source": "from environment import Environment"
+    },
+    {
+      "path": "src/.devcontainer/test_application_qa.py",
+      "line": 15,
+      "col": 1,
+      "severity": "error",
+      "code": "API001",
+      "message": "package 'application_qa' is not installed in this environment",
+      "target": "",
+      "source": "from application_qa import fixture_archive, translated_in_page, verify_export, wait_for"
+    },
+    {
+      "path": "src/.devcontainer/test_doctor.py",
+      "line": 15,
+      "col": 1,
+      "severity": "error",
+      "code": "API001",
+      "message": "package 'doctor' is not installed in this environment",
+      "target": "",
+      "source": "from doctor import check_browser, wait_for_services"
+    },
+    {
+      "path": "src/.devcontainer/test_doctor.py",
+      "line": 17,
+      "col": 1,
+      "severity": "error",
+      "code": "API001",
+      "message": "package 'selenium' is not installed in this environment",
+      "target": "",
+      "source": "from selenium.common.exceptions import WebDriverException"
+    },
+    {
+      "path": "src/.devcontainer/test_environment.py",
+      "line": 23,
+      "col": 1,
+      "severity": "error",
+      "code": "API001",
+      "message": "package 'environment' is not installed in this environment",
+      "target": "",
+      "source": "from environment import Environment, configuration, initialize, main, project_name"
+    },
+    {
+      "path": "src/.devcontainer/test_migration.py",
+      "line": 15,
+      "col": 1,
+      "severity": "error",
+      "code": "API001",
+      "message": "package 'environment' is not installed in this environment",
+      "target": "",
+      "source": "from environment import git"
+    },
+    {
+      "path": "src/.devcontainer/test_migration.py",
+      "line": 16,
+      "col": 1,
+      "severity": "error",
+      "code": "API001",
+      "message": "package 'migration' is not installed in this environment",
+      "target": "",
+      "source": "from migration import configure_migration, migration_test, snapshot"
+    },
+    {
+      "path": "src/.devcontainer/test_verification.py",
+      "line": 18,
+      "col": 1,
+      "severity": "error",
+      "code": "API001",
+      "message": "package 'environment' is not installed in this environment",
+      "target": "",
+      "source": "from environment import Environment, command_arguments"
+    },
+    {
+      "path": "src/.devcontainer/test_verification.py",
+      "line": 19,
+      "col": 1,
+      "severity": "error",
+      "code": "API001",
+      "message": "package 'mypy_check' is not installed in this environment",
+      "target": "",
+      "source": "from mypy_check import enforced_diagnostics, run_mypy"
+    },
+    {
+      "path": "src/.devcontainer/test_verification.py",
+      "line": 20,
+      "col": 1,
+      "severity": "error",
+      "code": "API001",
+      "message": "package 'readiness' is not installed in this environment",
+      "target": "",
+      "source": "from readiness import ("
+    },
+    {
+      "path": "src/.devcontainer/test_verification.py",
+      "line": 27,
+      "col": 1,
+      "severity": "error",
+      "code": "API001",
+      "message": "package 'verify' is not installed in this environment",
+      "target": "",
+      "source": "from verify import commands, verify"
+    },
+    {
+      "path": "src/conftest.py",
+      "line": 11,
+      "col": 1,
+      "severity": "error",
+      "code": "API001",
+      "message": "package 'pytest' is not installed in this environment",
+      "target": "",
+      "source": "import pytest"
+    },
+    {
+      "path": "src/docs/_ext/djangodocs.py",
+      "line": 12,
+      "col": 1,
+      "severity": "error",
+      "code": "API001",
+      "message": "package 'sphinx' is not installed in this environment",
+      "target": "",
+      "source": "from sphinx import addnodes"
+    },
+    {
+      "path": "src/docs/_ext/djangodocs.py",
+      "line": 13,
+      "col": 1,
+      "severity": "error",
+      "code": "API001",
+      "message": "package 'sphinx' is not installed in this environment",
+      "target": "",
+      "source": "from sphinx.domains.std import Cmdoption"
+    },
+    {
+      "path": "src/docs/_ext/djangodocs.py",
+      "line": 14,
+      "col": 1,
+      "severity": "error",
+      "code": "API001",
+      "message": "package 'sphinx' is not installed in this environment",
+      "target": "",
+      "source": "from sphinx.util.nodes import split_explicit_title"
+    },
+    {
+      "path": "src/docs/_ext/intersphinx_cache.py",
+      "line": 21,
+      "col": 1,
+      "severity": "error",
+      "code": "API001",
+      "message": "package 'sphinx' is not installed in this environment",
+      "target": "",
+      "source": "from sphinx.util import requests"
+    },
+    {
+      "path": "src/docs/_ext/intersphinx_cache.py",
+      "line": 22,
+      "col": 1,
+      "severity": "error",
+      "code": "API001",
+      "message": "package 'sphinx' is not installed in this environment",
+      "target": "",
+      "source": "from sphinx.util.inventory import InventoryFile"
+    },
+    {
+      "path": "src/docs/_ext/rubric_permalinks.py",
+      "line": 14,
+      "col": 1,
+      "severity": "error",
+      "code": "API001",
+      "message": "package 'sphinx' is not installed in this environment",
+      "target": "",
+      "source": "from sphinx.locale import _  # ruff: ignore[import-private-name]"
+    },
+    {
+      "path": "src/docs/_ext/rubric_permalinks.py",
+      "line": 15,
+      "col": 1,
+      "severity": "error",
+      "code": "API001",
+      "message": "package 'sphinx' is not installed in this environment",
+      "target": "",
+      "source": "from sphinx.transforms import SphinxTransform"
+    },
+    {
+      "path": "src/docs/_ext/rubric_permalinks.py",
+      "line": 16,
+      "col": 1,
+      "severity": "error",
+      "code": "API001",
+      "message": "package 'sphinx' is not installed in this environment",
+      "target": "",
+      "source": "from sphinx.writers.html5 import HTML5Translator"
+    },
+    {
+      "path": "src/docs/_ext/test_autodoc_signature_filter.py",
+      "line": 12,
+      "col": 1,
+      "severity": "error",
+      "code": "API001",
+      "message": "package 'pytest' is not installed in this environment",
+      "target": "",
+      "source": "import pytest"
+    },
+    {
+      "path": "src/docs/_ext/test_djangodocs.py",
+      "line": 9,
+      "col": 1,
+      "severity": "error",
+      "code": "API001",
+      "message": "package 'pytest' is not installed in this environment",
+      "target": "",
+      "source": "import pytest"
+    },
+    {
+      "path": "src/docs/_ext/test_djangodocs.py",
+      "line": 10,
+      "col": 1,
+      "severity": "error",
+      "code": "API001",
+      "message": "package 'djangodocs' is not installed in this environment",
+      "target": "",
+      "source": "from djangodocs import GHSSA_URL, ghsa_link"
+    },
+    {
+      "path": "src/docs/_ext/test_intersphinx_cache.py",
+      "line": 15,
+      "col": 1,
+      "severity": "error",
+      "code": "API001",
+      "message": "package 'intersphinx_cache' is not installed in this environment",
+      "target": "",
+      "source": "import intersphinx_cache"
+    },
+    {
+      "path": "src/docs/_ext/test_intersphinx_cache.py",
+      "line": 16,
+      "col": 1,
+      "severity": "error",
+      "code": "API001",
+      "message": "package 'pytest' is not installed in this environment",
+      "target": "",
+      "source": "import pytest"
+    },
+    {
+      "path": "src/docs/_ext/test_intersphinx_cache.py",
+      "line": 18,
+      "col": 1,
+      "severity": "error",
+      "code": "API001",
+      "message": "package 'sphinx' is not installed in this environment",
+      "target": "",
+      "source": "from sphinx.testing.util import SphinxTestApp"
+    },
+    {
+      "path": "src/docs/_ext/test_rubric_permalinks.py",
+      "line": 14,
+      "col": 1,
+      "severity": "error",
+      "code": "API001",
+      "message": "package 'pytest' is not installed in this environment",
+      "target": "",
+      "source": "import pytest"
+    },
+    {
+      "path": "src/docs/_ext/test_rubric_permalinks.py",
+      "line": 17,
+      "col": 1,
+      "severity": "error",
+      "code": "API001",
+      "message": "package 'bs4' is not installed in this environment",
+      "target": "",
+      "source": "from bs4 import BeautifulSoup"
+    },
+    {
+      "path": "src/docs/_ext/test_rubric_permalinks.py",
+      "line": 19,
+      "col": 1,
+      "severity": "error",
+      "code": "API001",
+      "message": "package 'sphinx' is not installed in this environment",
+      "target": "",
+      "source": "from sphinx.testing.util import SphinxTestApp"
+    },
+    {
+      "path": "src/docs/conf.py",
+      "line": 25,
+      "col": 1,
+      "severity": "error",
+      "code": "API001",
+      "message": "package 'sphinx' is not installed in this environment",
+      "target": "",
+      "source": "import sphinx.builders.gettext"
+    },
+    {
+      "path": "src/docs/conf.py",
+      "line": 28,
+      "col": 1,
+      "severity": "error",
+      "code": "API001",
+      "message": "package 'sphinx' is not installed in this environment",
+      "target": "",
+      "source": "from sphinx.util.tags import Tags"
+    },
+    {
+      "path": "src/docs/conf.py",
+      "line": 47,
+      "col": 1,
+      "severity": "error",
+      "code": "API001",
+      "message": "package 'intersphinx_cache' is not installed in this environment",
+      "target": "",
+      "source": "from intersphinx_cache import cached_mapping, normalize_language  # ruff: ignore[module-import-not-at-top-of-file]"
+    },
+    {
+      "path": "src/scripts/list-contributors.py",
+      "line": 15,
+      "col": 1,
+      "severity": "error",
+      "code": "API001",
+      "message": "package 'sphinx' is not installed in this environment",
+      "target": "",
+      "source": "from sphinx.util.rst import escape"
+    },
+    {
+      "path": "src/scripts/list-translated-languages.py",
+      "line": 11,
+      "col": 1,
+      "severity": "error",
+      "code": "API001",
+      "message": "package 'httpx2' is not installed in this environment",
+      "target": "",
+      "source": "import httpx2"
+    },
+    {
+      "path": "src/scripts/list-translated-languages.py",
+      "line": 12,
+      "col": 1,
+      "severity": "error",
+      "code": "API001",
+      "message": "package 'icu' is not installed in this environment",
+      "target": "",
+      "source": "from icu import Locale"
+    },
+    {
+      "path": "src/scripts/rtd-projects.py",
+      "line": 13,
+      "col": 1,
+      "severity": "error",
+      "code": "API001",
+      "message": "package 'httpx2' is not installed in this environment",
+      "target": "",
+      "source": "import httpx2"
+    },
+    {
+      "path": "src/scripts/set-version.py",
+      "line": 15,
+      "col": 1,
+      "severity": "error",
+      "code": "API001",
+      "message": "package 'httpx2' is not installed in this environment",
+      "target": "",
+      "source": "import httpx2"
+    },
+    {
+      "path": "src/scripts/set-version.py",
+      "line": 17,
+      "col": 1,
+      "severity": "error",
+      "code": "API001",
+      "message": "package 'update_version' is not installed in this environment",
+      "target": "",
+      "source": "from update_version import VERSION_FILES, replace_file, update_version"
+    },
+    {
+      "path": "src/setup.py",
+      "line": 13,
+      "col": 1,
+      "severity": "error",
+      "code": "API001",
+      "message": "package 'setuptools' is not installed in this environment",
+      "target": "",
+      "source": "from setuptools import Command, setup"
+    },
+    {
+      "path": "src/setup.py",
+      "line": 14,
+      "col": 1,
+      "severity": "error",
+      "code": "API001",
+      "message": "package 'setuptools' is not installed in this environment",
+      "target": "",
+      "source": "from setuptools.command.build import build"
+    },
+    {
+      "path": "src/setup.py",
+      "line": 15,
+      "col": 1,
+      "severity": "error",
+      "code": "API001",
+      "message": "package 'setuptools' is not installed in this environment",
+      "target": "",
+      "source": "from setuptools.command.build_py import build_py"
+    },
+    {
+      "path": "src/setup.py",
+      "line": 16,
+      "col": 1,
+      "severity": "error",
+      "code": "API001",
+      "message": "package 'setuptools' is not installed in this environment",
+      "target": "",
+      "source": "from setuptools.modified import newer"
+    },
+    {
+      "path": "src/weblate/accounts/apps.py",
+      "line": 10,
+      "col": 1,
+      "severity": "error",
+      "code": "API001",
+      "message": "package 'httpx2' is not installed in this environment",
+      "target": "",
+      "source": "import httpx2"
+    },
+    {
+      "path": "src/weblate/accounts/avatar.py",
+      "line": 12,
+      "col": 1,
+      "severity": "error",
+      "code": "API001",
+      "message": "package 'httpx2' is not installed in this environment",
+      "target": "",
+      "source": "import httpx2"
+    },
+    {
+      "path": "src/weblate/accounts/tests/test_avatars.py",
+      "line": 11,
+      "col": 1,
+      "severity": "error",
+      "code": "API001",
+      "message": "package 'httpx2' is not installed in this environment",
+      "target": "",
+      "source": "import httpx2"
+    },
+    {
+      "path": "src/weblate/accounts/tests/test_email_refresh.py",
+      "line": 14,
+      "col": 1,
+      "severity": "error",
+      "code": "API001",
+      "message": "package 'responses' is not installed in this environment",
+      "target": "",
+      "source": "import responses"
+    },
+    {
+      "path": "src/weblate/accounts/tests/test_registration.py",
+      "line": 18,
+      "col": 1,
+      "severity": "error",
+      "code": "API001",
+      "message": "package 'responses' is not installed in this environment",
+      "target": "",
+      "source": "import responses"
+    },
+    {
+      "path": "src/weblate/accounts/tests/test_registration.py",
+      "line": 19,
+      "col": 1,
+      "severity": "error",
+      "code": "API001",
+      "message": "package 'bs4' is not installed in this environment",
+      "target": "",
+      "source": "from bs4 import BeautifulSoup, Tag"
+    },
+    {
+      "path": "src/weblate/accounts/urls.py",
+      "line": 159,
+      "col": 5,
+      "severity": "error",
+      "code": "API001",
+      "message": "package 'simple_sso' is not installed in this environment",
+      "target": "",
+      "source": "from simple_sso.sso_server.server import Server"
+    },
+    {
+      "path": "src/weblate/addons/ai.py",
+      "line": 14,
+      "col": 1,
+      "severity": "error",
+      "code": "API001",
+      "message": "package 'httpx2' is not installed in this environment",
+      "target": "",
+      "source": "import httpx2"
+    },
+    {
+      "path": "src/weblate/addons/tasks.py",
+      "line": 12,
+      "col": 1,
+      "severity": "error",
+      "code": "API001",
+      "message": "package 'httpx2' is not installed in this environment",
+      "target": "",
+      "source": "import httpx2"
+    },
+    {
+      "path": "src/weblate/addons/test_ai.py",
+      "line": 13,
+      "col": 1,
+      "severity": "error",
+      "code": "API001",
+      "message": "package 'httpx2' is not installed in this environment",
+      "target": "",
+      "source": "import httpx2"
+    },
+    {
+      "path": "src/weblate/addons/tests.py",
+      "line": 32,
+      "col": 1,
+      "severity": "error",
+      "code": "API001",
+      "message": "package 'httpx2' is not installed in this environment",
+      "target": "",
+      "source": "import httpx2"
+    },
+    {
+      "path": "src/weblate/addons/tests.py",
+      "line": 56,
+      "col": 1,
+      "severity": "error",
+      "code": "API001",
+      "message": "package 'standardwebhooks' is not installed in this environment",
+      "target": "",
+      "source": "from standardwebhooks.webhooks import Webhook, WebhookVerificationError"
+    },
+    {
+      "path": "src/weblate/addons/webhooks.py",
+      "line": 14,
+      "col": 1,
+      "severity": "error",
+      "code": "API001",
+      "message": "package 'httpx2' is not installed in this environment",
+      "target": "",
+      "source": "import httpx2"
+    },
+    {
+      "path": "src/weblate/formats/tests/test_exporters.py",
+      "line": 14,
+      "col": 1,
+      "severity": "error",
+      "code": "API001",
+      "message": "package 'pytest' is not installed in this environment",
+      "target": "",
+      "source": "import pytest"
+    },
+    {
+      "path": "src/weblate/formats/tests/test_extraction_limits.py",
+      "line": 13,
+      "col": 1,
+      "severity": "error",
+      "code": "API001",
+      "message": "package 'pytest' is not installed in this environment",
+      "target": "",
+      "source": "import pytest"
+    },
+    {
+      "path": "src/weblate/formats/tests/test_source_edit.py",
+      "line": 10,
+      "col": 1,
+      "severity": "error",
+      "code": "API001",
+      "message": "package 'pytest' is not installed in this environment",
+      "target": "",
+      "source": "import pytest"
+    },
+    {
+      "path": "src/weblate/legal/models.py",
+      "line": 21,
+      "col": 5,
+      "severity": "error",
+      "code": "API001",
+      "message": "package 'wllegal' is not installed in this environment",
+      "target": "",
+      "source": "import wllegal.models"
+    },
+    {
+      "path": "src/weblate/machinery/aws.py",
+      "line": 9,
+      "col": 1,
+      "severity": "error",
+      "code": "API001",
+      "message": "package 'botocore' is not installed in this environment",
+      "target": "",
+      "source": "from botocore.exceptions import ClientError"
+    },
+    {
+      "path": "src/weblate/machinery/aws.py",
+      "line": 79,
+      "col": 9,
+      "severity": "error",
+      "code": "API001",
+      "message": "package 'boto3' is not installed in this environment",
+      "target": "",
+      "source": "import boto3"
+    },
+    {
+      "path": "src/weblate/machinery/base.py",
+      "line": 24,
+      "col": 1,
+      "severity": "error",
+      "code": "API001",
+      "message": "package 'httpx2' is not installed in this environment",
+      "target": "",
+      "source": "import httpx2"
+    },
+    {
+      "path": "src/weblate/machinery/deepl.py",
+      "line": 11,
+      "col": 1,
+      "severity": "error",
+      "code": "API001",
+      "message": "package 'httpx2' is not installed in this environment",
+      "target": "",
+      "source": "import httpx2"
+    },
+    {
+      "path": "src/weblate/machinery/etranslation.py",
+      "line": 13,
+      "col": 1,
+      "severity": "error",
+      "code": "API001",
+      "message": "package 'httpx2' is not installed in this environment",
+      "target": "",
+      "source": "import httpx2"
+    },
+    {
+      "path": "src/weblate/machinery/google.py",
+      "line": 8,
+      "col": 1,
+      "severity": "error",
+      "code": "API001",
+      "message": "package 'httpx2' is not installed in this environment",
+      "target": "",
+      "source": "import httpx2"
+    },
+    {
+      "path": "src/weblate/machinery/googlev3.py",
+      "line": 13,
+      "col": 1,
+      "severity": "error",
+      "code": "API001",
+      "message": "package 'google' is not installed in this environment",
+      "target": "",
+      "source": "from google.api_core.exceptions import ("
+    },
+    {
+      "path": "src/weblate/machinery/googlev3.py",
+      "line": 20,
+      "col": 1,
+      "severity": "error",
+      "code": "API001",
+      "message": "package 'google.cloud.storage' is not installed in this environment",
+      "target": "",
+      "source": "from google.cloud import storage  # type: ignore[attr-defined]"
+    },
+    {
+      "path": "src/weblate/machinery/googlev3.py",
+      "line": 21,
+      "col": 1,
+      "severity": "error",
+      "code": "API001",
+      "message": "package 'google.cloud.translate_v3' is not installed in this environment",
+      "target": "",
+      "source": "from google.cloud.translate_v3 import ("
+    },
+    {
+      "path": "src/weblate/machinery/googlev3.py",
+      "line": 28,
+      "col": 1,
+      "severity": "error",
+      "code": "API001",
+      "message": "package 'google.oauth2' is not installed in this environment",
+      "target": "",
+      "source": "from google.oauth2 import service_account"
+    },
+    {
+      "path": "src/weblate/machinery/modernmt.py",
+      "line": 12,
+      "col": 1,
+      "severity": "error",
+      "code": "API001",
+      "message": "package 'httpx2' is not installed in this environment",
+      "target": "",
+      "source": "import httpx2"
+    },
+    {
+      "path": "src/weblate/machinery/systran.py",
+      "line": 9,
+      "col": 1,
+      "severity": "error",
+      "code": "API001",
+      "message": "package 'httpx2' is not installed in this environment",
+      "target": "",
+      "source": "import httpx2"
+    },
+    {
+      "path": "src/weblate/machinery/test_errors.py",
+      "line": 14,
+      "col": 1,
+      "severity": "error",
+      "code": "API001",
+      "message": "package 'httpx2' is not installed in this environment",
+      "target": "",
+      "source": "import httpx2"
+    },
+    {
+      "path": "src/weblate/machinery/test_etranslation.py",
+      "line": 14,
+      "col": 1,
+      "severity": "error",
+      "code": "API001",
+      "message": "package 'httpx2' is not installed in this environment",
+      "target": "",
+      "source": "import httpx2"
+    },
+    {
+      "path": "src/weblate/machinery/tests.py",
+      "line": 21,
+      "col": 1,
+      "severity": "error",
+      "code": "API001",
+      "message": "package 'httpx2' is not installed in this environment",
+      "target": "",
+      "source": "import httpx2"
+    },
+    {
+      "path": "src/weblate/machinery/tests.py",
+      "line": 23,
+      "col": 1,
+      "severity": "error",
+      "code": "API001",
+      "message": "package 'botocore' is not installed in this environment",
+      "target": "",
+      "source": "from botocore.exceptions import ClientError"
+    },
+    {
+      "path": "src/weblate/machinery/tests.py",
+      "line": 24,
+      "col": 1,
+      "severity": "error",
+      "code": "API001",
+      "message": "package 'botocore' is not installed in this environment",
+      "target": "",
+      "source": "from botocore.stub import ANY, Stubber"
+    },
+    {
+      "path": "src/weblate/machinery/tests.py",
+      "line": 37,
+      "col": 1,
+      "severity": "error",
+      "code": "API001",
+      "message": "package 'google.api_core' is not installed in this environment",
+      "target": "",
+      "source": "from google.api_core import exceptions as google_api_exceptions"
+    },
+    {
+      "path": "src/weblate/machinery/tests.py",
+      "line": 38,
+      "col": 1,
+      "severity": "error",
+      "code": "API001",
+      "message": "package 'google.cloud.translate' is not installed in this environment",
+      "target": "",
+      "source": "from google.cloud.translate import ("
+    },
+    {
+      "path": "src/weblate/machinery/tests.py",
+      "line": 43,
+      "col": 1,
+      "severity": "error",
+      "code": "API001",
+      "message": "package 'google.cloud.translate_v3' is not installed in this environment",
+      "target": "",
+      "source": "from google.cloud.translate_v3 import Glossary"
+    },
+    {
+      "path": "src/weblate/machinery/tests.py",
+      "line": 44,
+      "col": 1,
+      "severity": "error",
+      "code": "API001",
+      "message": "package 'google.oauth2' is not installed in this environment",
+      "target": "",
+      "source": "from google.oauth2 import service_account"
+    },
+    {
+      "path": "src/weblate/machinery/tmserver.py",
+      "line": 9,
+      "col": 1,
+      "severity": "error",
+      "code": "API001",
+      "message": "package 'httpx2' is not installed in this environment",
+      "target": "",
+      "source": "import httpx2"
+    },
+    {
+      "path": "src/weblate/machinery/yandex.py",
+      "line": 8,
+      "col": 1,
+      "severity": "error",
+      "code": "API001",
+      "message": "package 'httpx2' is not installed in this environment",
+      "target": "",
+      "source": "import httpx2"
+    },
+    {
+      "path": "src/weblate/machinery/yandexv2.py",
+      "line": 10,
+      "col": 1,
+      "severity": "error",
+      "code": "API001",
+      "message": "package 'httpx2' is not installed in this environment",
+      "target": "",
+      "source": "import httpx2"
+    },
+    {
+      "path": "src/weblate/oidc/admin.py",
+      "line": 11,
+      "col": 1,
+      "severity": "error",
+      "code": "API001",
+      "message": "package 'oauth2_provider' is not installed in this environment",
+      "target": "",
+      "source": "from oauth2_provider.admin import ApplicationAdmin"
+    },
+    {
+      "path": "src/weblate/oidc/admin.py",
+      "line": 12,
+      "col": 1,
+      "severity": "error",
+      "code": "API001",
+      "message": "package 'oauth2_provider' is not installed in this environment",
+      "target": "",
+      "source": "from oauth2_provider.models import Application"
+    },
+    {
+      "path": "src/weblate/oidc/apps.py",
+      "line": 15,
+      "col": 1,
+      "severity": "error",
+      "code": "API001",
+      "message": "package 'oauth2_provider' is not installed in this environment",
+      "target": "",
+      "source": "from oauth2_provider.settings import oauth2_settings"
+    },
+    {
+      "path": "src/weblate/oidc/backends.py",
+      "line": 10,
+      "col": 1,
+      "severity": "error",
+      "code": "API001",
+      "message": "package 'oauth2_provider' is not installed in this environment",
+      "target": "",
+      "source": "from oauth2_provider.oauth2_backends import OAuthLibCore"
+    },
+    {
+      "path": "src/weblate/oidc/forms.py",
+      "line": 8,
+      "col": 1,
+      "severity": "error",
+      "code": "API001",
+      "message": "package 'oauth2_provider' is not installed in this environment",
+      "target": "",
+      "source": "from oauth2_provider.forms import AllowForm"
+    },
+    {
+      "path": "src/weblate/oidc/signals.py",
+      "line": 11,
+      "col": 1,
+      "severity": "error",
+      "code": "API001",
+      "message": "package 'oauth2_provider' is not installed in this environment",
+      "target": "",
+      "source": "from oauth2_provider.models import AccessToken, Grant, IDToken, RefreshToken"
+    },
+    {
+      "path": "src/weblate/oidc/tasks.py",
+      "line": 9,
+      "col": 1,
+      "severity": "error",
+      "code": "API001",
+      "message": "package 'oauth2_provider' is not installed in this environment",
+      "target": "",
+      "source": "from oauth2_provider.models import clear_expired"
+    },
+    {
+      "path": "src/weblate/oidc/urls.py",
+      "line": 8,
+      "col": 1,
+      "severity": "error",
+      "code": "API001",
+      "message": "package 'oauth2_provider' is not installed in this environment",
+      "target": "",
+      "source": "from oauth2_provider import views"
+    },
+    {
+      "path": "src/weblate/oidc/validator.py",
+      "line": 13,
+      "col": 1,
+      "severity": "error",
+      "code": "API001",
+      "message": "package 'oauth2_provider' is not installed in this environment",
+      "target": "",
+      "source": "from oauth2_provider.models import get_access_token_model"
+    },
+    {
+      "path": "src/weblate/oidc/validator.py",
+      "line": 14,
+      "col": 1,
+      "severity": "error",
+      "code": "API001",
+      "message": "package 'oauth2_provider' is not installed in this environment",
+      "target": "",
+      "source": "from oauth2_provider.oauth2_validators import OAuth2Validator"
+    },
+    {
+      "path": "src/weblate/oidc/validator.py",
+      "line": 15,
+      "col": 1,
+      "severity": "error",
+      "code": "API001",
+      "message": "package 'oauth2_provider' is not installed in this environment",
+      "target": "",
+      "source": "from oauth2_provider.settings import oauth2_settings"
+    },
+    {
+      "path": "src/weblate/oidc/views.py",
+      "line": 20,
+      "col": 1,
+      "severity": "error",
+      "code": "API001",
+      "message": "package 'oauth2_provider' is not installed in this environment",
+      "target": "",
+      "source": "from oauth2_provider.exceptions import OAuthToolkitError"
+    },
+    {
+      "path": "src/weblate/oidc/views.py",
+      "line": 21,
+      "col": 1,
+      "severity": "error",
+      "code": "API001",
+      "message": "package 'oauth2_provider' is not installed in this environment",
+      "target": "",
+      "source": "from oauth2_provider.settings import oauth2_settings"
+    },
+    {
+      "path": "src/weblate/oidc/views.py",
+      "line": 22,
+      "col": 1,
+      "severity": "error",
+      "code": "API001",
+      "message": "package 'oauth2_provider' is not installed in this environment",
+      "target": "",
+      "source": "from oauth2_provider.views import ("
+    },
+    {
+      "path": "src/weblate/screenshots/forms.py",
+      "line": 11,
+      "col": 1,
+      "severity": "error",
+      "code": "API001",
+      "message": "package 'httpx2' is not installed in this environment",
+      "target": "",
+      "source": "import httpx2"
+    },
+    {
+      "path": "src/weblate/screenshots/ocr.py",
+      "line": 16,
+      "col": 1,
+      "severity": "error",
+      "code": "API001",
+      "message": "package 'httpx2' is not installed in this environment",
+      "target": "",
+      "source": "import httpx2"
+    },
+    {
+      "path": "src/weblate/screenshots/tasks.py",
+      "line": 10,
+      "col": 1,
+      "severity": "error",
+      "code": "API001",
+      "message": "package 'httpx2' is not installed in this environment",
+      "target": "",
+      "source": "import httpx2"
+    },
+    {
+      "path": "src/weblate/screenshots/tests.py",
+      "line": 18,
+      "col": 1,
+      "severity": "error",
+      "code": "API001",
+      "message": "package 'httpx2' is not installed in this environment",
+      "target": "",
+      "source": "import httpx2"
+    },
+    {
+      "path": "src/weblate/settings_docker.py",
+      "line": 638,
+      "col": 5,
+      "severity": "error",
+      "code": "API001",
+      "message": "package 'ldap' is not installed in this environment",
+      "target": "",
+      "source": "import ldap"
+    },
+    {
+      "path": "src/weblate/settings_docker.py",
+      "line": 639,
+      "col": 5,
+      "severity": "error",
+      "code": "API001",
+      "message": "package 'django_auth_ldap' is not installed in this environment",
+      "target": "",
+      "source": "from django_auth_ldap.config import LDAPSearch, LDAPSearchUnion"
+    },
+    {
+      "path": "src/weblate/trans/management/commands/list_versions.py",
+      "line": 40,
+      "col": 13,
+      "severity": "error",
+      "code": "API001",
+      "message": "package 'psycopg' is not installed in this environment",
+      "target": "",
+      "source": "from psycopg.pq import __impl__"
+    },
+    {
+      "path": "src/weblate/trans/templatetags/translations.py",
+      "line": 209,
+      "col": 59,
+      "severity": "warning",
+      "code": "API006",
+      "message": "'Form' has no method 'get_field_doc' in Django==6.0.10: the code declares this type (a type hint or isinstance check).",
+      "target": "django.forms.forms",
+      "source": "if isinstance(form, FieldDocsMixin) and (field_doc := form.get_field_doc(field)):"
+    },
+    {
+      "path": "src/weblate/trans/tests/browser.py",
+      "line": 12,
+      "col": 1,
+      "severity": "error",
+      "code": "API001",
+      "message": "package 'selenium' is not installed in this environment",
+      "target": "",
+      "source": "from selenium import webdriver"
+    },
+    {
+      "path": "src/weblate/trans/tests/browser.py",
+      "line": 13,
+      "col": 1,
+      "severity": "error",
+      "code": "API001",
+      "message": "package 'selenium' is not installed in this environment",
+      "target": "",
+      "source": "from selenium.webdriver.chrome.options import Options"
+    },
+    {
+      "path": "src/weblate/trans/tests/browser.py",
+      "line": 14,
+      "col": 1,
+      "severity": "error",
+      "code": "API001",
+      "message": "package 'selenium' is not installed in this environment",
+      "target": "",
+      "source": "from selenium.webdriver.chrome.service import Service"
+    },
+    {
+      "path": "src/weblate/trans/tests/test_backup_properties.py",
+      "line": 11,
+      "col": 1,
+      "severity": "error",
+      "code": "API001",
+      "message": "package 'hypothesis' is not installed in this environment",
+      "target": "",
+      "source": "from hypothesis import example, given, settings"
+    },
+    {
+      "path": "src/weblate/trans/tests/test_backup_properties.py",
+      "line": 12,
+      "col": 1,
+      "severity": "error",
+      "code": "API001",
+      "message": "package 'hypothesis' is not installed in this environment",
+      "target": "",
+      "source": "from hypothesis import strategies as st"
+    },
+    {
+      "path": "src/weblate/trans/tests/test_backup_properties.py",
+      "line": 13,
+      "col": 1,
+      "severity": "error",
+      "code": "API001",
+      "message": "package 'hypothesis' is not installed in this environment",
+      "target": "",
+      "source": "from hypothesis.extra.django import SimpleTestCase"
+    },
+    {
+      "path": "src/weblate/trans/tests/test_selenium.py",
+      "line": 40,
+      "col": 1,
+      "severity": "error",
+      "code": "API001",
+      "message": "package 'selenium' is not installed in this environment",
+      "target": "",
+      "source": "from selenium import webdriver"
+    },
+    {
+      "path": "src/weblate/trans/tests/test_selenium.py",
+      "line": 41,
+      "col": 1,
+      "severity": "error",
+      "code": "API001",
+      "message": "package 'selenium' is not installed in this environment",
+      "target": "",
+      "source": "from selenium.common.exceptions import ("
+    },
+    {
+      "path": "src/weblate/trans/tests/test_selenium.py",
+      "line": 48,
+      "col": 1,
+      "severity": "error",
+      "code": "API001",
+      "message": "package 'selenium' is not installed in this environment",
+      "target": "",
+      "source": "from selenium.webdriver.common.by import By"
+    },
+    {
+      "path": "src/weblate/trans/tests/test_selenium.py",
+      "line": 49,
+      "col": 1,
+      "severity": "error",
+      "code": "API001",
+      "message": "package 'selenium' is not installed in this environment",
+      "target": "",
+      "source": "from selenium.webdriver.common.keys import Keys"
+    },
+    {
+      "path": "src/weblate/trans/tests/test_selenium.py",
+      "line": 50,
+      "col": 1,
+      "severity": "error",
+      "code": "API001",
+      "message": "package 'selenium' is not installed in this environment",
+      "target": "",
+      "source": "from selenium.webdriver.support.expected_conditions import ("
+    },
+    {
+      "path": "src/weblate/trans/tests/test_selenium.py",
+      "line": 57,
+      "col": 1,
+      "severity": "error",
+      "code": "API001",
+      "message": "package 'selenium' is not installed in this environment",
+      "target": "",
+      "source": "from selenium.webdriver.support.ui import Select, WebDriverWait"
+    },
+    {
+      "path": "src/weblate/trans/views/about.py",
+      "line": 9,
+      "col": 1,
+      "severity": "error",
+      "code": "API001",
+      "message": "package 'httpx2' is not installed in this environment",
+      "target": "",
+      "source": "import httpx2"
+    },
+    {
+      "path": "src/weblate/urls.py",
+      "line": 1430,
+      "col": 5,
+      "severity": "error",
+      "code": "API001",
+      "message": "package 'wlhosted' is not installed in this environment",
+      "target": "",
+      "source": "from wlhosted.integrations.views import CreateBillingView"
+    },
+    {
+      "path": "src/weblate/utils/apps.py",
+      "line": 19,
+      "col": 1,
+      "severity": "error",
+      "code": "API001",
+      "message": "package 'httpx2' is not installed in this environment",
+      "target": "",
+      "source": "import httpx2"
+    },
+    {
+      "path": "src/weblate/utils/errors.py",
+      "line": 378,
+      "col": 27,
+      "severity": "warning",
+      "code": "API006",
+      "message": "'Any' has no method 'get' in Python 3.12: the code declares this type (a type hint or isinstance check).",
+      "target": "typing",
+      "source": "if (attributes := span.get(\"attributes\")) is not None:"
+    },
+    {
+      "path": "src/weblate/utils/errors.py",
+      "line": 704,
+      "col": 5,
+      "severity": "error",
+      "code": "API001",
+      "message": "package 'opentelemetry' is not installed in this environment",
+      "target": "",
+      "source": "from opentelemetry.exporter.otlp.proto.http.trace_exporter import (  # ruff: ignore[import-outside-top-level]"
+    },
+    {
+      "path": "src/weblate/utils/errors.py",
+      "line": 707,
+      "col": 5,
+      "severity": "error",
+      "code": "API001",
+      "message": "package 'opentelemetry' is not installed in this environment",
+      "target": "",
+      "source": "from opentelemetry.instrumentation.celery import (  # ruff: ignore[import-outside-top-level]"
+    },
+    {
+      "path": "src/weblate/utils/errors.py",
+      "line": 710,
+      "col": 5,
+      "severity": "error",
+      "code": "API001",
+      "message": "package 'opentelemetry' is not installed in this environment",
+      "target": "",
+      "source": "from opentelemetry.instrumentation.django import (  # ruff: ignore[import-outside-top-level]"
+    },
+    {
+      "path": "src/weblate/utils/errors.py",
+      "line": 713,
+      "col": 5,
+      "severity": "error",
+      "code": "API001",
+      "message": "package 'opentelemetry' is not installed in this environment",
+      "target": "",
+      "source": "from opentelemetry.instrumentation.psycopg import (  # ruff: ignore[import-outside-top-level]"
+    },
+    {
+      "path": "src/weblate/utils/errors.py",
+      "line": 718,
+      "col": 5,
+      "severity": "error",
+      "code": "API001",
+      "message": "package 'opentelemetry' is not installed in this environment",
+      "target": "",
+      "source": "from opentelemetry.instrumentation.redis import ("
+    },
+    {
+      "path": "src/weblate/utils/errors.py",
+      "line": 721,
+      "col": 5,
+      "severity": "error",
+      "code": "API001",
+      "message": "package 'opentelemetry' is not installed in this environment",
+      "target": "",
+      "source": "from opentelemetry.instrumentation.requests import (  # ruff: ignore[import-outside-top-level]"
+    },
+    {
+      "path": "src/weblate/utils/lock.py",
+      "line": 14,
+      "col": 1,
+      "severity": "error",
+      "code": "API001",
+      "message": "package 'psycopg' is not installed in this environment",
+      "target": "",
+      "source": "from psycopg.pq import TransactionStatus"
+    },
+    {
+      "path": "src/weblate/utils/management/commands/sentry_deploy.py",
+      "line": 7,
+      "col": 1,
+      "severity": "error",
+      "code": "API001",
+      "message": "package 'httpx2' is not installed in this environment",
+      "target": "",
+      "source": "import httpx2"
+    },
+    {
+      "path": "src/weblate/utils/render_filters.py",
+      "line": 87,
+      "col": 31,
+      "severity": "warning",
+      "code": "API006",
+      "message": "'Any' has no method 'as_tuple' in Python 3.12: the code declares this type (a type hint or isinstance check).",
+      "target": "typing",
+      "source": "_, digits, exponent = value.as_tuple()"
+    },
+    {
+      "path": "src/weblate/utils/requests.py",
+      "line": 18,
+      "col": 1,
+      "severity": "error",
+      "code": "API001",
+      "message": "package 'httpx2' is not installed in this environment",
+      "target": "",
+      "source": "import httpx2"
+    },
+    {
+      "path": "src/weblate/utils/tests/http_mock.py",
+      "line": 16,
+      "col": 1,
+      "severity": "error",
+      "code": "API001",
+      "message": "package 'httpx2' is not installed in this environment",
+      "target": "",
+      "source": "import httpx2"
+    },
+    {
+      "path": "src/weblate/utils/tests/test_checks.py",
+      "line": 14,
+      "col": 1,
+      "severity": "error",
+      "code": "API001",
+      "message": "package 'httpx2' is not installed in this environment",
+      "target": "",
+      "source": "import httpx2"
+    },
+    {
+      "path": "src/weblate/utils/tests/test_errors.py",
+      "line": 14,
+      "col": 1,
+      "severity": "error",
+      "code": "API001",
+      "message": "package 'httpcore2' is not installed in this environment",
+      "target": "",
+      "source": "import httpcore2"
+    },
+    {
+      "path": "src/weblate/utils/tests/test_errors.py",
+      "line": 15,
+      "col": 1,
+      "severity": "error",
+      "code": "API001",
+      "message": "package 'httpx2' is not installed in this environment",
+      "target": "",
+      "source": "import httpx2"
+    },
+    {
+      "path": "src/weblate/utils/tests/test_http_deadlines.py",
+      "line": 16,
+      "col": 1,
+      "severity": "error",
+      "code": "API001",
+      "message": "package 'httpx2' is not installed in this environment",
+      "target": "",
+      "source": "import httpx2"
+    },
+    {
+      "path": "src/weblate/utils/tests/test_http_mock.py",
+      "line": 5,
+      "col": 1,
+      "severity": "error",
+      "code": "API001",
+      "message": "package 'httpx2' is not installed in this environment",
+      "target": "",
+      "source": "import httpx2"
+    },
+    {
+      "path": "src/weblate/utils/tests/test_markdown_properties.py",
+      "line": 9,
+      "col": 1,
+      "severity": "error",
+      "code": "API001",
+      "message": "package 'hypothesis' is not installed in this environment",
+      "target": "",
+      "source": "from hypothesis import example, given, settings"
+    },
+    {
+      "path": "src/weblate/utils/tests/test_markdown_properties.py",
+      "line": 10,
+      "col": 1,
+      "severity": "error",
+      "code": "API001",
+      "message": "package 'hypothesis' is not installed in this environment",
+      "target": "",
+      "source": "from hypothesis import strategies as st"
+    },
+    {
+      "path": "src/weblate/utils/tests/test_markdown_properties.py",
+      "line": 11,
+      "col": 1,
+      "severity": "error",
+      "code": "API001",
+      "message": "package 'hypothesis' is not installed in this environment",
+      "target": "",
+      "source": "from hypothesis.extra.django import SimpleTestCase"
+    },
+    {
+      "path": "src/weblate/utils/tests/test_params.py",
+      "line": 11,
+      "col": 1,
+      "severity": "error",
+      "code": "API001",
+      "message": "package 'pytest' is not installed in this environment",
+      "target": "",
+      "source": "import pytest"
+    },
+    {
+      "path": "src/weblate/utils/tests/test_requests.py",
+      "line": 12,
+      "col": 1,
+      "severity": "error",
+      "code": "API001",
+      "message": "package 'httpx2' is not installed in this environment",
+      "target": "",
+      "source": "import httpx2"
+    },
+    {
+      "path": "src/weblate/utils/tests/test_response_limits.py",
+      "line": 16,
+      "col": 1,
+      "severity": "error",
+      "code": "API001",
+      "message": "package 'httpx2' is not installed in this environment",
+      "target": "",
+      "source": "import httpx2"
+    },
+    {
+      "path": "src/weblate/utils/tests/test_sentry.py",
+      "line": 17,
+      "col": 1,
+      "severity": "error",
+      "code": "API001",
+      "message": "package 'pytest' is not installed in this environment",
+      "target": "",
+      "source": "import pytest"
+    },
+    {
+      "path": "src/weblate/utils/tests/test_sentry.py",
+      "line": 139,
+      "col": 43,
+      "severity": "warning",
+      "code": "API006",
+      "message": "'Any' has no method 'get' in Python 3.12: the code declares this type (a type hint or isinstance check).",
+      "target": "typing",
+      "source": "if integration in context and context.get(\"parent_sampled\") is None:"
+    },
+    {
+      "path": "src/weblate/utils/tests/test_sentry.py",
+      "line": 144,
+      "col": 9,
+      "severity": "warning",
+      "code": "API006",
+      "message": "'Any' has no method 'setdefault' in Python 3.12: the code declares this type (a type hint or isinstance check).",
+      "target": "typing",
+      "source": "event.setdefault(\"extra\", {})[\"client-secret\"] = \"callback-error-secret\""
+    },
+    {
+      "path": "src/weblate/utils/tests/test_sentry.py",
+      "line": 148,
+      "col": 9,
+      "severity": "warning",
+      "code": "API006",
+      "message": "'Any' has no method 'setdefault' in Python 3.12: the code declares this type (a type hint or isinstance check).",
+      "target": "typing",
+      "source": "span.setdefault(\"attributes\", {})[\"http.request.header.set-cookie\"] = ["
+    },
+    {
+      "path": "src/weblate/utils/tests/test_zammad.py",
+      "line": 10,
+      "col": 1,
+      "severity": "error",
+      "code": "API001",
+      "message": "package 'httpx2' is not installed in this environment",
+      "target": "",
+      "source": "import httpx2"
+    },
+    {
+      "path": "src/weblate/utils/validators.py",
+      "line": 391,
+      "col": 5,
+      "severity": "error",
+      "code": "API001",
+      "message": "package 'borg' is not installed in this environment",
+      "target": "",
+      "source": "from borg.helpers import Location"
+    },
+    {
+      "path": "src/weblate/utils/zammad.py",
+      "line": 9,
+      "col": 1,
+      "severity": "error",
+      "code": "API001",
+      "message": "package 'httpx2' is not installed in this environment",
+      "target": "",
+      "source": "import httpx2"
+    },
+    {
+      "path": "src/weblate/vcs/git.py",
+      "line": 42,
+      "col": 1,
+      "severity": "error",
+      "code": "API001",
+      "message": "package 'httpx2' is not installed in this environment",
+      "target": "",
+      "source": "import httpx2"
+    },
+    {
+      "path": "src/weblate/vcs/github.py",
+      "line": 20,
+      "col": 1,
+      "severity": "error",
+      "code": "API001",
+      "message": "package 'httpx2' is not installed in this environment",
+      "target": "",
+      "source": "import httpx2"
+    },
+    {
+      "path": "src/weblate/vcs/tests/test_github_views.py",
+      "line": 15,
+      "col": 1,
+      "severity": "error",
+      "code": "API001",
+      "message": "package 'bs4' is not installed in this environment",
+      "target": "",
+      "source": "from bs4 import BeautifulSoup"
+    },
+    {
+      "path": "src/weblate/vcs/tests/test_ssh_properties.py",
+      "line": 6,
+      "col": 1,
+      "severity": "error",
+      "code": "API001",
+      "message": "package 'hypothesis' is not installed in this environment",
+      "target": "",
+      "source": "from hypothesis import example, given, settings"
+    },
+    {
+      "path": "src/weblate/vcs/tests/test_ssh_properties.py",
+      "line": 7,
+      "col": 1,
+      "severity": "error",
+      "code": "API001",
+      "message": "package 'hypothesis' is not installed in this environment",
+      "target": "",
+      "source": "from hypothesis import strategies as st"
+    },
+    {
+      "path": "src/weblate/vcs/tests/test_ssh_properties.py",
+      "line": 8,
+      "col": 1,
+      "severity": "error",
+      "code": "API001",
+      "message": "package 'hypothesis' is not installed in this environment",
+      "target": "",
+      "source": "from hypothesis.extra.django import SimpleTestCase"
+    },
+    {
+      "path": "src/weblate/vcs/tests/test_vcs.py",
+      "line": 28,
+      "col": 1,
+      "severity": "error",
+      "code": "API001",
+      "message": "package 'httpx2' is not installed in this environment",
+      "target": "",
+      "source": "import httpx2"
+    },
+    {
+      "path": "src/weblate/wladmin/tests.py",
+      "line": 20,
+      "col": 1,
+      "severity": "error",
+      "code": "API001",
+      "message": "package 'httpx2' is not installed in this environment",
+      "target": "",
+      "source": "import httpx2"
+    },
+    {
+      "path": "src/weblate/wladmin/views.py",
+      "line": 14,
+      "col": 1,
+      "severity": "error",
+      "code": "API001",
+      "message": "package 'httpx2' is not installed in this environment",
+      "target": "",
+      "source": "import httpx2"
+    }
+  ],
+  "dependencies": [
+    {
+      "path": "click_repl/_completer.py",
+      "line": 37,
+      "col": 14,
+      "severity": "warning",
+      "code": "API101",
+      "message": "click-repl==0.4.1: 'click.MultiCommand' is deprecated in click==8.5.1: 8.2 Will be removed in Click 9.0. Use ``Group`` instead.",
+      "target": "click.core",
+      "source": ""
+    },
+    {
+      "path": "click_repl/_completer.py",
+      "line": 338,
+      "col": 45,
+      "severity": "warning",
+      "code": "API101",
+      "message": "click-repl==0.4.1: 'click.MultiCommand' is deprecated in click==8.5.1: 8.2 Will be removed in Click 9.0. Use ``Group`` instead.",
+      "target": "click.core",
+      "source": ""
+    },
+    {
+      "path": "click_repl/_repl.py",
+      "line": 24,
+      "col": 12,
+      "severity": "warning",
+      "code": "API101",
+      "message": "click-repl==0.4.1: 'click.MultiCommand' is deprecated in click==8.5.1: 8.2 Will be removed in Click 9.0. Use ``Group`` instead.",
+      "target": "click.core",
+      "source": ""
+    },
+    {
+      "path": "click_repl/_repl.py",
+      "line": 66,
+      "col": 26,
+      "severity": "warning",
+      "code": "API101",
+      "message": "click-repl==0.4.1: 'click.MultiCommand' is deprecated in click==8.5.1: 8.2 Will be removed in Click 9.0. Use ``Group`` instead.",
+      "target": "click.core",
+      "source": ""
+    },
+    {
+      "path": "click_repl/_repl.py",
+      "line": 70,
+      "col": 18,
+      "severity": "warning",
+      "code": "API101",
+      "message": "click-repl==0.4.1: 'click.MultiCommand' is deprecated in click==8.5.1: 8.2 Will be removed in Click 9.0. Use ``Group`` instead.",
+      "target": "click.core",
+      "source": ""
+    },
+    {
+      "path": "click_repl/utils.py",
+      "line": 58,
+      "col": 32,
+      "severity": "warning",
+      "code": "API101",
+      "message": "click-repl==0.4.1: 'click.MultiCommand' is deprecated in click==8.5.1: 8.2 Will be removed in Click 9.0. Use ``Group`` instead.",
+      "target": "click.core",
+      "source": ""
+    },
+    {
+      "path": "opentelemetry/sdk/_configuration/__init__.py",
+      "line": 67,
+      "col": 1,
+      "severity": "warning",
+      "code": "API101",
+      "message": "opentelemetry-sdk==1.45.2: 'opentelemetry.semconv.resource.ResourceAttributes' is deprecated in opentelemetry-semantic-conventions==0.66b2: Use attributes defined in the :py:const:`opentelemetry.semconv.attributes` and :py:const:`opentelemetry.semconv._incubating.attributes` modules instead. Deprecated since version 1.25.0.",
+      "target": "opentelemetry.semconv.resource",
+      "source": ""
+    },
+    {
+      "path": "opentelemetry/sdk/resources/__init__.py",
+      "line": 80,
+      "col": 1,
+      "severity": "warning",
+      "code": "API101",
+      "message": "opentelemetry-sdk==1.45.2: 'opentelemetry.semconv.resource.ResourceAttributes' is deprecated in opentelemetry-semantic-conventions==0.66b2: Use attributes defined in the :py:const:`opentelemetry.semconv.attributes` and :py:const:`opentelemetry.semconv._incubating.attributes` modules instead. Deprecated since version 1.25.0.",
+      "target": "opentelemetry.semconv.resource",
+      "source": ""
+    }
+  ]
+}

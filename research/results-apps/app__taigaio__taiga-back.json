@@ -1,0 +1,1515 @@
+{
+  "repo": "taigaio/taiga-back",
+  "files": [
+    "requirements.txt"
+  ],
+  "status": "ok",
+  "head": "8ab6a4e3b5f6fbbfcbf108a6449011f07b7308aa",
+  "declared": 89,
+  "failed": [
+    "backoff==1.6.0",
+    "django-pglocks==1.0.4",
+    "django-sampledatahelper==0.5",
+    "django-sites==0.11",
+    "django-sr==0.0.4",
+    "docopt==0.6.2",
+    "psd-tools==1.9.34",
+    "psycopg2==2.9.11",
+    "rudder-sdk-python==1.0.0b1",
+    "sampledata==0.3.7"
+  ],
+  "app": [
+    {
+      "path": "src/taiga/base/api/urlpatterns.py",
+      "line": 54,
+      "col": 39,
+      "severity": "error",
+      "code": "API004",
+      "message": "include() takes at most 2 positional argument(s) in Django==3.2.25, got 3",
+      "target": "django.urls.conf",
+      "source": "ret.append(re_path(regex, include(patterns, namespace, app_name), kwargs))"
+    },
+    {
+      "path": "src/taiga/base/decorators.py",
+      "line": 8,
+      "col": 1,
+      "severity": "error",
+      "code": "API001",
+      "message": "package 'django_pglocks' is not installed in this environment",
+      "target": "",
+      "source": "from django_pglocks import advisory_lock"
+    },
+    {
+      "path": "src/taiga/base/storage.py",
+      "line": 13,
+      "col": 1,
+      "severity": "error",
+      "code": "API001",
+      "message": "package 'django_sites' is not installed in this environment",
+      "target": "",
+      "source": "import django_sites as sites"
+    },
+    {
+      "path": "src/taiga/base/utils/thumbnails.py",
+      "line": 10,
+      "col": 1,
+      "severity": "error",
+      "code": "API001",
+      "message": "package 'psd_tools' is not installed in this environment",
+      "target": "",
+      "source": "from psd_tools import PSDImage"
+    },
+    {
+      "path": "src/taiga/base/utils/urls.py",
+      "line": 12,
+      "col": 1,
+      "severity": "error",
+      "code": "API001",
+      "message": "package 'django_sites' is not installed in this environment",
+      "target": "",
+      "source": "import django_sites as sites"
+    },
+    {
+      "path": "src/taiga/front/templatetags/functions.py",
+      "line": 11,
+      "col": 1,
+      "severity": "error",
+      "code": "API001",
+      "message": "package 'django_sites' is not installed in this environment",
+      "target": "",
+      "source": "from django_sites import get_by_id as get_site_by_id"
+    },
+    {
+      "path": "src/taiga/mdrender/extensions/spaced_link.py",
+      "line": 14,
+      "col": 7,
+      "severity": "error",
+      "code": "API002",
+      "message": "'markdown.inlinepatterns' has no attribute 'BRK' in Markdown==3.10.",
+      "target": "markdown.inlinepatterns",
+      "source": "BRK = markdown.inlinepatterns.BRK"
+    },
+    {
+      "path": "src/taiga/mdrender/extensions/spaced_link.py",
+      "line": 42,
+      "col": 13,
+      "severity": "error",
+      "code": "API002",
+      "message": "'markdown.inlinepatterns' has no attribute 'LinkPattern' in Markdown==3.10. Did you mean 'Pattern'?",
+      "target": "markdown.inlinepatterns",
+      "source": "markdown.inlinepatterns.LinkPattern(SPACED_LINK_RE, md)"
+    },
+    {
+      "path": "src/taiga/mdrender/extensions/spaced_link.py",
+      "line": 44,
+      "col": 13,
+      "severity": "error",
+      "code": "API002",
+      "message": "'markdown.inlinepatterns' has no attribute 'ReferencePattern' in Markdown==3.10. Did you mean 'Pattern'?",
+      "target": "markdown.inlinepatterns",
+      "source": "markdown.inlinepatterns.ReferencePattern(SPACED_REFERENCE_RE, md)"
+    },
+    {
+      "path": "src/taiga/mdrender/extensions/spaced_link.py",
+      "line": 46,
+      "col": 13,
+      "severity": "error",
+      "code": "API002",
+      "message": "'markdown.inlinepatterns' has no attribute 'ImagePattern' in Markdown==3.10. Did you mean 'Pattern'?",
+      "target": "markdown.inlinepatterns",
+      "source": "markdown.inlinepatterns.ImagePattern(SPACED_IMAGE_LINK_RE, md)"
+    },
+    {
+      "path": "src/taiga/mdrender/extensions/spaced_link.py",
+      "line": 48,
+      "col": 13,
+      "severity": "error",
+      "code": "API002",
+      "message": "'markdown.inlinepatterns' has no attribute 'ImageReferencePattern' in Markdown==3.10. Did you mean 'ImageReferenceInlineProcessor'?",
+      "target": "markdown.inlinepatterns",
+      "source": "markdown.inlinepatterns.ImageReferencePattern("
+    },
+    {
+      "path": "src/taiga/projects/api.py",
+      "line": 19,
+      "col": 1,
+      "severity": "error",
+      "code": "API001",
+      "message": "package 'django_pglocks' is not installed in this environment",
+      "target": "",
+      "source": "from django_pglocks import advisory_lock"
+    },
+    {
+      "path": "src/taiga/projects/attachments/services.py",
+      "line": 16,
+      "col": 1,
+      "severity": "error",
+      "code": "API001",
+      "message": "package 'psycopg2' is not installed in this environment",
+      "target": "",
+      "source": "from psycopg2.extras import execute_values"
+    },
+    {
+      "path": "src/taiga/projects/epics/api.py",
+      "line": 28,
+      "col": 1,
+      "severity": "error",
+      "code": "API001",
+      "message": "package 'django_pglocks' is not installed in this environment",
+      "target": "",
+      "source": "from django_pglocks import advisory_lock"
+    },
+    {
+      "path": "src/taiga/projects/history/services.py",
+      "line": 31,
+      "col": 1,
+      "severity": "error",
+      "code": "API001",
+      "message": "package 'django_pglocks' is not installed in this environment",
+      "target": "",
+      "source": "from django_pglocks import advisory_lock"
+    },
+    {
+      "path": "src/taiga/projects/management/commands/sample_data.py",
+      "line": 19,
+      "col": 1,
+      "severity": "error",
+      "code": "API001",
+      "message": "package 'sampledatahelper' is not installed in this environment",
+      "target": "",
+      "source": "from sampledatahelper.helper import SampleDataHelper"
+    },
+    {
+      "path": "src/taiga/projects/milestones/api.py",
+      "line": 35,
+      "col": 1,
+      "severity": "error",
+      "code": "API001",
+      "message": "package 'django_pglocks' is not installed in this environment",
+      "target": "",
+      "source": "from django_pglocks import advisory_lock"
+    },
+    {
+      "path": "src/taiga/projects/models.py",
+      "line": 19,
+      "col": 1,
+      "severity": "error",
+      "code": "API001",
+      "message": "package 'django_pglocks' is not installed in this environment",
+      "target": "",
+      "source": "from django_pglocks import advisory_lock"
+    },
+    {
+      "path": "src/taiga/projects/notifications/services.py",
+      "line": 35,
+      "col": 1,
+      "severity": "error",
+      "code": "API001",
+      "message": "package 'django_pglocks' is not installed in this environment",
+      "target": "",
+      "source": "from django_pglocks import advisory_lock"
+    },
+    {
+      "path": "src/taiga/projects/notifications/services.py",
+      "line": 171,
+      "col": 18,
+      "severity": "warning",
+      "code": "API006",
+      "message": "'object' has no method 'cached_notify_policy_for_user' in Python 3.12: the code declares this type (a type hint or isinstance check).",
+      "target": "builtins",
+      "source": "policy = project.cached_notify_policy_for_user(user)"
+    },
+    {
+      "path": "src/taiga/projects/services/bulk_update_order.py",
+      "line": 13,
+      "col": 1,
+      "severity": "error",
+      "code": "API001",
+      "message": "package 'psycopg2' is not installed in this environment",
+      "target": "",
+      "source": "from psycopg2.extras import execute_values"
+    },
+    {
+      "path": "src/taiga/projects/userstories/services.py",
+      "line": 22,
+      "col": 1,
+      "severity": "error",
+      "code": "API001",
+      "message": "package 'psycopg2' is not installed in this environment",
+      "target": "",
+      "source": "from psycopg2.extras import execute_values"
+    },
+    {
+      "path": "src/taiga/projects/votes/services.py",
+      "line": 14,
+      "col": 1,
+      "severity": "error",
+      "code": "API001",
+      "message": "package 'django_pglocks' is not installed in this environment",
+      "target": "",
+      "source": "from django_pglocks import advisory_lock"
+    },
+    {
+      "path": "src/taiga/projects/wiki/models.py",
+      "line": 13,
+      "col": 1,
+      "severity": "error",
+      "code": "API001",
+      "message": "package 'django_pglocks' is not installed in this environment",
+      "target": "",
+      "source": "from django_pglocks import advisory_lock"
+    },
+    {
+      "path": "src/taiga/telemetry/tasks.py",
+      "line": 9,
+      "col": 1,
+      "severity": "error",
+      "code": "API001",
+      "message": "package 'rudder_analytics' is not installed in this environment",
+      "target": "",
+      "source": "import rudder_analytics"
+    },
+    {
+      "path": "src/taiga/timeline/management/commands/_update_timeline_for_updated_tasks.py",
+      "line": 61,
+      "col": 19,
+      "severity": "error",
+      "code": "API002",
+      "message": "'BaseCommand' has no attribute 'option_list' in Django==3.2.25.",
+      "target": "django.core.management.base",
+      "source": "option_list = BaseCommand.option_list + ("
+    },
+    {
+      "path": "src/taiga/users/models.py",
+      "line": 28,
+      "col": 1,
+      "severity": "error",
+      "code": "API001",
+      "message": "package 'django_pglocks' is not installed in this environment",
+      "target": "",
+      "source": "from django_pglocks import advisory_lock"
+    },
+    {
+      "path": "src/tests/conftest.py",
+      "line": 8,
+      "col": 1,
+      "severity": "error",
+      "code": "API001",
+      "message": "package 'pytest' is not installed in this environment",
+      "target": "",
+      "source": "import pytest"
+    },
+    {
+      "path": "src/tests/factories.py",
+      "line": 18,
+      "col": 1,
+      "severity": "error",
+      "code": "API001",
+      "message": "package 'factory' is not installed in this environment",
+      "target": "",
+      "source": "import factory"
+    },
+    {
+      "path": "src/tests/fixtures.py",
+      "line": 8,
+      "col": 1,
+      "severity": "error",
+      "code": "API001",
+      "message": "package 'pytest' is not installed in this environment",
+      "target": "",
+      "source": "import pytest"
+    },
+    {
+      "path": "src/tests/integration/resources_permissions/test_application_tokens_resources.py",
+      "line": 16,
+      "col": 1,
+      "severity": "error",
+      "code": "API001",
+      "message": "package 'pytest' is not installed in this environment",
+      "target": "",
+      "source": "import pytest"
+    },
+    {
+      "path": "src/tests/integration/resources_permissions/test_attachment_resources.py",
+      "line": 24,
+      "col": 1,
+      "severity": "error",
+      "code": "API001",
+      "message": "package 'pytest' is not installed in this environment",
+      "target": "",
+      "source": "import pytest"
+    },
+    {
+      "path": "src/tests/integration/resources_permissions/test_auth_resources.py",
+      "line": 15,
+      "col": 1,
+      "severity": "error",
+      "code": "API001",
+      "message": "package 'pytest' is not installed in this environment",
+      "target": "",
+      "source": "import pytest"
+    },
+    {
+      "path": "src/tests/integration/resources_permissions/test_contact.py",
+      "line": 15,
+      "col": 1,
+      "severity": "error",
+      "code": "API001",
+      "message": "package 'pytest' is not installed in this environment",
+      "target": "",
+      "source": "import pytest"
+    },
+    {
+      "path": "src/tests/integration/resources_permissions/test_epics_custom_attributes_resource.py",
+      "line": 19,
+      "col": 1,
+      "severity": "error",
+      "code": "API001",
+      "message": "package 'pytest' is not installed in this environment",
+      "target": "",
+      "source": "import pytest"
+    },
+    {
+      "path": "src/tests/integration/resources_permissions/test_epics_related_userstories_resources.py",
+      "line": 29,
+      "col": 1,
+      "severity": "error",
+      "code": "API001",
+      "message": "package 'pytest' is not installed in this environment",
+      "target": "",
+      "source": "import pytest"
+    },
+    {
+      "path": "src/tests/integration/resources_permissions/test_epics_resources.py",
+      "line": 29,
+      "col": 1,
+      "severity": "error",
+      "code": "API001",
+      "message": "package 'pytest' is not installed in this environment",
+      "target": "",
+      "source": "import pytest"
+    },
+    {
+      "path": "src/tests/integration/resources_permissions/test_feedback.py",
+      "line": 15,
+      "col": 1,
+      "severity": "error",
+      "code": "API001",
+      "message": "package 'pytest' is not installed in this environment",
+      "target": "",
+      "source": "import pytest"
+    },
+    {
+      "path": "src/tests/integration/resources_permissions/test_history_resources.py",
+      "line": 20,
+      "col": 1,
+      "severity": "error",
+      "code": "API001",
+      "message": "package 'pytest' is not installed in this environment",
+      "target": "",
+      "source": "import pytest"
+    },
+    {
+      "path": "src/tests/integration/resources_permissions/test_issues_custom_attributes_resource.py",
+      "line": 19,
+      "col": 1,
+      "severity": "error",
+      "code": "API001",
+      "message": "package 'pytest' is not installed in this environment",
+      "target": "",
+      "source": "import pytest"
+    },
+    {
+      "path": "src/tests/integration/resources_permissions/test_issues_resources.py",
+      "line": 29,
+      "col": 1,
+      "severity": "error",
+      "code": "API001",
+      "message": "package 'pytest' is not installed in this environment",
+      "target": "",
+      "source": "import pytest"
+    },
+    {
+      "path": "src/tests/integration/resources_permissions/test_milestones_resources.py",
+      "line": 24,
+      "col": 1,
+      "severity": "error",
+      "code": "API001",
+      "message": "package 'pytest' is not installed in this environment",
+      "target": "",
+      "source": "import pytest"
+    },
+    {
+      "path": "src/tests/integration/resources_permissions/test_modules_resources.py",
+      "line": 24,
+      "col": 1,
+      "severity": "error",
+      "code": "API001",
+      "message": "package 'pytest' is not installed in this environment",
+      "target": "",
+      "source": "import pytest"
+    },
+    {
+      "path": "src/tests/integration/resources_permissions/test_projects_choices_resources.py",
+      "line": 19,
+      "col": 1,
+      "severity": "error",
+      "code": "API001",
+      "message": "package 'pytest' is not installed in this environment",
+      "target": "",
+      "source": "import pytest"
+    },
+    {
+      "path": "src/tests/integration/resources_permissions/test_projects_resource.py",
+      "line": 21,
+      "col": 1,
+      "severity": "error",
+      "code": "API001",
+      "message": "package 'pytest' is not installed in this environment",
+      "target": "",
+      "source": "import pytest"
+    },
+    {
+      "path": "src/tests/integration/resources_permissions/test_resolver_resources.py",
+      "line": 15,
+      "col": 1,
+      "severity": "error",
+      "code": "API001",
+      "message": "package 'pytest' is not installed in this environment",
+      "target": "",
+      "source": "import pytest"
+    },
+    {
+      "path": "src/tests/integration/resources_permissions/test_search_resources.py",
+      "line": 15,
+      "col": 1,
+      "severity": "error",
+      "code": "API001",
+      "message": "package 'pytest' is not installed in this environment",
+      "target": "",
+      "source": "import pytest"
+    },
+    {
+      "path": "src/tests/integration/resources_permissions/test_storage_resources.py",
+      "line": 19,
+      "col": 1,
+      "severity": "error",
+      "code": "API001",
+      "message": "package 'pytest' is not installed in this environment",
+      "target": "",
+      "source": "import pytest"
+    },
+    {
+      "path": "src/tests/integration/resources_permissions/test_tasks_custom_attributes_resource.py",
+      "line": 19,
+      "col": 1,
+      "severity": "error",
+      "code": "API001",
+      "message": "package 'pytest' is not installed in this environment",
+      "target": "",
+      "source": "import pytest"
+    },
+    {
+      "path": "src/tests/integration/resources_permissions/test_tasks_resources.py",
+      "line": 29,
+      "col": 1,
+      "severity": "error",
+      "code": "API001",
+      "message": "package 'pytest' is not installed in this environment",
+      "target": "",
+      "source": "import pytest"
+    },
+    {
+      "path": "src/tests/integration/resources_permissions/test_timelines_resources.py",
+      "line": 15,
+      "col": 1,
+      "severity": "error",
+      "code": "API001",
+      "message": "package 'pytest' is not installed in this environment",
+      "target": "",
+      "source": "import pytest"
+    },
+    {
+      "path": "src/tests/integration/resources_permissions/test_users_resources.py",
+      "line": 20,
+      "col": 1,
+      "severity": "error",
+      "code": "API001",
+      "message": "package 'pytest' is not installed in this environment",
+      "target": "",
+      "source": "import pytest"
+    },
+    {
+      "path": "src/tests/integration/resources_permissions/test_userstories_custom_attributes_resource.py",
+      "line": 20,
+      "col": 1,
+      "severity": "error",
+      "code": "API001",
+      "message": "package 'pytest' is not installed in this environment",
+      "target": "",
+      "source": "import pytest"
+    },
+    {
+      "path": "src/tests/integration/resources_permissions/test_userstories_resources.py",
+      "line": 29,
+      "col": 1,
+      "severity": "error",
+      "code": "API001",
+      "message": "package 'pytest' is not installed in this environment",
+      "target": "",
+      "source": "import pytest"
+    },
+    {
+      "path": "src/tests/integration/resources_permissions/test_webhooks_resources.py",
+      "line": 20,
+      "col": 1,
+      "severity": "error",
+      "code": "API001",
+      "message": "package 'pytest' is not installed in this environment",
+      "target": "",
+      "source": "import pytest"
+    },
+    {
+      "path": "src/tests/integration/resources_permissions/test_wiki_resources.py",
+      "line": 23,
+      "col": 1,
+      "severity": "error",
+      "code": "API001",
+      "message": "package 'pytest' is not installed in this environment",
+      "target": "",
+      "source": "import pytest"
+    },
+    {
+      "path": "src/tests/integration/test_application_tokens.py",
+      "line": 16,
+      "col": 1,
+      "severity": "error",
+      "code": "API001",
+      "message": "package 'pytest' is not installed in this environment",
+      "target": "",
+      "source": "import pytest"
+    },
+    {
+      "path": "src/tests/integration/test_attachments.py",
+      "line": 8,
+      "col": 1,
+      "severity": "error",
+      "code": "API001",
+      "message": "package 'pytest' is not installed in this environment",
+      "target": "",
+      "source": "import pytest"
+    },
+    {
+      "path": "src/tests/integration/test_auth.py",
+      "line": 10,
+      "col": 1,
+      "severity": "error",
+      "code": "API001",
+      "message": "package 'pytest' is not installed in this environment",
+      "target": "",
+      "source": "import pytest"
+    },
+    {
+      "path": "src/tests/integration/test_contact.py",
+      "line": 15,
+      "col": 1,
+      "severity": "error",
+      "code": "API001",
+      "message": "package 'pytest' is not installed in this environment",
+      "target": "",
+      "source": "import pytest"
+    },
+    {
+      "path": "src/tests/integration/test_custom_attributes_epics.py",
+      "line": 14,
+      "col": 1,
+      "severity": "error",
+      "code": "API001",
+      "message": "package 'pytest' is not installed in this environment",
+      "target": "",
+      "source": "import pytest"
+    },
+    {
+      "path": "src/tests/integration/test_custom_attributes_issues.py",
+      "line": 14,
+      "col": 1,
+      "severity": "error",
+      "code": "API001",
+      "message": "package 'pytest' is not installed in this environment",
+      "target": "",
+      "source": "import pytest"
+    },
+    {
+      "path": "src/tests/integration/test_custom_attributes_tasks.py",
+      "line": 13,
+      "col": 1,
+      "severity": "error",
+      "code": "API001",
+      "message": "package 'pytest' is not installed in this environment",
+      "target": "",
+      "source": "import pytest"
+    },
+    {
+      "path": "src/tests/integration/test_custom_attributes_user_stories.py",
+      "line": 13,
+      "col": 1,
+      "severity": "error",
+      "code": "API001",
+      "message": "package 'pytest' is not installed in this environment",
+      "target": "",
+      "source": "import pytest"
+    },
+    {
+      "path": "src/tests/integration/test_emails.py",
+      "line": 8,
+      "col": 1,
+      "severity": "error",
+      "code": "API001",
+      "message": "package 'pytest' is not installed in this environment",
+      "target": "",
+      "source": "import pytest"
+    },
+    {
+      "path": "src/tests/integration/test_epics.py",
+      "line": 23,
+      "col": 1,
+      "severity": "error",
+      "code": "API001",
+      "message": "package 'pytest' is not installed in this environment",
+      "target": "",
+      "source": "import pytest"
+    },
+    {
+      "path": "src/tests/integration/test_epics_tags.py",
+      "line": 17,
+      "col": 1,
+      "severity": "error",
+      "code": "API001",
+      "message": "package 'pytest' is not installed in this environment",
+      "target": "",
+      "source": "import pytest"
+    },
+    {
+      "path": "src/tests/integration/test_exporter_api.py",
+      "line": 8,
+      "col": 1,
+      "severity": "error",
+      "code": "API001",
+      "message": "package 'pytest' is not installed in this environment",
+      "target": "",
+      "source": "import pytest"
+    },
+    {
+      "path": "src/tests/integration/test_fan_projects.py",
+      "line": 8,
+      "col": 1,
+      "severity": "error",
+      "code": "API001",
+      "message": "package 'pytest' is not installed in this environment",
+      "target": "",
+      "source": "import pytest"
+    },
+    {
+      "path": "src/tests/integration/test_feedback.py",
+      "line": 14,
+      "col": 1,
+      "severity": "error",
+      "code": "API001",
+      "message": "package 'pytest' is not installed in this environment",
+      "target": "",
+      "source": "import pytest"
+    },
+    {
+      "path": "src/tests/integration/test_history.py",
+      "line": 8,
+      "col": 1,
+      "severity": "error",
+      "code": "API001",
+      "message": "package 'pytest' is not installed in this environment",
+      "target": "",
+      "source": "import pytest"
+    },
+    {
+      "path": "src/tests/integration/test_hooks_bitbucket.py",
+      "line": 8,
+      "col": 1,
+      "severity": "error",
+      "code": "API001",
+      "message": "package 'pytest' is not installed in this environment",
+      "target": "",
+      "source": "import pytest"
+    },
+    {
+      "path": "src/tests/integration/test_hooks_github.py",
+      "line": 8,
+      "col": 1,
+      "severity": "error",
+      "code": "API001",
+      "message": "package 'pytest' is not installed in this environment",
+      "target": "",
+      "source": "import pytest"
+    },
+    {
+      "path": "src/tests/integration/test_hooks_gitlab.py",
+      "line": 8,
+      "col": 1,
+      "severity": "error",
+      "code": "API001",
+      "message": "package 'pytest' is not installed in this environment",
+      "target": "",
+      "source": "import pytest"
+    },
+    {
+      "path": "src/tests/integration/test_hooks_gogs.py",
+      "line": 8,
+      "col": 1,
+      "severity": "error",
+      "code": "API001",
+      "message": "package 'pytest' is not installed in this environment",
+      "target": "",
+      "source": "import pytest"
+    },
+    {
+      "path": "src/tests/integration/test_importer_api.py",
+      "line": 8,
+      "col": 1,
+      "severity": "error",
+      "code": "API001",
+      "message": "package 'pytest' is not installed in this environment",
+      "target": "",
+      "source": "import pytest"
+    },
+    {
+      "path": "src/tests/integration/test_importers_asana_api.py",
+      "line": 8,
+      "col": 1,
+      "severity": "error",
+      "code": "API001",
+      "message": "package 'pytest' is not installed in this environment",
+      "target": "",
+      "source": "import pytest"
+    },
+    {
+      "path": "src/tests/integration/test_importers_github_api.py",
+      "line": 8,
+      "col": 1,
+      "severity": "error",
+      "code": "API001",
+      "message": "package 'pytest' is not installed in this environment",
+      "target": "",
+      "source": "import pytest"
+    },
+    {
+      "path": "src/tests/integration/test_importers_jira_api.py",
+      "line": 8,
+      "col": 1,
+      "severity": "error",
+      "code": "API001",
+      "message": "package 'pytest' is not installed in this environment",
+      "target": "",
+      "source": "import pytest"
+    },
+    {
+      "path": "src/tests/integration/test_importers_trello_api.py",
+      "line": 8,
+      "col": 1,
+      "severity": "error",
+      "code": "API001",
+      "message": "package 'pytest' is not installed in this environment",
+      "target": "",
+      "source": "import pytest"
+    },
+    {
+      "path": "src/tests/integration/test_issues.py",
+      "line": 27,
+      "col": 1,
+      "severity": "error",
+      "code": "API001",
+      "message": "package 'pytest' is not installed in this environment",
+      "target": "",
+      "source": "import pytest"
+    },
+    {
+      "path": "src/tests/integration/test_issues_tags.py",
+      "line": 17,
+      "col": 1,
+      "severity": "error",
+      "code": "API001",
+      "message": "package 'pytest' is not installed in this environment",
+      "target": "",
+      "source": "import pytest"
+    },
+    {
+      "path": "src/tests/integration/test_mdrender.py",
+      "line": 8,
+      "col": 1,
+      "severity": "error",
+      "code": "API001",
+      "message": "package 'pytest' is not installed in this environment",
+      "target": "",
+      "source": "import pytest"
+    },
+    {
+      "path": "src/tests/integration/test_memberships.py",
+      "line": 19,
+      "col": 1,
+      "severity": "error",
+      "code": "API001",
+      "message": "package 'pytest' is not installed in this environment",
+      "target": "",
+      "source": "import pytest"
+    },
+    {
+      "path": "src/tests/integration/test_milestones.py",
+      "line": 8,
+      "col": 1,
+      "severity": "error",
+      "code": "API001",
+      "message": "package 'pytest' is not installed in this environment",
+      "target": "",
+      "source": "import pytest"
+    },
+    {
+      "path": "src/tests/integration/test_models.py",
+      "line": 8,
+      "col": 1,
+      "severity": "error",
+      "code": "API001",
+      "message": "package 'pytest' is not installed in this environment",
+      "target": "",
+      "source": "import pytest"
+    },
+    {
+      "path": "src/tests/integration/test_neighbors.py",
+      "line": 8,
+      "col": 1,
+      "severity": "error",
+      "code": "API001",
+      "message": "package 'pytest' is not installed in this environment",
+      "target": "",
+      "source": "import pytest"
+    },
+    {
+      "path": "src/tests/integration/test_notifications.py",
+      "line": 8,
+      "col": 1,
+      "severity": "error",
+      "code": "API001",
+      "message": "package 'pytest' is not installed in this environment",
+      "target": "",
+      "source": "import pytest"
+    },
+    {
+      "path": "src/tests/integration/test_notifications_custom.py",
+      "line": 8,
+      "col": 1,
+      "severity": "error",
+      "code": "API001",
+      "message": "package 'pytest' is not installed in this environment",
+      "target": "",
+      "source": "import pytest"
+    },
+    {
+      "path": "src/tests/integration/test_occ.py",
+      "line": 8,
+      "col": 1,
+      "severity": "error",
+      "code": "API001",
+      "message": "package 'pytest' is not installed in this environment",
+      "target": "",
+      "source": "import pytest"
+    },
+    {
+      "path": "src/tests/integration/test_permissions.py",
+      "line": 8,
+      "col": 1,
+      "severity": "error",
+      "code": "API001",
+      "message": "package 'pytest' is not installed in this environment",
+      "target": "",
+      "source": "import pytest"
+    },
+    {
+      "path": "src/tests/integration/test_project_settings.py",
+      "line": 10,
+      "col": 1,
+      "severity": "error",
+      "code": "API001",
+      "message": "package 'pytest' is not installed in this environment",
+      "target": "",
+      "source": "import pytest"
+    },
+    {
+      "path": "src/tests/integration/test_projects.py",
+      "line": 34,
+      "col": 1,
+      "severity": "error",
+      "code": "API001",
+      "message": "package 'pytest' is not installed in this environment",
+      "target": "",
+      "source": "import pytest"
+    },
+    {
+      "path": "src/tests/integration/test_references_sequences.py",
+      "line": 8,
+      "col": 1,
+      "severity": "error",
+      "code": "API001",
+      "message": "package 'pytest' is not installed in this environment",
+      "target": "",
+      "source": "import pytest"
+    },
+    {
+      "path": "src/tests/integration/test_roles.py",
+      "line": 8,
+      "col": 1,
+      "severity": "error",
+      "code": "API001",
+      "message": "package 'pytest' is not installed in this environment",
+      "target": "",
+      "source": "import pytest"
+    },
+    {
+      "path": "src/tests/integration/test_searches.py",
+      "line": 8,
+      "col": 1,
+      "severity": "error",
+      "code": "API001",
+      "message": "package 'pytest' is not installed in this environment",
+      "target": "",
+      "source": "import pytest"
+    },
+    {
+      "path": "src/tests/integration/test_sitemaps.py",
+      "line": 1,
+      "col": 1,
+      "severity": "error",
+      "code": "API001",
+      "message": "package 'pytest' is not installed in this environment",
+      "target": "",
+      "source": "import pytest"
+    },
+    {
+      "path": "src/tests/integration/test_stats.py",
+      "line": 8,
+      "col": 1,
+      "severity": "error",
+      "code": "API001",
+      "message": "package 'pytest' is not installed in this environment",
+      "target": "",
+      "source": "import pytest"
+    },
+    {
+      "path": "src/tests/integration/test_tasks.py",
+      "line": 29,
+      "col": 1,
+      "severity": "error",
+      "code": "API001",
+      "message": "package 'pytest' is not installed in this environment",
+      "target": "",
+      "source": "import pytest"
+    },
+    {
+      "path": "src/tests/integration/test_tasks_tags.py",
+      "line": 17,
+      "col": 1,
+      "severity": "error",
+      "code": "API001",
+      "message": "package 'pytest' is not installed in this environment",
+      "target": "",
+      "source": "import pytest"
+    },
+    {
+      "path": "src/tests/integration/test_throwttling.py",
+      "line": 8,
+      "col": 1,
+      "severity": "error",
+      "code": "API001",
+      "message": "package 'pytest' is not installed in this environment",
+      "target": "",
+      "source": "import pytest"
+    },
+    {
+      "path": "src/tests/integration/test_timeline.py",
+      "line": 9,
+      "col": 1,
+      "severity": "error",
+      "code": "API001",
+      "message": "package 'pytest' is not installed in this environment",
+      "target": "",
+      "source": "import pytest"
+    },
+    {
+      "path": "src/tests/integration/test_totals_projects.py",
+      "line": 8,
+      "col": 1,
+      "severity": "error",
+      "code": "API001",
+      "message": "package 'pytest' is not installed in this environment",
+      "target": "",
+      "source": "import pytest"
+    },
+    {
+      "path": "src/tests/integration/test_us_autoclosing.py",
+      "line": 8,
+      "col": 1,
+      "severity": "error",
+      "code": "API001",
+      "message": "package 'pytest' is not installed in this environment",
+      "target": "",
+      "source": "import pytest"
+    },
+    {
+      "path": "src/tests/integration/test_users.py",
+      "line": 8,
+      "col": 1,
+      "severity": "error",
+      "code": "API001",
+      "message": "package 'pytest' is not installed in this environment",
+      "target": "",
+      "source": "import pytest"
+    },
+    {
+      "path": "src/tests/integration/test_userstorage_api.py",
+      "line": 8,
+      "col": 1,
+      "severity": "error",
+      "code": "API001",
+      "message": "package 'pytest' is not installed in this environment",
+      "target": "",
+      "source": "import pytest"
+    },
+    {
+      "path": "src/tests/integration/test_userstories.py",
+      "line": 25,
+      "col": 1,
+      "severity": "error",
+      "code": "API001",
+      "message": "package 'pytest' is not installed in this environment",
+      "target": "",
+      "source": "import pytest"
+    },
+    {
+      "path": "src/tests/integration/test_userstories_tags.py",
+      "line": 17,
+      "col": 1,
+      "severity": "error",
+      "code": "API001",
+      "message": "package 'pytest' is not installed in this environment",
+      "target": "",
+      "source": "import pytest"
+    },
+    {
+      "path": "src/tests/integration/test_userstories_update_backlog_order.py",
+      "line": 26,
+      "col": 1,
+      "severity": "error",
+      "code": "API001",
+      "message": "package 'pytest' is not installed in this environment",
+      "target": "",
+      "source": "import pytest"
+    },
+    {
+      "path": "src/tests/integration/test_userstories_update_kanban_order.py",
+      "line": 28,
+      "col": 1,
+      "severity": "error",
+      "code": "API001",
+      "message": "package 'pytest' is not installed in this environment",
+      "target": "",
+      "source": "import pytest"
+    },
+    {
+      "path": "src/tests/integration/test_vote_issues.py",
+      "line": 8,
+      "col": 1,
+      "severity": "error",
+      "code": "API001",
+      "message": "package 'pytest' is not installed in this environment",
+      "target": "",
+      "source": "import pytest"
+    },
+    {
+      "path": "src/tests/integration/test_vote_tasks.py",
+      "line": 8,
+      "col": 1,
+      "severity": "error",
+      "code": "API001",
+      "message": "package 'pytest' is not installed in this environment",
+      "target": "",
+      "source": "import pytest"
+    },
+    {
+      "path": "src/tests/integration/test_vote_userstories.py",
+      "line": 8,
+      "col": 1,
+      "severity": "error",
+      "code": "API001",
+      "message": "package 'pytest' is not installed in this environment",
+      "target": "",
+      "source": "import pytest"
+    },
+    {
+      "path": "src/tests/integration/test_votes.py",
+      "line": 8,
+      "col": 1,
+      "severity": "error",
+      "code": "API001",
+      "message": "package 'pytest' is not installed in this environment",
+      "target": "",
+      "source": "import pytest"
+    },
+    {
+      "path": "src/tests/integration/test_watch_issues.py",
+      "line": 8,
+      "col": 1,
+      "severity": "error",
+      "code": "API001",
+      "message": "package 'pytest' is not installed in this environment",
+      "target": "",
+      "source": "import pytest"
+    },
+    {
+      "path": "src/tests/integration/test_watch_milestones.py",
+      "line": 8,
+      "col": 1,
+      "severity": "error",
+      "code": "API001",
+      "message": "package 'pytest' is not installed in this environment",
+      "target": "",
+      "source": "import pytest"
+    },
+    {
+      "path": "src/tests/integration/test_watch_projects.py",
+      "line": 8,
+      "col": 1,
+      "severity": "error",
+      "code": "API001",
+      "message": "package 'pytest' is not installed in this environment",
+      "target": "",
+      "source": "import pytest"
+    },
+    {
+      "path": "src/tests/integration/test_watch_tasks.py",
+      "line": 8,
+      "col": 1,
+      "severity": "error",
+      "code": "API001",
+      "message": "package 'pytest' is not installed in this environment",
+      "target": "",
+      "source": "import pytest"
+    },
+    {
+      "path": "src/tests/integration/test_watch_userstories.py",
+      "line": 8,
+      "col": 1,
+      "severity": "error",
+      "code": "API001",
+      "message": "package 'pytest' is not installed in this environment",
+      "target": "",
+      "source": "import pytest"
+    },
+    {
+      "path": "src/tests/integration/test_watch_wikipages.py",
+      "line": 8,
+      "col": 1,
+      "severity": "error",
+      "code": "API001",
+      "message": "package 'pytest' is not installed in this environment",
+      "target": "",
+      "source": "import pytest"
+    },
+    {
+      "path": "src/tests/integration/test_webhooks.py",
+      "line": 8,
+      "col": 1,
+      "severity": "error",
+      "code": "API001",
+      "message": "package 'pytest' is not installed in this environment",
+      "target": "",
+      "source": "import pytest"
+    },
+    {
+      "path": "src/tests/integration/test_webhooks_epics.py",
+      "line": 8,
+      "col": 1,
+      "severity": "error",
+      "code": "API001",
+      "message": "package 'pytest' is not installed in this environment",
+      "target": "",
+      "source": "import pytest"
+    },
+    {
+      "path": "src/tests/integration/test_webhooks_issues.py",
+      "line": 8,
+      "col": 1,
+      "severity": "error",
+      "code": "API001",
+      "message": "package 'pytest' is not installed in this environment",
+      "target": "",
+      "source": "import pytest"
+    },
+    {
+      "path": "src/tests/integration/test_webhooks_milestones.py",
+      "line": 8,
+      "col": 1,
+      "severity": "error",
+      "code": "API001",
+      "message": "package 'pytest' is not installed in this environment",
+      "target": "",
+      "source": "import pytest"
+    },
+    {
+      "path": "src/tests/integration/test_webhooks_signals.py",
+      "line": 8,
+      "col": 1,
+      "severity": "error",
+      "code": "API001",
+      "message": "package 'pytest' is not installed in this environment",
+      "target": "",
+      "source": "import pytest"
+    },
+    {
+      "path": "src/tests/integration/test_webhooks_tasks.py",
+      "line": 8,
+      "col": 1,
+      "severity": "error",
+      "code": "API001",
+      "message": "package 'pytest' is not installed in this environment",
+      "target": "",
+      "source": "import pytest"
+    },
+    {
+      "path": "src/tests/integration/test_webhooks_userstories.py",
+      "line": 8,
+      "col": 1,
+      "severity": "error",
+      "code": "API001",
+      "message": "package 'pytest' is not installed in this environment",
+      "target": "",
+      "source": "import pytest"
+    },
+    {
+      "path": "src/tests/integration/test_webhooks_wikipages.py",
+      "line": 8,
+      "col": 1,
+      "severity": "error",
+      "code": "API001",
+      "message": "package 'pytest' is not installed in this environment",
+      "target": "",
+      "source": "import pytest"
+    },
+    {
+      "path": "src/tests/integration/test_wikilinks.py",
+      "line": 16,
+      "col": 1,
+      "severity": "error",
+      "code": "API001",
+      "message": "package 'pytest' is not installed in this environment",
+      "target": "",
+      "source": "import pytest"
+    },
+    {
+      "path": "src/tests/unit/auth/test_authentication.py",
+      "line": 32,
+      "col": 1,
+      "severity": "error",
+      "code": "API001",
+      "message": "package 'pytest' is not installed in this environment",
+      "target": "",
+      "source": "import pytest"
+    },
+    {
+      "path": "src/tests/unit/auth/test_backends.py",
+      "line": 33,
+      "col": 1,
+      "severity": "error",
+      "code": "API001",
+      "message": "package 'pytest' is not installed in this environment",
+      "target": "",
+      "source": "import pytest"
+    },
+    {
+      "path": "src/tests/unit/auth/test_token_denylist.py",
+      "line": 32,
+      "col": 1,
+      "severity": "error",
+      "code": "API001",
+      "message": "package 'pytest' is not installed in this environment",
+      "target": "",
+      "source": "import pytest"
+    },
+    {
+      "path": "src/tests/unit/auth/test_tokens.py",
+      "line": 32,
+      "col": 1,
+      "severity": "error",
+      "code": "API001",
+      "message": "package 'pytest' is not installed in this environment",
+      "target": "",
+      "source": "import pytest"
+    },
+    {
+      "path": "src/tests/unit/auth/test_tokens.py",
+      "line": 37,
+      "col": 1,
+      "severity": "error",
+      "code": "API001",
+      "message": "package 'jose' is not installed in this environment",
+      "target": "",
+      "source": "from jose import jwt"
+    },
+    {
+      "path": "src/tests/unit/test_attachments_services.py",
+      "line": 10,
+      "col": 1,
+      "severity": "error",
+      "code": "API001",
+      "message": "package 'pytest' is not installed in this environment",
+      "target": "",
+      "source": "import pytest"
+    },
+    {
+      "path": "src/tests/unit/test_due_date_serializers.py",
+      "line": 11,
+      "col": 1,
+      "severity": "error",
+      "code": "API001",
+      "message": "package 'pytest' is not installed in this environment",
+      "target": "",
+      "source": "import pytest"
+    },
+    {
+      "path": "src/tests/unit/test_export.py",
+      "line": 8,
+      "col": 1,
+      "severity": "error",
+      "code": "API001",
+      "message": "package 'pytest' is not installed in this environment",
+      "target": "",
+      "source": "import pytest"
+    },
+    {
+      "path": "src/tests/unit/test_import.py",
+      "line": 8,
+      "col": 1,
+      "severity": "error",
+      "code": "API001",
+      "message": "package 'pytest' is not installed in this environment",
+      "target": "",
+      "source": "import pytest"
+    },
+    {
+      "path": "src/tests/unit/test_importers_github.py",
+      "line": 6,
+      "col": 1,
+      "severity": "error",
+      "code": "API001",
+      "message": "package 'pytest' is not installed in this environment",
+      "target": "",
+      "source": "import pytest"
+    },
+    {
+      "path": "src/tests/unit/test_milestones.py",
+      "line": 8,
+      "col": 1,
+      "severity": "error",
+      "code": "API001",
+      "message": "package 'pytest' is not installed in this environment",
+      "target": "",
+      "source": "import pytest"
+    },
+    {
+      "path": "src/tests/unit/test_serializer_mixins.py",
+      "line": 8,
+      "col": 1,
+      "severity": "error",
+      "code": "API001",
+      "message": "package 'pytest' is not installed in this environment",
+      "target": "",
+      "source": "import pytest"
+    },
+    {
+      "path": "src/tests/unit/test_slug.py",
+      "line": 8,
+      "col": 1,
+      "severity": "error",
+      "code": "API001",
+      "message": "package 'pytest' is not installed in this environment",
+      "target": "",
+      "source": "import pytest"
+    },
+    {
+      "path": "src/tests/unit/test_timeline.py",
+      "line": 16,
+      "col": 1,
+      "severity": "error",
+      "code": "API001",
+      "message": "package 'pytest' is not installed in this environment",
+      "target": "",
+      "source": "import pytest"
+    },
+    {
+      "path": "src/tests/unit/test_utils.py",
+      "line": 8,
+      "col": 1,
+      "severity": "error",
+      "code": "API001",
+      "message": "package 'pytest' is not installed in this environment",
+      "target": "",
+      "source": "import pytest"
+    },
+    {
+      "path": "src/tests/unit/test_utils.py",
+      "line": 12,
+      "col": 1,
+      "severity": "error",
+      "code": "API001",
+      "message": "package 'django_sites' is not installed in this environment",
+      "target": "",
+      "source": "import django_sites as sites"
+    }
+  ],
+  "dependencies": [
+    {
+      "path": "click_repl/_completer.py",
+      "line": 270,
+      "col": 45,
+      "severity": "warning",
+      "code": "API101",
+      "message": "click-repl==0.3.0: 'click.MultiCommand' is deprecated in click==8.3.1: 8.2 Will be removed in Click 9.0. Use ``Group`` instead.",
+      "target": "click.core",
+      "source": ""
+    },
+    {
+      "path": "click_repl/utils.py",
+      "line": 44,
+      "col": 32,
+      "severity": "warning",
+      "code": "API101",
+      "message": "click-repl==0.3.0: 'click.MultiCommand' is deprecated in click==8.3.1: 8.2 Will be removed in Click 9.0. Use ``Group`` instead.",
+      "target": "click.core",
+      "source": ""
+    },
+    {
+      "path": "lxml/html/_html5builder.py",
+      "line": 11,
+      "col": 1,
+      "severity": "error",
+      "code": "API002",
+      "message": "lxml==6.0.2: 'html5lib.treebuilders' has no attribute '_base' in html5lib==1.1. Did you mean 'base'?",
+      "target": "html5lib.treebuilders",
+      "source": ""
+    },
+    {
+      "path": "scipy/stats/_wilcoxon.py",
+      "line": 68,
+      "col": 12,
+      "severity": "error",
+      "code": "API002",
+      "message": "scipy==1.15.3: 'np' has no attribute 'AxisError' in numpy==2.2.6. Did you mean 'np.exceptions.AxisError'?",
+      "target": "numpy",
+      "source": ""
+    }
+  ]
+}

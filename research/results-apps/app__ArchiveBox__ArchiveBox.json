@@ -1,0 +1,5833 @@
+{
+  "repo": "ArchiveBox/ArchiveBox",
+  "status": "ok",
+  "head": "2d5c19dc59ee51a2c82c7eaee910e327a41ebf86",
+  "declared": 43,
+  "failed": [
+    "atomicwrites==1.4.1"
+  ],
+  "app": [
+    {
+      "path": "src/.github/pages/site.py",
+      "line": 14,
+      "col": 1,
+      "severity": "error",
+      "code": "API001",
+      "message": "package 'marquee' is not installed in this environment",
+      "target": "",
+      "source": "from marquee import render as render_marquee"
+    },
+    {
+      "path": "src/.github/pages/verify.py",
+      "line": 14,
+      "col": 1,
+      "severity": "error",
+      "code": "API001",
+      "message": "package 'playwright' is not installed in this environment",
+      "target": "",
+      "source": "from playwright.sync_api import expect, sync_playwright"
+    },
+    {
+      "path": "src/archivebox/api/v1_personas.py",
+      "line": 15,
+      "col": 1,
+      "severity": "error",
+      "code": "API001",
+      "message": "package 'atomicwrites' is not installed in this environment",
+      "target": "",
+      "source": "from atomicwrites import atomic_write"
+    },
+    {
+      "path": "src/archivebox/auth/adapters.py",
+      "line": 5,
+      "col": 1,
+      "severity": "error",
+      "code": "API001",
+      "message": "package 'allauth' is not installed in this environment",
+      "target": "",
+      "source": "from allauth.account.adapter import DefaultAccountAdapter"
+    },
+    {
+      "path": "src/archivebox/auth/adapters.py",
+      "line": 6,
+      "col": 1,
+      "severity": "error",
+      "code": "API001",
+      "message": "package 'allauth' is not installed in this environment",
+      "target": "",
+      "source": "from allauth.socialaccount.adapter import DefaultSocialAccountAdapter"
+    },
+    {
+      "path": "src/archivebox/config/collection.py",
+      "line": 76,
+      "col": 23,
+      "severity": "warning",
+      "code": "API006",
+      "message": "'Any' has no method 'items' in Python 3.12: the code declares this type (a type hint or isinstance check).",
+      "target": "typing",
+      "source": "for key, value in config.items():"
+    },
+    {
+      "path": "src/archivebox/config/common.py",
+      "line": 297,
+      "col": 26,
+      "severity": "warning",
+      "code": "API006",
+      "message": "'Any' has no method 'get_derived_config' in Python 3.12: the code declares this type (a type hint or isinstance check).",
+      "target": "typing",
+      "source": "persona_config = persona.get_derived_config()"
+    },
+    {
+      "path": "src/archivebox/config/common.py",
+      "line": 968,
+      "col": 31,
+      "severity": "warning",
+      "code": "API006",
+      "message": "'Any' has no method 'get_derived_config' in Python 3.12: the code declares this type (a type hint or isinstance check).",
+      "target": "typing",
+      "source": "for key, value in persona.get_derived_config().items():"
+    },
+    {
+      "path": "src/archivebox/core/admin_site.py",
+      "line": 255,
+      "col": 9,
+      "severity": "error",
+      "code": "API001",
+      "message": "package 'allauth' is not installed in this environment",
+      "target": "",
+      "source": "from allauth.account.admin import EmailAddressAdmin"
+    },
+    {
+      "path": "src/archivebox/core/admin_site.py",
+      "line": 256,
+      "col": 9,
+      "severity": "error",
+      "code": "API001",
+      "message": "package 'allauth' is not installed in this environment",
+      "target": "",
+      "source": "from allauth.account.models import EmailAddress"
+    },
+    {
+      "path": "src/archivebox/core/admin_site.py",
+      "line": 257,
+      "col": 9,
+      "severity": "error",
+      "code": "API001",
+      "message": "package 'allauth' is not installed in this environment",
+      "target": "",
+      "source": "from allauth.socialaccount.admin import SocialAccountAdmin, SocialAppAdmin, SocialTokenAdmin"
+    },
+    {
+      "path": "src/archivebox/core/admin_site.py",
+      "line": 258,
+      "col": 9,
+      "severity": "error",
+      "code": "API001",
+      "message": "package 'allauth' is not installed in this environment",
+      "target": "",
+      "source": "from allauth.socialaccount.models import SocialAccount, SocialApp, SocialToken"
+    },
+    {
+      "path": "src/archivebox/core/models.py",
+      "line": 2150,
+      "col": 9,
+      "severity": "error",
+      "code": "API001",
+      "message": "package 'atomicwrites' is not installed in this environment",
+      "target": "",
+      "source": "from atomicwrites import atomic_write as atomic_output"
+    },
+    {
+      "path": "src/archivebox/core/settings.py",
+      "line": 682,
+      "col": 5,
+      "severity": "error",
+      "code": "API001",
+      "message": "package 'requests_tracker' is not installed in this environment",
+      "target": "",
+      "source": "import requests_tracker"
+    },
+    {
+      "path": "src/archivebox/misc/db.py",
+      "line": 347,
+      "col": 9,
+      "severity": "warning",
+      "code": "API006",
+      "message": "'Any' has no method 'print' in Python 3.12: the code declares this type (a type hint or isinstance check).",
+      "target": "typing",
+      "source": "console.print(\"[yellow]    DB holders:[/yellow]\")"
+    },
+    {
+      "path": "src/archivebox/misc/db.py",
+      "line": 349,
+      "col": 13,
+      "severity": "warning",
+      "code": "API006",
+      "message": "'Any' has no method 'print' in Python 3.12: the code declares this type (a type hint or isinstance check).",
+      "target": "typing",
+      "source": "console.print(f\"[yellow]    - {holder}[/yellow]\")"
+    },
+    {
+      "path": "src/archivebox/misc/db.py",
+      "line": 351,
+      "col": 13,
+      "severity": "warning",
+      "code": "API006",
+      "message": "'Any' has no method 'print' in Python 3.12: the code declares this type (a type hint or isinstance check).",
+      "target": "typing",
+      "source": "console.print(f\"[yellow]    ... {len(holders) - limit} more[/yellow]\")"
+    },
+    {
+      "path": "src/archivebox/misc/db.py",
+      "line": 353,
+      "col": 9,
+      "severity": "warning",
+      "code": "API006",
+      "message": "'Any' has no method 'print' in Python 3.12: the code declares this type (a type hint or isinstance check).",
+      "target": "typing",
+      "source": "console.print(\"[yellow]    No local process with index.sqlite3 open was visible to this user.[/yellow]\")"
+    },
+    {
+      "path": "src/archivebox/misc/serve_static.py",
+      "line": 276,
+      "col": 9,
+      "severity": "warning",
+      "code": "API005",
+      "message": "'Queue' object may have no attribute 'shutdown' in Python 3.12: it is never assigned in the class.",
+      "target": "",
+      "source": "output_queue.shutdown(immediate=True)"
+    },
+    {
+      "path": "src/archivebox/misc/serve_static.py",
+      "line": 293,
+      "col": 16,
+      "severity": "error",
+      "code": "API002",
+      "message": "'queue' has no attribute 'ShutDown' in Python 3.12.",
+      "target": "queue",
+      "source": "except queue.ShutDown:"
+    },
+    {
+      "path": "src/archivebox/misc/serve_static.py",
+      "line": 335,
+      "col": 16,
+      "severity": "error",
+      "code": "API002",
+      "message": "'queue' has no attribute 'ShutDown' in Python 3.12.",
+      "target": "queue",
+      "source": "except queue.ShutDown:"
+    },
+    {
+      "path": "src/archivebox/misc/system.py",
+      "line": 12,
+      "col": 1,
+      "severity": "error",
+      "code": "API001",
+      "message": "package 'atomicwrites' is not installed in this environment",
+      "target": "",
+      "source": "from atomicwrites import atomic_write as lib_atomic_write"
+    },
+    {
+      "path": "src/archivebox/plugins/output_groups.py",
+      "line": 3,
+      "col": 1,
+      "severity": "error",
+      "code": "API002",
+      "message": "'mimetypes' has no attribute 'guess_file_type' in Python 3.12. Did you mean 'guess_type'?",
+      "target": "mimetypes",
+      "source": "from mimetypes import guess_file_type"
+    },
+    {
+      "path": "src/archivebox/progressmonitor/metrics.py",
+      "line": 11,
+      "col": 1,
+      "severity": "error",
+      "code": "API001",
+      "message": "package 'atomicwrites' is not installed in this environment",
+      "target": "",
+      "source": "from atomicwrites import atomic_write"
+    },
+    {
+      "path": "src/archivebox/tests/conftest.py",
+      "line": 35,
+      "col": 1,
+      "severity": "error",
+      "code": "API001",
+      "message": "package 'pytest' is not installed in this environment",
+      "target": "",
+      "source": "import pytest"
+    },
+    {
+      "path": "src/archivebox/tests/conftest.py",
+      "line": 37,
+      "col": 1,
+      "severity": "error",
+      "code": "API001",
+      "message": "package 'pytest_httpserver' is not installed in this environment",
+      "target": "",
+      "source": "from pytest_httpserver import HTTPServer"
+    },
+    {
+      "path": "src/archivebox/tests/conftest.py",
+      "line": 38,
+      "col": 1,
+      "severity": "error",
+      "code": "API001",
+      "message": "package 'werkzeug' is not installed in this environment",
+      "target": "",
+      "source": "from werkzeug.wrappers import Response"
+    },
+    {
+      "path": "src/archivebox/tests/conftest.py",
+      "line": 421,
+      "col": 5,
+      "severity": "error",
+      "code": "API001",
+      "message": "package 'pytest_django' is not installed in this environment",
+      "target": "",
+      "source": "from pytest_django.live_server_helper import LiveServer"
+    },
+    {
+      "path": "src/archivebox/tests/export_helpers.py",
+      "line": 3,
+      "col": 1,
+      "severity": "error",
+      "code": "API001",
+      "message": "package 'lxml' is not installed in this environment",
+      "target": "",
+      "source": "from lxml.html import fromstring"
+    },
+    {
+      "path": "src/archivebox/tests/test_add_panel_layout.py",
+      "line": 5,
+      "col": 1,
+      "severity": "error",
+      "code": "API001",
+      "message": "package 'pytest' is not installed in this environment",
+      "target": "",
+      "source": "import pytest"
+    },
+    {
+      "path": "src/archivebox/tests/test_add_panel_layout.py",
+      "line": 6,
+      "col": 1,
+      "severity": "error",
+      "code": "API001",
+      "message": "package 'playwright' is not installed in this environment",
+      "target": "",
+      "source": "from playwright.sync_api import expect, sync_playwright"
+    },
+    {
+      "path": "src/archivebox/tests/test_add_plugin_presets.py",
+      "line": 7,
+      "col": 1,
+      "severity": "error",
+      "code": "API001",
+      "message": "package 'pytest' is not installed in this environment",
+      "target": "",
+      "source": "import pytest"
+    },
+    {
+      "path": "src/archivebox/tests/test_add_plugin_presets.py",
+      "line": 8,
+      "col": 1,
+      "severity": "error",
+      "code": "API001",
+      "message": "package 'playwright' is not installed in this environment",
+      "target": "",
+      "source": "from playwright.sync_api import sync_playwright"
+    },
+    {
+      "path": "src/archivebox/tests/test_admin_button_layout.py",
+      "line": 8,
+      "col": 1,
+      "severity": "error",
+      "code": "API001",
+      "message": "package 'pytest' is not installed in this environment",
+      "target": "",
+      "source": "import pytest"
+    },
+    {
+      "path": "src/archivebox/tests/test_admin_button_layout.py",
+      "line": 10,
+      "col": 1,
+      "severity": "error",
+      "code": "API001",
+      "message": "package 'playwright' is not installed in this environment",
+      "target": "",
+      "source": "from playwright.sync_api import expect, sync_playwright"
+    },
+    {
+      "path": "src/archivebox/tests/test_admin_preview_loading.py",
+      "line": 7,
+      "col": 1,
+      "severity": "error",
+      "code": "API001",
+      "message": "package 'pytest' is not installed in this environment",
+      "target": "",
+      "source": "import pytest"
+    },
+    {
+      "path": "src/archivebox/tests/test_admin_preview_loading.py",
+      "line": 55,
+      "col": 5,
+      "severity": "error",
+      "code": "API001",
+      "message": "package 'playwright' is not installed in this environment",
+      "target": "",
+      "source": "from playwright.sync_api import expect, sync_playwright"
+    },
+    {
+      "path": "src/archivebox/tests/test_admin_preview_loading.py",
+      "line": 131,
+      "col": 5,
+      "severity": "error",
+      "code": "API001",
+      "message": "package 'playwright' is not installed in this environment",
+      "target": "",
+      "source": "from playwright.sync_api import sync_playwright, expect"
+    },
+    {
+      "path": "src/archivebox/tests/test_admin_timing.py",
+      "line": 6,
+      "col": 1,
+      "severity": "error",
+      "code": "API001",
+      "message": "package 'pytest' is not installed in this environment",
+      "target": "",
+      "source": "import pytest"
+    },
+    {
+      "path": "src/archivebox/tests/test_admin_timing.py",
+      "line": 10,
+      "col": 1,
+      "severity": "error",
+      "code": "API001",
+      "message": "package 'lxml' is not installed in this environment",
+      "target": "",
+      "source": "from lxml.html import fromstring, tostring"
+    },
+    {
+      "path": "src/archivebox/tests/test_admin_upload.py",
+      "line": 1,
+      "col": 1,
+      "severity": "error",
+      "code": "API001",
+      "message": "package 'pytest' is not installed in this environment",
+      "target": "",
+      "source": "import pytest"
+    },
+    {
+      "path": "src/archivebox/tests/test_admin_upload.py",
+      "line": 10,
+      "col": 5,
+      "severity": "error",
+      "code": "API001",
+      "message": "package 'playwright' is not installed in this environment",
+      "target": "",
+      "source": "from playwright.sync_api import expect, sync_playwright"
+    },
+    {
+      "path": "src/archivebox/tests/test_admin_upload.py",
+      "line": 89,
+      "col": 5,
+      "severity": "error",
+      "code": "API001",
+      "message": "package 'playwright' is not installed in this environment",
+      "target": "",
+      "source": "from playwright.sync_api import expect, sync_playwright"
+    },
+    {
+      "path": "src/archivebox/tests/test_admin_upload.py",
+      "line": 162,
+      "col": 5,
+      "severity": "error",
+      "code": "API001",
+      "message": "package 'playwright' is not installed in this environment",
+      "target": "",
+      "source": "from playwright.sync_api import expect, sync_playwright"
+    },
+    {
+      "path": "src/archivebox/tests/test_allauth_config.py",
+      "line": 1,
+      "col": 1,
+      "severity": "error",
+      "code": "API001",
+      "message": "package 'pytest' is not installed in this environment",
+      "target": "",
+      "source": "import pytest"
+    },
+    {
+      "path": "src/archivebox/tests/test_allauth_integration.py",
+      "line": 3,
+      "col": 1,
+      "severity": "error",
+      "code": "API001",
+      "message": "package 'pytest' is not installed in this environment",
+      "target": "",
+      "source": "import pytest"
+    },
+    {
+      "path": "src/archivebox/tests/test_allauth_providers.py",
+      "line": 19,
+      "col": 1,
+      "severity": "error",
+      "code": "API001",
+      "message": "package 'pytest' is not installed in this environment",
+      "target": "",
+      "source": "import pytest"
+    },
+    {
+      "path": "src/archivebox/tests/test_allauth_providers.py",
+      "line": 21,
+      "col": 1,
+      "severity": "error",
+      "code": "API001",
+      "message": "package 'playwright' is not installed in this environment",
+      "target": "",
+      "source": "from playwright.sync_api import sync_playwright"
+    },
+    {
+      "path": "src/archivebox/tests/test_allauth_providers.py",
+      "line": 22,
+      "col": 1,
+      "severity": "error",
+      "code": "API001",
+      "message": "package 'lxml' is not installed in this environment",
+      "target": "",
+      "source": "from lxml import html"
+    },
+    {
+      "path": "src/archivebox/tests/test_allowed_public_hosts.py",
+      "line": 3,
+      "col": 1,
+      "severity": "error",
+      "code": "API001",
+      "message": "package 'pytest' is not installed in this environment",
+      "target": "",
+      "source": "import pytest"
+    },
+    {
+      "path": "src/archivebox/tests/test_allowed_public_hosts.py",
+      "line": 170,
+      "col": 5,
+      "severity": "error",
+      "code": "API001",
+      "message": "package 'playwright' is not installed in this environment",
+      "target": "",
+      "source": "from playwright.sync_api import sync_playwright"
+    },
+    {
+      "path": "src/archivebox/tests/test_api_discovery_performance.py",
+      "line": 8,
+      "col": 1,
+      "severity": "error",
+      "code": "API001",
+      "message": "package 'pytest' is not installed in this environment",
+      "target": "",
+      "source": "import pytest"
+    },
+    {
+      "path": "src/archivebox/tests/test_api_error_logging.py",
+      "line": 5,
+      "col": 1,
+      "severity": "error",
+      "code": "API001",
+      "message": "package 'pytest' is not installed in this environment",
+      "target": "",
+      "source": "import pytest"
+    },
+    {
+      "path": "src/archivebox/tests/test_api_v1_auth_browser_session.py",
+      "line": 4,
+      "col": 1,
+      "severity": "error",
+      "code": "API001",
+      "message": "package 'pytest' is not installed in this environment",
+      "target": "",
+      "source": "import pytest"
+    },
+    {
+      "path": "src/archivebox/tests/test_api_v1_auth_check_api_token.py",
+      "line": 1,
+      "col": 1,
+      "severity": "error",
+      "code": "API001",
+      "message": "package 'pytest' is not installed in this environment",
+      "target": "",
+      "source": "import pytest"
+    },
+    {
+      "path": "src/archivebox/tests/test_api_v1_auth_get_api_token.py",
+      "line": 1,
+      "col": 1,
+      "severity": "error",
+      "code": "API001",
+      "message": "package 'pytest' is not installed in this environment",
+      "target": "",
+      "source": "import pytest"
+    },
+    {
+      "path": "src/archivebox/tests/test_api_v1_cli_add.py",
+      "line": 1,
+      "col": 1,
+      "severity": "error",
+      "code": "API001",
+      "message": "package 'pytest' is not installed in this environment",
+      "target": "",
+      "source": "import pytest"
+    },
+    {
+      "path": "src/archivebox/tests/test_api_v1_cli_remove.py",
+      "line": 4,
+      "col": 1,
+      "severity": "error",
+      "code": "API001",
+      "message": "package 'pytest' is not installed in this environment",
+      "target": "",
+      "source": "import pytest"
+    },
+    {
+      "path": "src/archivebox/tests/test_api_v1_cli_schedule.py",
+      "line": 3,
+      "col": 1,
+      "severity": "error",
+      "code": "API001",
+      "message": "package 'pytest' is not installed in this environment",
+      "target": "",
+      "source": "import pytest"
+    },
+    {
+      "path": "src/archivebox/tests/test_api_v1_cli_search.py",
+      "line": 1,
+      "col": 1,
+      "severity": "error",
+      "code": "API001",
+      "message": "package 'pytest' is not installed in this environment",
+      "target": "",
+      "source": "import pytest"
+    },
+    {
+      "path": "src/archivebox/tests/test_api_v1_cli_update.py",
+      "line": 1,
+      "col": 1,
+      "severity": "error",
+      "code": "API001",
+      "message": "package 'pytest' is not installed in this environment",
+      "target": "",
+      "source": "import pytest"
+    },
+    {
+      "path": "src/archivebox/tests/test_api_v1_cli_workflow_add_search_update_remove.py",
+      "line": 1,
+      "col": 1,
+      "severity": "error",
+      "code": "API001",
+      "message": "package 'pytest' is not installed in this environment",
+      "target": "",
+      "source": "import pytest"
+    },
+    {
+      "path": "src/archivebox/tests/test_api_v1_core_any_id.py",
+      "line": 1,
+      "col": 1,
+      "severity": "error",
+      "code": "API001",
+      "message": "package 'pytest' is not installed in this environment",
+      "target": "",
+      "source": "import pytest"
+    },
+    {
+      "path": "src/archivebox/tests/test_api_v1_core_archiveresult_archiveresult_id.py",
+      "line": 4,
+      "col": 1,
+      "severity": "error",
+      "code": "API001",
+      "message": "package 'pytest' is not installed in this environment",
+      "target": "",
+      "source": "import pytest"
+    },
+    {
+      "path": "src/archivebox/tests/test_api_v1_core_archiveresults.py",
+      "line": 3,
+      "col": 1,
+      "severity": "error",
+      "code": "API001",
+      "message": "package 'pytest' is not installed in this environment",
+      "target": "",
+      "source": "import pytest"
+    },
+    {
+      "path": "src/archivebox/tests/test_api_v1_core_snapshot_snapshot_id.py",
+      "line": 6,
+      "col": 1,
+      "severity": "error",
+      "code": "API001",
+      "message": "package 'pytest' is not installed in this environment",
+      "target": "",
+      "source": "import pytest"
+    },
+    {
+      "path": "src/archivebox/tests/test_api_v1_core_snapshots.py",
+      "line": 5,
+      "col": 1,
+      "severity": "error",
+      "code": "API001",
+      "message": "package 'pytest' is not installed in this environment",
+      "target": "",
+      "source": "import pytest"
+    },
+    {
+      "path": "src/archivebox/tests/test_api_v1_core_snapshots_rss.py",
+      "line": 4,
+      "col": 1,
+      "severity": "error",
+      "code": "API001",
+      "message": "package 'pytest' is not installed in this environment",
+      "target": "",
+      "source": "import pytest"
+    },
+    {
+      "path": "src/archivebox/tests/test_api_v1_core_snapshots_tag_exports.py",
+      "line": 3,
+      "col": 1,
+      "severity": "error",
+      "code": "API001",
+      "message": "package 'pytest' is not installed in this environment",
+      "target": "",
+      "source": "import pytest"
+    },
+    {
+      "path": "src/archivebox/tests/test_api_v1_core_tag_tag_id.py",
+      "line": 1,
+      "col": 1,
+      "severity": "error",
+      "code": "API001",
+      "message": "package 'pytest' is not installed in this environment",
+      "target": "",
+      "source": "import pytest"
+    },
+    {
+      "path": "src/archivebox/tests/test_api_v1_core_tag_tag_id_rename.py",
+      "line": 1,
+      "col": 1,
+      "severity": "error",
+      "code": "API001",
+      "message": "package 'pytest' is not installed in this environment",
+      "target": "",
+      "source": "import pytest"
+    },
+    {
+      "path": "src/archivebox/tests/test_api_v1_core_tags.py",
+      "line": 1,
+      "col": 1,
+      "severity": "error",
+      "code": "API001",
+      "message": "package 'pytest' is not installed in this environment",
+      "target": "",
+      "source": "import pytest"
+    },
+    {
+      "path": "src/archivebox/tests/test_api_v1_core_tags_add_to_snapshot.py",
+      "line": 1,
+      "col": 1,
+      "severity": "error",
+      "code": "API001",
+      "message": "package 'pytest' is not installed in this environment",
+      "target": "",
+      "source": "import pytest"
+    },
+    {
+      "path": "src/archivebox/tests/test_api_v1_core_tags_autocomplete.py",
+      "line": 1,
+      "col": 1,
+      "severity": "error",
+      "code": "API001",
+      "message": "package 'pytest' is not installed in this environment",
+      "target": "",
+      "source": "import pytest"
+    },
+    {
+      "path": "src/archivebox/tests/test_api_v1_core_tags_create.py",
+      "line": 1,
+      "col": 1,
+      "severity": "error",
+      "code": "API001",
+      "message": "package 'pytest' is not installed in this environment",
+      "target": "",
+      "source": "import pytest"
+    },
+    {
+      "path": "src/archivebox/tests/test_api_v1_core_tags_remove_from_snapshot.py",
+      "line": 1,
+      "col": 1,
+      "severity": "error",
+      "code": "API001",
+      "message": "package 'pytest' is not installed in this environment",
+      "target": "",
+      "source": "import pytest"
+    },
+    {
+      "path": "src/archivebox/tests/test_api_v1_core_tags_search.py",
+      "line": 1,
+      "col": 1,
+      "severity": "error",
+      "code": "API001",
+      "message": "package 'pytest' is not installed in this environment",
+      "target": "",
+      "source": "import pytest"
+    },
+    {
+      "path": "src/archivebox/tests/test_api_v1_crawls_crawl_crawl_id.py",
+      "line": 7,
+      "col": 1,
+      "severity": "error",
+      "code": "API001",
+      "message": "package 'pytest' is not installed in this environment",
+      "target": "",
+      "source": "import pytest"
+    },
+    {
+      "path": "src/archivebox/tests/test_api_v1_crawls_crawl_crawl_id_files_filename.py",
+      "line": 1,
+      "col": 1,
+      "severity": "error",
+      "code": "API001",
+      "message": "package 'pytest' is not installed in this environment",
+      "target": "",
+      "source": "import pytest"
+    },
+    {
+      "path": "src/archivebox/tests/test_api_v1_crawls_crawl_crawl_id_files_folder_filename.py",
+      "line": 1,
+      "col": 1,
+      "severity": "error",
+      "code": "API001",
+      "message": "package 'pytest' is not installed in this environment",
+      "target": "",
+      "source": "import pytest"
+    },
+    {
+      "path": "src/archivebox/tests/test_api_v1_crawls_crawl_crawl_id_files_folder_subfolder_filename.py",
+      "line": 1,
+      "col": 1,
+      "severity": "error",
+      "code": "API001",
+      "message": "package 'pytest' is not installed in this environment",
+      "target": "",
+      "source": "import pytest"
+    },
+    {
+      "path": "src/archivebox/tests/test_api_v1_crawls_crawls.py",
+      "line": 3,
+      "col": 1,
+      "severity": "error",
+      "code": "API001",
+      "message": "package 'pytest' is not installed in this environment",
+      "target": "",
+      "source": "import pytest"
+    },
+    {
+      "path": "src/archivebox/tests/test_api_v1_machine_binaries.py",
+      "line": 1,
+      "col": 1,
+      "severity": "error",
+      "code": "API001",
+      "message": "package 'pytest' is not installed in this environment",
+      "target": "",
+      "source": "import pytest"
+    },
+    {
+      "path": "src/archivebox/tests/test_api_v1_machine_binary_binary_id.py",
+      "line": 1,
+      "col": 1,
+      "severity": "error",
+      "code": "API001",
+      "message": "package 'pytest' is not installed in this environment",
+      "target": "",
+      "source": "import pytest"
+    },
+    {
+      "path": "src/archivebox/tests/test_api_v1_machine_binary_by_name_name.py",
+      "line": 1,
+      "col": 1,
+      "severity": "error",
+      "code": "API001",
+      "message": "package 'pytest' is not installed in this environment",
+      "target": "",
+      "source": "import pytest"
+    },
+    {
+      "path": "src/archivebox/tests/test_api_v1_machine_machine_current.py",
+      "line": 1,
+      "col": 1,
+      "severity": "error",
+      "code": "API001",
+      "message": "package 'pytest' is not installed in this environment",
+      "target": "",
+      "source": "import pytest"
+    },
+    {
+      "path": "src/archivebox/tests/test_api_v1_machine_machine_machine_id.py",
+      "line": 1,
+      "col": 1,
+      "severity": "error",
+      "code": "API001",
+      "message": "package 'pytest' is not installed in this environment",
+      "target": "",
+      "source": "import pytest"
+    },
+    {
+      "path": "src/archivebox/tests/test_api_v1_machine_machines.py",
+      "line": 1,
+      "col": 1,
+      "severity": "error",
+      "code": "API001",
+      "message": "package 'pytest' is not installed in this environment",
+      "target": "",
+      "source": "import pytest"
+    },
+    {
+      "path": "src/archivebox/tests/test_api_v1_personas_personas.py",
+      "line": 1,
+      "col": 1,
+      "severity": "error",
+      "code": "API001",
+      "message": "package 'pytest' is not installed in this environment",
+      "target": "",
+      "source": "import pytest"
+    },
+    {
+      "path": "src/archivebox/tests/test_api_v1_personas_sync.py",
+      "line": 3,
+      "col": 1,
+      "severity": "error",
+      "code": "API001",
+      "message": "package 'pytest' is not installed in this environment",
+      "target": "",
+      "source": "import pytest"
+    },
+    {
+      "path": "src/archivebox/tests/test_api_v1_workflow_core_token_auth_side_effects.py",
+      "line": 1,
+      "col": 1,
+      "severity": "error",
+      "code": "API001",
+      "message": "package 'pytest' is not installed in this environment",
+      "target": "",
+      "source": "import pytest"
+    },
+    {
+      "path": "src/archivebox/tests/test_api_v1_workflow_frozen_crawl_config_sources.py",
+      "line": 3,
+      "col": 1,
+      "severity": "error",
+      "code": "API001",
+      "message": "package 'pytest' is not installed in this environment",
+      "target": "",
+      "source": "import pytest"
+    },
+    {
+      "path": "src/archivebox/tests/test_archive_result_detail.py",
+      "line": 7,
+      "col": 1,
+      "severity": "error",
+      "code": "API001",
+      "message": "package 'pytest' is not installed in this environment",
+      "target": "",
+      "source": "import pytest"
+    },
+    {
+      "path": "src/archivebox/tests/test_archive_result_detail.py",
+      "line": 12,
+      "col": 1,
+      "severity": "error",
+      "code": "API001",
+      "message": "package 'playwright' is not installed in this environment",
+      "target": "",
+      "source": "from playwright.sync_api import expect, sync_playwright"
+    },
+    {
+      "path": "src/archivebox/tests/test_archive_result_service.py",
+      "line": 8,
+      "col": 1,
+      "severity": "error",
+      "code": "API001",
+      "message": "package 'pytest' is not installed in this environment",
+      "target": "",
+      "source": "import pytest"
+    },
+    {
+      "path": "src/archivebox/tests/test_archive_result_storage.py",
+      "line": 9,
+      "col": 1,
+      "severity": "error",
+      "code": "API001",
+      "message": "package 'pytest' is not installed in this environment",
+      "target": "",
+      "source": "import pytest"
+    },
+    {
+      "path": "src/archivebox/tests/test_archive_storage_isolation.py",
+      "line": 30,
+      "col": 1,
+      "severity": "error",
+      "code": "API001",
+      "message": "package 'pytest' is not installed in this environment",
+      "target": "",
+      "source": "import pytest"
+    },
+    {
+      "path": "src/archivebox/tests/test_archivewebpage_persona_cookie_policy.py",
+      "line": 6,
+      "col": 1,
+      "severity": "error",
+      "code": "API001",
+      "message": "package 'pytest' is not installed in this environment",
+      "target": "",
+      "source": "import pytest"
+    },
+    {
+      "path": "src/archivebox/tests/test_asgi_response_stream_lifetime.py",
+      "line": 6,
+      "col": 1,
+      "severity": "error",
+      "code": "API001",
+      "message": "package 'pytest' is not installed in this environment",
+      "target": "",
+      "source": "import pytest"
+    },
+    {
+      "path": "src/archivebox/tests/test_authenticated_provider_replay.py",
+      "line": 12,
+      "col": 1,
+      "severity": "error",
+      "code": "API001",
+      "message": "package 'pytest' is not installed in this environment",
+      "target": "",
+      "source": "import pytest"
+    },
+    {
+      "path": "src/archivebox/tests/test_binary_service.py",
+      "line": 7,
+      "col": 1,
+      "severity": "error",
+      "code": "API001",
+      "message": "package 'pytest' is not installed in this environment",
+      "target": "",
+      "source": "import pytest"
+    },
+    {
+      "path": "src/archivebox/tests/test_browser_plugin_outputs.py",
+      "line": 7,
+      "col": 1,
+      "severity": "error",
+      "code": "API001",
+      "message": "package 'pytest' is not installed in this environment",
+      "target": "",
+      "source": "import pytest"
+    },
+    {
+      "path": "src/archivebox/tests/test_bulk_delete_confirmation.py",
+      "line": 4,
+      "col": 1,
+      "severity": "error",
+      "code": "API001",
+      "message": "package 'pytest' is not installed in this environment",
+      "target": "",
+      "source": "import pytest"
+    },
+    {
+      "path": "src/archivebox/tests/test_cache_candidates.py",
+      "line": 1,
+      "col": 1,
+      "severity": "error",
+      "code": "API001",
+      "message": "package 'pytest' is not installed in this environment",
+      "target": "",
+      "source": "import pytest"
+    },
+    {
+      "path": "src/archivebox/tests/test_calendar_replay.py",
+      "line": 8,
+      "col": 1,
+      "severity": "error",
+      "code": "API001",
+      "message": "package 'pytest' is not installed in this environment",
+      "target": "",
+      "source": "import pytest"
+    },
+    {
+      "path": "src/archivebox/tests/test_calendar_replay.py",
+      "line": 10,
+      "col": 1,
+      "severity": "error",
+      "code": "API001",
+      "message": "package 'playwright' is not installed in this environment",
+      "target": "",
+      "source": "from playwright.sync_api import expect, sync_playwright"
+    },
+    {
+      "path": "src/archivebox/tests/test_capture_limit_defaults.py",
+      "line": 3,
+      "col": 1,
+      "severity": "error",
+      "code": "API001",
+      "message": "package 'pytest' is not installed in this environment",
+      "target": "",
+      "source": "import pytest"
+    },
+    {
+      "path": "src/archivebox/tests/test_capture_plugin_selection.py",
+      "line": 1,
+      "col": 1,
+      "severity": "error",
+      "code": "API001",
+      "message": "package 'pytest' is not installed in this environment",
+      "target": "",
+      "source": "import pytest"
+    },
+    {
+      "path": "src/archivebox/tests/test_chrome_discovery_metadata.py",
+      "line": 5,
+      "col": 1,
+      "severity": "error",
+      "code": "API001",
+      "message": "package 'pytest' is not installed in this environment",
+      "target": "",
+      "source": "import pytest"
+    },
+    {
+      "path": "src/archivebox/tests/test_chrome_discovery_metadata.py",
+      "line": 12,
+      "col": 5,
+      "severity": "error",
+      "code": "API001",
+      "message": "package 'playwright' is not installed in this environment",
+      "target": "",
+      "source": "from playwright.sync_api import sync_playwright, expect"
+    },
+    {
+      "path": "src/archivebox/tests/test_chrome_lifecycle_preview.py",
+      "line": 4,
+      "col": 1,
+      "severity": "error",
+      "code": "API001",
+      "message": "package 'pytest' is not installed in this environment",
+      "target": "",
+      "source": "import pytest"
+    },
+    {
+      "path": "src/archivebox/tests/test_chrome_lifecycle_preview.py",
+      "line": 10,
+      "col": 5,
+      "severity": "error",
+      "code": "API001",
+      "message": "package 'playwright' is not installed in this environment",
+      "target": "",
+      "source": "from playwright.sync_api import sync_playwright, expect"
+    },
+    {
+      "path": "src/archivebox/tests/test_cli_add_1.py",
+      "line": 19,
+      "col": 1,
+      "severity": "error",
+      "code": "API001",
+      "message": "package 'pytest' is not installed in this environment",
+      "target": "",
+      "source": "import pytest"
+    },
+    {
+      "path": "src/archivebox/tests/test_cli_add_2.py",
+      "line": 16,
+      "col": 1,
+      "severity": "error",
+      "code": "API001",
+      "message": "package 'pytest' is not installed in this environment",
+      "target": "",
+      "source": "import pytest"
+    },
+    {
+      "path": "src/archivebox/tests/test_cli_add_3.py",
+      "line": 19,
+      "col": 1,
+      "severity": "error",
+      "code": "API001",
+      "message": "package 'pytest' is not installed in this environment",
+      "target": "",
+      "source": "import pytest"
+    },
+    {
+      "path": "src/archivebox/tests/test_cli_add_4.py",
+      "line": 19,
+      "col": 1,
+      "severity": "error",
+      "code": "API001",
+      "message": "package 'pytest' is not installed in this environment",
+      "target": "",
+      "source": "import pytest"
+    },
+    {
+      "path": "src/archivebox/tests/test_cli_background_screenshot.py",
+      "line": 7,
+      "col": 1,
+      "severity": "error",
+      "code": "API001",
+      "message": "package 'pytest' is not installed in this environment",
+      "target": "",
+      "source": "import pytest"
+    },
+    {
+      "path": "src/archivebox/tests/test_cli_config.py",
+      "line": 11,
+      "col": 1,
+      "severity": "error",
+      "code": "API001",
+      "message": "package 'pytest' is not installed in this environment",
+      "target": "",
+      "source": "import pytest"
+    },
+    {
+      "path": "src/archivebox/tests/test_cli_crawl.py",
+      "line": 13,
+      "col": 1,
+      "severity": "error",
+      "code": "API001",
+      "message": "package 'pytest' is not installed in this environment",
+      "target": "",
+      "source": "import pytest"
+    },
+    {
+      "path": "src/archivebox/tests/test_cli_dependency_failure.py",
+      "line": 3,
+      "col": 1,
+      "severity": "error",
+      "code": "API001",
+      "message": "package 'pytest' is not installed in this environment",
+      "target": "",
+      "source": "import pytest"
+    },
+    {
+      "path": "src/archivebox/tests/test_cli_extract.py",
+      "line": 8,
+      "col": 1,
+      "severity": "error",
+      "code": "API001",
+      "message": "package 'pytest' is not installed in this environment",
+      "target": "",
+      "source": "import pytest"
+    },
+    {
+      "path": "src/archivebox/tests/test_cli_extract.py",
+      "line": 111,
+      "col": 5,
+      "severity": "error",
+      "code": "API001",
+      "message": "package 'playwright' is not installed in this environment",
+      "target": "",
+      "source": "from playwright.sync_api import expect, sync_playwright"
+    },
+    {
+      "path": "src/archivebox/tests/test_cli_extract_input.py",
+      "line": 7,
+      "col": 1,
+      "severity": "error",
+      "code": "API001",
+      "message": "package 'pytest' is not installed in this environment",
+      "target": "",
+      "source": "import pytest"
+    },
+    {
+      "path": "src/archivebox/tests/test_cli_help.py",
+      "line": 7,
+      "col": 1,
+      "severity": "error",
+      "code": "API001",
+      "message": "package 'pytest' is not installed in this environment",
+      "target": "",
+      "source": "import pytest"
+    },
+    {
+      "path": "src/archivebox/tests/test_cli_init.py",
+      "line": 7,
+      "col": 1,
+      "severity": "error",
+      "code": "API001",
+      "message": "package 'pytest' is not installed in this environment",
+      "target": "",
+      "source": "import pytest"
+    },
+    {
+      "path": "src/archivebox/tests/test_cli_install.py",
+      "line": 12,
+      "col": 1,
+      "severity": "error",
+      "code": "API001",
+      "message": "package 'pytest' is not installed in this environment",
+      "target": "",
+      "source": "import pytest"
+    },
+    {
+      "path": "src/archivebox/tests/test_cli_list.py",
+      "line": 11,
+      "col": 1,
+      "severity": "error",
+      "code": "API001",
+      "message": "package 'pytest' is not installed in this environment",
+      "target": "",
+      "source": "import pytest"
+    },
+    {
+      "path": "src/archivebox/tests/test_cli_list_large.py",
+      "line": 12,
+      "col": 1,
+      "severity": "error",
+      "code": "API001",
+      "message": "package 'pytest' is not installed in this environment",
+      "target": "",
+      "source": "import pytest"
+    },
+    {
+      "path": "src/archivebox/tests/test_cli_mcp.py",
+      "line": 7,
+      "col": 1,
+      "severity": "error",
+      "code": "API001",
+      "message": "package 'pytest' is not installed in this environment",
+      "target": "",
+      "source": "import pytest"
+    },
+    {
+      "path": "src/archivebox/tests/test_cli_model_errors.py",
+      "line": 6,
+      "col": 1,
+      "severity": "error",
+      "code": "API001",
+      "message": "package 'pytest' is not installed in this environment",
+      "target": "",
+      "source": "import pytest"
+    },
+    {
+      "path": "src/archivebox/tests/test_cli_persona.py",
+      "line": 224,
+      "col": 5,
+      "severity": "error",
+      "code": "API001",
+      "message": "package 'werkzeug' is not installed in this environment",
+      "target": "",
+      "source": "from werkzeug.wrappers import Response"
+    },
+    {
+      "path": "src/archivebox/tests/test_cli_piping.py",
+      "line": 16,
+      "col": 1,
+      "severity": "error",
+      "code": "API001",
+      "message": "package 'pytest' is not installed in this environment",
+      "target": "",
+      "source": "import pytest"
+    },
+    {
+      "path": "src/archivebox/tests/test_cli_rerun_results.py",
+      "line": 11,
+      "col": 1,
+      "severity": "error",
+      "code": "API001",
+      "message": "package 'pytest' is not installed in this environment",
+      "target": "",
+      "source": "import pytest"
+    },
+    {
+      "path": "src/archivebox/tests/test_cli_run_1.py",
+      "line": 19,
+      "col": 1,
+      "severity": "error",
+      "code": "API001",
+      "message": "package 'pytest' is not installed in this environment",
+      "target": "",
+      "source": "import pytest"
+    },
+    {
+      "path": "src/archivebox/tests/test_cli_run_2.py",
+      "line": 12,
+      "col": 1,
+      "severity": "error",
+      "code": "API001",
+      "message": "package 'pytest' is not installed in this environment",
+      "target": "",
+      "source": "import pytest"
+    },
+    {
+      "path": "src/archivebox/tests/test_cli_run_3.py",
+      "line": 14,
+      "col": 1,
+      "severity": "error",
+      "code": "API001",
+      "message": "package 'pytest' is not installed in this environment",
+      "target": "",
+      "source": "import pytest"
+    },
+    {
+      "path": "src/archivebox/tests/test_cli_run_4.py",
+      "line": 24,
+      "col": 1,
+      "severity": "error",
+      "code": "API001",
+      "message": "package 'pytest' is not installed in this environment",
+      "target": "",
+      "source": "import pytest"
+    },
+    {
+      "path": "src/archivebox/tests/test_cli_schedule.py",
+      "line": 8,
+      "col": 1,
+      "severity": "error",
+      "code": "API001",
+      "message": "package 'pytest' is not installed in this environment",
+      "target": "",
+      "source": "import pytest"
+    },
+    {
+      "path": "src/archivebox/tests/test_cli_seed_urls.py",
+      "line": 5,
+      "col": 1,
+      "severity": "error",
+      "code": "API001",
+      "message": "package 'pytest' is not installed in this environment",
+      "target": "",
+      "source": "import pytest"
+    },
+    {
+      "path": "src/archivebox/tests/test_cli_server.py",
+      "line": 23,
+      "col": 1,
+      "severity": "error",
+      "code": "API001",
+      "message": "package 'pytest' is not installed in this environment",
+      "target": "",
+      "source": "import pytest"
+    },
+    {
+      "path": "src/archivebox/tests/test_cli_shell.py",
+      "line": 13,
+      "col": 1,
+      "severity": "error",
+      "code": "API001",
+      "message": "package 'pytest' is not installed in this environment",
+      "target": "",
+      "source": "import pytest"
+    },
+    {
+      "path": "src/archivebox/tests/test_cli_snapshot.py",
+      "line": 14,
+      "col": 1,
+      "severity": "error",
+      "code": "API001",
+      "message": "package 'pytest' is not installed in this environment",
+      "target": "",
+      "source": "import pytest"
+    },
+    {
+      "path": "src/archivebox/tests/test_cli_status.py",
+      "line": 7,
+      "col": 1,
+      "severity": "error",
+      "code": "API001",
+      "message": "package 'pytest' is not installed in this environment",
+      "target": "",
+      "source": "import pytest"
+    },
+    {
+      "path": "src/archivebox/tests/test_cli_update.py",
+      "line": 7,
+      "col": 1,
+      "severity": "error",
+      "code": "API001",
+      "message": "package 'pytest' is not installed in this environment",
+      "target": "",
+      "source": "import pytest"
+    },
+    {
+      "path": "src/archivebox/tests/test_cli_update_reindex_snapshots.py",
+      "line": 9,
+      "col": 1,
+      "severity": "error",
+      "code": "API001",
+      "message": "package 'pytest' is not installed in this environment",
+      "target": "",
+      "source": "import pytest"
+    },
+    {
+      "path": "src/archivebox/tests/test_cli_update_unattributed_outputs.py",
+      "line": 7,
+      "col": 1,
+      "severity": "error",
+      "code": "API001",
+      "message": "package 'pytest' is not installed in this environment",
+      "target": "",
+      "source": "import pytest"
+    },
+    {
+      "path": "src/archivebox/tests/test_cli_version.py",
+      "line": 16,
+      "col": 1,
+      "severity": "error",
+      "code": "API001",
+      "message": "package 'pytest' is not installed in this environment",
+      "target": "",
+      "source": "import pytest"
+    },
+    {
+      "path": "src/archivebox/tests/test_collection_dedupe.py",
+      "line": 8,
+      "col": 1,
+      "severity": "error",
+      "code": "API001",
+      "message": "package 'pytest' is not installed in this environment",
+      "target": "",
+      "source": "import pytest"
+    },
+    {
+      "path": "src/archivebox/tests/test_collection_visualizations.py",
+      "line": 3,
+      "col": 1,
+      "severity": "error",
+      "code": "API001",
+      "message": "package 'pytest' is not installed in this environment",
+      "target": "",
+      "source": "import pytest"
+    },
+    {
+      "path": "src/archivebox/tests/test_config_CRAWL_DISCOVERY_PLUGINS.py",
+      "line": 5,
+      "col": 1,
+      "severity": "error",
+      "code": "API001",
+      "message": "package 'pytest' is not installed in this environment",
+      "target": "",
+      "source": "import pytest"
+    },
+    {
+      "path": "src/archivebox/tests/test_config_DELETE_AFTER.py",
+      "line": 4,
+      "col": 1,
+      "severity": "error",
+      "code": "API001",
+      "message": "package 'pytest' is not installed in this environment",
+      "target": "",
+      "source": "import pytest"
+    },
+    {
+      "path": "src/archivebox/tests/test_config_MAX_limits.py",
+      "line": 7,
+      "col": 1,
+      "severity": "error",
+      "code": "API001",
+      "message": "package 'pytest' is not installed in this environment",
+      "target": "",
+      "source": "import pytest"
+    },
+    {
+      "path": "src/archivebox/tests/test_config_ONLY_NEW.py",
+      "line": 5,
+      "col": 1,
+      "severity": "error",
+      "code": "API001",
+      "message": "package 'pytest' is not installed in this environment",
+      "target": "",
+      "source": "import pytest"
+    },
+    {
+      "path": "src/archivebox/tests/test_config_SAVE_TITLE.py",
+      "line": 5,
+      "col": 1,
+      "severity": "error",
+      "code": "API001",
+      "message": "package 'pytest' is not installed in this environment",
+      "target": "",
+      "source": "import pytest"
+    },
+    {
+      "path": "src/archivebox/tests/test_config_URL_filters.py",
+      "line": 3,
+      "col": 1,
+      "severity": "error",
+      "code": "API001",
+      "message": "package 'pytest' is not installed in this environment",
+      "target": "",
+      "source": "import pytest"
+    },
+    {
+      "path": "src/archivebox/tests/test_config_rule_composer.py",
+      "line": 10,
+      "col": 1,
+      "severity": "error",
+      "code": "API001",
+      "message": "package 'playwright' is not installed in this environment",
+      "target": "",
+      "source": "from playwright.sync_api import expect, sync_playwright"
+    },
+    {
+      "path": "src/archivebox/tests/test_content_disposition.py",
+      "line": 9,
+      "col": 1,
+      "severity": "error",
+      "code": "API001",
+      "message": "package 'pytest' is not installed in this environment",
+      "target": "",
+      "source": "import pytest"
+    },
+    {
+      "path": "src/archivebox/tests/test_core_config.py",
+      "line": 4,
+      "col": 1,
+      "severity": "error",
+      "code": "API001",
+      "message": "package 'pytest' is not installed in this environment",
+      "target": "",
+      "source": "import pytest"
+    },
+    {
+      "path": "src/archivebox/tests/test_core_forms.py",
+      "line": 1,
+      "col": 1,
+      "severity": "error",
+      "code": "API001",
+      "message": "package 'pytest' is not installed in this environment",
+      "target": "",
+      "source": "import pytest"
+    },
+    {
+      "path": "src/archivebox/tests/test_crawl_completion_boundary.py",
+      "line": 5,
+      "col": 1,
+      "severity": "error",
+      "code": "API001",
+      "message": "package 'pytest' is not installed in this environment",
+      "target": "",
+      "source": "import pytest"
+    },
+    {
+      "path": "src/archivebox/tests/test_crawl_history.py",
+      "line": 10,
+      "col": 1,
+      "severity": "error",
+      "code": "API001",
+      "message": "package 'pytest' is not installed in this environment",
+      "target": "",
+      "source": "import pytest"
+    },
+    {
+      "path": "src/archivebox/tests/test_crawl_history.py",
+      "line": 13,
+      "col": 1,
+      "severity": "error",
+      "code": "API001",
+      "message": "package 'werkzeug' is not installed in this environment",
+      "target": "",
+      "source": "from werkzeug import Response"
+    },
+    {
+      "path": "src/archivebox/tests/test_crawl_memory_admission.py",
+      "line": 7,
+      "col": 1,
+      "severity": "error",
+      "code": "API001",
+      "message": "package 'pytest' is not installed in this environment",
+      "target": "",
+      "source": "import pytest"
+    },
+    {
+      "path": "src/archivebox/tests/test_crawl_migration_boundary.py",
+      "line": 5,
+      "col": 1,
+      "severity": "error",
+      "code": "API001",
+      "message": "package 'pytest' is not installed in this environment",
+      "target": "",
+      "source": "import pytest"
+    },
+    {
+      "path": "src/archivebox/tests/test_crawl_runner.py",
+      "line": 8,
+      "col": 1,
+      "severity": "error",
+      "code": "API001",
+      "message": "package 'pytest' is not installed in this environment",
+      "target": "",
+      "source": "import pytest"
+    },
+    {
+      "path": "src/archivebox/tests/test_crawl_runner_2.py",
+      "line": 5,
+      "col": 1,
+      "severity": "error",
+      "code": "API001",
+      "message": "package 'pytest' is not installed in this environment",
+      "target": "",
+      "source": "import pytest"
+    },
+    {
+      "path": "src/archivebox/tests/test_crawl_service.py",
+      "line": 3,
+      "col": 1,
+      "severity": "error",
+      "code": "API001",
+      "message": "package 'pytest' is not installed in this environment",
+      "target": "",
+      "source": "import pytest"
+    },
+    {
+      "path": "src/archivebox/tests/test_db_maintenance.py",
+      "line": 3,
+      "col": 1,
+      "severity": "error",
+      "code": "API001",
+      "message": "package 'pytest' is not installed in this environment",
+      "target": "",
+      "source": "import pytest"
+    },
+    {
+      "path": "src/archivebox/tests/test_deletion_drain.py",
+      "line": 9,
+      "col": 1,
+      "severity": "error",
+      "code": "API001",
+      "message": "package 'pytest' is not installed in this environment",
+      "target": "",
+      "source": "import pytest"
+    },
+    {
+      "path": "src/archivebox/tests/test_document_url_crawl.py",
+      "line": 7,
+      "col": 1,
+      "severity": "error",
+      "code": "API001",
+      "message": "package 'pytest' is not installed in this environment",
+      "target": "",
+      "source": "import pytest"
+    },
+    {
+      "path": "src/archivebox/tests/test_domain_filters.py",
+      "line": 3,
+      "col": 1,
+      "severity": "error",
+      "code": "API001",
+      "message": "package 'pytest' is not installed in this environment",
+      "target": "",
+      "source": "import pytest"
+    },
+    {
+      "path": "src/archivebox/tests/test_domain_review.py",
+      "line": 5,
+      "col": 1,
+      "severity": "error",
+      "code": "API001",
+      "message": "package 'pytest' is not installed in this environment",
+      "target": "",
+      "source": "import pytest"
+    },
+    {
+      "path": "src/archivebox/tests/test_domain_review_ui.py",
+      "line": 6,
+      "col": 1,
+      "severity": "error",
+      "code": "API001",
+      "message": "package 'pytest' is not installed in this environment",
+      "target": "",
+      "source": "import pytest"
+    },
+    {
+      "path": "src/archivebox/tests/test_domain_review_ui.py",
+      "line": 7,
+      "col": 1,
+      "severity": "error",
+      "code": "API001",
+      "message": "package 'playwright' is not installed in this environment",
+      "target": "",
+      "source": "from playwright.sync_api import expect, sync_playwright"
+    },
+    {
+      "path": "src/archivebox/tests/test_domain_wacz.py",
+      "line": 9,
+      "col": 1,
+      "severity": "error",
+      "code": "API001",
+      "message": "package 'pytest' is not installed in this environment",
+      "target": "",
+      "source": "import pytest"
+    },
+    {
+      "path": "src/archivebox/tests/test_domain_writer_reservation.py",
+      "line": 5,
+      "col": 1,
+      "severity": "error",
+      "code": "API001",
+      "message": "package 'pytest' is not installed in this environment",
+      "target": "",
+      "source": "import pytest"
+    },
+    {
+      "path": "src/archivebox/tests/test_domains.py",
+      "line": 3,
+      "col": 1,
+      "severity": "error",
+      "code": "API001",
+      "message": "package 'pytest' is not installed in this environment",
+      "target": "",
+      "source": "import pytest"
+    },
+    {
+      "path": "src/archivebox/tests/test_export_parent_order.py",
+      "line": 7,
+      "col": 1,
+      "severity": "error",
+      "code": "API001",
+      "message": "package 'pytest' is not installed in this environment",
+      "target": "",
+      "source": "import pytest"
+    },
+    {
+      "path": "src/archivebox/tests/test_export_permissions.py",
+      "line": 6,
+      "col": 1,
+      "severity": "error",
+      "code": "API001",
+      "message": "package 'pytest' is not installed in this environment",
+      "target": "",
+      "source": "import pytest"
+    },
+    {
+      "path": "src/archivebox/tests/test_export_process.py",
+      "line": 5,
+      "col": 1,
+      "severity": "error",
+      "code": "API001",
+      "message": "package 'pytest' is not installed in this environment",
+      "target": "",
+      "source": "import pytest"
+    },
+    {
+      "path": "src/archivebox/tests/test_export_tracing.py",
+      "line": 7,
+      "col": 1,
+      "severity": "error",
+      "code": "API001",
+      "message": "package 'pytest' is not installed in this environment",
+      "target": "",
+      "source": "import pytest"
+    },
+    {
+      "path": "src/archivebox/tests/test_export_tracing.py",
+      "line": 9,
+      "col": 1,
+      "severity": "error",
+      "code": "API001",
+      "message": "package 'opentelemetry' is not installed in this environment",
+      "target": "",
+      "source": "from opentelemetry.proto.collector.trace.v1.trace_service_pb2 import ExportTraceServiceRequest"
+    },
+    {
+      "path": "src/archivebox/tests/test_folder_destinations.py",
+      "line": 3,
+      "col": 1,
+      "severity": "error",
+      "code": "API001",
+      "message": "package 'pytest' is not installed in this environment",
+      "target": "",
+      "source": "import pytest"
+    },
+    {
+      "path": "src/archivebox/tests/test_folder_empty_removal.py",
+      "line": 1,
+      "col": 1,
+      "severity": "error",
+      "code": "API001",
+      "message": "package 'pytest' is not installed in this environment",
+      "target": "",
+      "source": "import pytest"
+    },
+    {
+      "path": "src/archivebox/tests/test_folder_initial_icons.py",
+      "line": 1,
+      "col": 1,
+      "severity": "error",
+      "code": "API001",
+      "message": "package 'pytest' is not installed in this environment",
+      "target": "",
+      "source": "import pytest"
+    },
+    {
+      "path": "src/archivebox/tests/test_folder_initial_icons.py",
+      "line": 3,
+      "col": 1,
+      "severity": "error",
+      "code": "API001",
+      "message": "package 'lxml' is not installed in this environment",
+      "target": "",
+      "source": "from lxml import html"
+    },
+    {
+      "path": "src/archivebox/tests/test_folder_ownership.py",
+      "line": 1,
+      "col": 1,
+      "severity": "error",
+      "code": "API001",
+      "message": "package 'pytest' is not installed in this environment",
+      "target": "",
+      "source": "import pytest"
+    },
+    {
+      "path": "src/archivebox/tests/test_folder_performance.py",
+      "line": 1,
+      "col": 1,
+      "severity": "error",
+      "code": "API001",
+      "message": "package 'pytest' is not installed in this environment",
+      "target": "",
+      "source": "import pytest"
+    },
+    {
+      "path": "src/archivebox/tests/test_folder_picker_paths.py",
+      "line": 3,
+      "col": 1,
+      "severity": "error",
+      "code": "API001",
+      "message": "package 'pytest' is not installed in this environment",
+      "target": "",
+      "source": "import pytest"
+    },
+    {
+      "path": "src/archivebox/tests/test_frozen_crawl_config.py",
+      "line": 6,
+      "col": 1,
+      "severity": "error",
+      "code": "API001",
+      "message": "package 'pytest' is not installed in this environment",
+      "target": "",
+      "source": "import pytest"
+    },
+    {
+      "path": "src/archivebox/tests/test_health_responsiveness.py",
+      "line": 6,
+      "col": 1,
+      "severity": "error",
+      "code": "API001",
+      "message": "package 'pytest' is not installed in this environment",
+      "target": "",
+      "source": "import pytest"
+    },
+    {
+      "path": "src/archivebox/tests/test_hook_result_lifecycle.py",
+      "line": 9,
+      "col": 1,
+      "severity": "error",
+      "code": "API001",
+      "message": "package 'pytest' is not installed in this environment",
+      "target": "",
+      "source": "import pytest"
+    },
+    {
+      "path": "src/archivebox/tests/test_hook_result_lifecycle.py",
+      "line": 10,
+      "col": 1,
+      "severity": "error",
+      "code": "API001",
+      "message": "package 'werkzeug' is not installed in this environment",
+      "target": "",
+      "source": "from werkzeug import Response"
+    },
+    {
+      "path": "src/archivebox/tests/test_hooks.py",
+      "line": 19,
+      "col": 1,
+      "severity": "error",
+      "code": "API001",
+      "message": "package 'pytest' is not installed in this environment",
+      "target": "",
+      "source": "import pytest"
+    },
+    {
+      "path": "src/archivebox/tests/test_http_backpressure.py",
+      "line": 12,
+      "col": 1,
+      "severity": "error",
+      "code": "API001",
+      "message": "package 'pytest' is not installed in this environment",
+      "target": "",
+      "source": "import pytest"
+    },
+    {
+      "path": "src/archivebox/tests/test_http_user_agent.py",
+      "line": 6,
+      "col": 1,
+      "severity": "error",
+      "code": "API001",
+      "message": "package 'pytest' is not installed in this environment",
+      "target": "",
+      "source": "import pytest"
+    },
+    {
+      "path": "src/archivebox/tests/test_http_user_agent.py",
+      "line": 7,
+      "col": 1,
+      "severity": "error",
+      "code": "API001",
+      "message": "package 'werkzeug' is not installed in this environment",
+      "target": "",
+      "source": "from werkzeug.wrappers import Response"
+    },
+    {
+      "path": "src/archivebox/tests/test_import_url_fields.py",
+      "line": 8,
+      "col": 1,
+      "severity": "error",
+      "code": "API001",
+      "message": "package 'pytest' is not installed in this environment",
+      "target": "",
+      "source": "import pytest"
+    },
+    {
+      "path": "src/archivebox/tests/test_importer_button_layout.py",
+      "line": 3,
+      "col": 1,
+      "severity": "error",
+      "code": "API001",
+      "message": "package 'pytest' is not installed in this environment",
+      "target": "",
+      "source": "import pytest"
+    },
+    {
+      "path": "src/archivebox/tests/test_importer_button_layout.py",
+      "line": 5,
+      "col": 1,
+      "severity": "error",
+      "code": "API001",
+      "message": "package 'playwright' is not installed in this environment",
+      "target": "",
+      "source": "from playwright.sync_api import expect, sync_playwright"
+    },
+    {
+      "path": "src/archivebox/tests/test_importer_dry_run_display.py",
+      "line": 3,
+      "col": 1,
+      "severity": "error",
+      "code": "API001",
+      "message": "package 'pytest' is not installed in this environment",
+      "target": "",
+      "source": "import pytest"
+    },
+    {
+      "path": "src/archivebox/tests/test_importer_dry_run_display.py",
+      "line": 6,
+      "col": 1,
+      "severity": "error",
+      "code": "API001",
+      "message": "package 'lxml' is not installed in this environment",
+      "target": "",
+      "source": "from lxml.html import fromstring"
+    },
+    {
+      "path": "src/archivebox/tests/test_importer_host_command.py",
+      "line": 9,
+      "col": 1,
+      "severity": "error",
+      "code": "API001",
+      "message": "package 'pytest' is not installed in this environment",
+      "target": "",
+      "source": "import pytest"
+    },
+    {
+      "path": "src/archivebox/tests/test_importer_provider_scope.py",
+      "line": 3,
+      "col": 1,
+      "severity": "error",
+      "code": "API001",
+      "message": "package 'pytest' is not installed in this environment",
+      "target": "",
+      "source": "import pytest"
+    },
+    {
+      "path": "src/archivebox/tests/test_importer_search_credential_scope.py",
+      "line": 3,
+      "col": 1,
+      "severity": "error",
+      "code": "API001",
+      "message": "package 'pytest' is not installed in this environment",
+      "target": "",
+      "source": "import pytest"
+    },
+    {
+      "path": "src/archivebox/tests/test_importer_settings_links.py",
+      "line": 3,
+      "col": 1,
+      "severity": "error",
+      "code": "API001",
+      "message": "package 'pytest' is not installed in this environment",
+      "target": "",
+      "source": "import pytest"
+    },
+    {
+      "path": "src/archivebox/tests/test_importer_source_persistence.py",
+      "line": 3,
+      "col": 1,
+      "severity": "error",
+      "code": "API001",
+      "message": "package 'pytest' is not installed in this environment",
+      "target": "",
+      "source": "import pytest"
+    },
+    {
+      "path": "src/archivebox/tests/test_importer_tag_widget.py",
+      "line": 3,
+      "col": 1,
+      "severity": "error",
+      "code": "API001",
+      "message": "package 'pytest' is not installed in this environment",
+      "target": "",
+      "source": "import pytest"
+    },
+    {
+      "path": "src/archivebox/tests/test_importers.py",
+      "line": 7,
+      "col": 1,
+      "severity": "error",
+      "code": "API001",
+      "message": "package 'pytest' is not installed in this environment",
+      "target": "",
+      "source": "import pytest"
+    },
+    {
+      "path": "src/archivebox/tests/test_importers.py",
+      "line": 969,
+      "col": 5,
+      "severity": "error",
+      "code": "API001",
+      "message": "package 'lxml' is not installed in this environment",
+      "target": "",
+      "source": "from lxml.html import fromstring"
+    },
+    {
+      "path": "src/archivebox/tests/test_importers.py",
+      "line": 1019,
+      "col": 5,
+      "severity": "error",
+      "code": "API001",
+      "message": "package 'lxml' is not installed in this environment",
+      "target": "",
+      "source": "from lxml.html import fromstring"
+    },
+    {
+      "path": "src/archivebox/tests/test_importers.py",
+      "line": 1092,
+      "col": 5,
+      "severity": "error",
+      "code": "API001",
+      "message": "package 'werkzeug' is not installed in this environment",
+      "target": "",
+      "source": "from werkzeug import Response"
+    },
+    {
+      "path": "src/archivebox/tests/test_ipv6_mapped_server.py",
+      "line": 6,
+      "col": 1,
+      "severity": "error",
+      "code": "API001",
+      "message": "package 'pytest' is not installed in this environment",
+      "target": "",
+      "source": "import pytest"
+    },
+    {
+      "path": "src/archivebox/tests/test_ipv6_runtime.py",
+      "line": 12,
+      "col": 1,
+      "severity": "error",
+      "code": "API001",
+      "message": "package 'pytest' is not installed in this environment",
+      "target": "",
+      "source": "import pytest"
+    },
+    {
+      "path": "src/archivebox/tests/test_ipv6_scoped_server.py",
+      "line": 7,
+      "col": 1,
+      "severity": "error",
+      "code": "API001",
+      "message": "package 'pytest' is not installed in this environment",
+      "target": "",
+      "source": "import pytest"
+    },
+    {
+      "path": "src/archivebox/tests/test_issue_1896.py",
+      "line": 9,
+      "col": 1,
+      "severity": "error",
+      "code": "API001",
+      "message": "package 'pytest' is not installed in this environment",
+      "target": "",
+      "source": "import pytest"
+    },
+    {
+      "path": "src/archivebox/tests/test_library.py",
+      "line": 3,
+      "col": 1,
+      "severity": "error",
+      "code": "API001",
+      "message": "package 'pytest' is not installed in this environment",
+      "target": "",
+      "source": "import pytest"
+    },
+    {
+      "path": "src/archivebox/tests/test_library.py",
+      "line": 141,
+      "col": 5,
+      "severity": "error",
+      "code": "API001",
+      "message": "package 'lxml' is not installed in this environment",
+      "target": "",
+      "source": "from lxml.html import fromstring"
+    },
+    {
+      "path": "src/archivebox/tests/test_library.py",
+      "line": 568,
+      "col": 5,
+      "severity": "error",
+      "code": "API001",
+      "message": "package 'playwright' is not installed in this environment",
+      "target": "",
+      "source": "from playwright.sync_api import sync_playwright, expect"
+    },
+    {
+      "path": "src/archivebox/tests/test_library.py",
+      "line": 616,
+      "col": 5,
+      "severity": "error",
+      "code": "API001",
+      "message": "package 'playwright' is not installed in this environment",
+      "target": "",
+      "source": "from playwright.sync_api import sync_playwright, expect"
+    },
+    {
+      "path": "src/archivebox/tests/test_library.py",
+      "line": 785,
+      "col": 5,
+      "severity": "error",
+      "code": "API001",
+      "message": "package 'playwright' is not installed in this environment",
+      "target": "",
+      "source": "from playwright.sync_api import sync_playwright, expect"
+    },
+    {
+      "path": "src/archivebox/tests/test_library.py",
+      "line": 919,
+      "col": 5,
+      "severity": "error",
+      "code": "API001",
+      "message": "package 'playwright' is not installed in this environment",
+      "target": "",
+      "source": "from playwright.sync_api import sync_playwright, expect"
+    },
+    {
+      "path": "src/archivebox/tests/test_library.py",
+      "line": 982,
+      "col": 5,
+      "severity": "error",
+      "code": "API001",
+      "message": "package 'playwright' is not installed in this environment",
+      "target": "",
+      "source": "from playwright.sync_api import sync_playwright, expect"
+    },
+    {
+      "path": "src/archivebox/tests/test_machine_models.py",
+      "line": 21,
+      "col": 1,
+      "severity": "error",
+      "code": "API001",
+      "message": "package 'pytest' is not installed in this environment",
+      "target": "",
+      "source": "import pytest"
+    },
+    {
+      "path": "src/archivebox/tests/test_machine_service.py",
+      "line": 4,
+      "col": 1,
+      "severity": "error",
+      "code": "API001",
+      "message": "package 'pytest' is not installed in this environment",
+      "target": "",
+      "source": "import pytest"
+    },
+    {
+      "path": "src/archivebox/tests/test_machine_settings_backend.py",
+      "line": 4,
+      "col": 1,
+      "severity": "error",
+      "code": "API001",
+      "message": "package 'pytest' is not installed in this environment",
+      "target": "",
+      "source": "import pytest"
+    },
+    {
+      "path": "src/archivebox/tests/test_manifest_file_count.py",
+      "line": 6,
+      "col": 1,
+      "severity": "error",
+      "code": "API001",
+      "message": "package 'pytest' is not installed in this environment",
+      "target": "",
+      "source": "import pytest"
+    },
+    {
+      "path": "src/archivebox/tests/test_manifest_path_resolution.py",
+      "line": 8,
+      "col": 1,
+      "severity": "error",
+      "code": "API001",
+      "message": "package 'pytest' is not installed in this environment",
+      "target": "",
+      "source": "import pytest"
+    },
+    {
+      "path": "src/archivebox/tests/test_memento.py",
+      "line": 9,
+      "col": 1,
+      "severity": "error",
+      "code": "API001",
+      "message": "package 'pytest' is not installed in this environment",
+      "target": "",
+      "source": "import pytest"
+    },
+    {
+      "path": "src/archivebox/tests/test_memory_observer.py",
+      "line": 12,
+      "col": 1,
+      "severity": "error",
+      "code": "API001",
+      "message": "package 'pytest' is not installed in this environment",
+      "target": "",
+      "source": "import pytest"
+    },
+    {
+      "path": "src/archivebox/tests/test_memory_observer_outer.py",
+      "line": 5,
+      "col": 1,
+      "severity": "error",
+      "code": "API001",
+      "message": "package 'pytest' is not installed in this environment",
+      "target": "",
+      "source": "import pytest"
+    },
+    {
+      "path": "src/archivebox/tests/test_meta_search_completeness.py",
+      "line": 1,
+      "col": 1,
+      "severity": "error",
+      "code": "API001",
+      "message": "package 'pytest' is not installed in this environment",
+      "target": "",
+      "source": "import pytest"
+    },
+    {
+      "path": "src/archivebox/tests/test_migrations_07_to_09.py",
+      "line": 16,
+      "col": 1,
+      "severity": "error",
+      "code": "API001",
+      "message": "package 'pytest' is not installed in this environment",
+      "target": "",
+      "source": "import pytest"
+    },
+    {
+      "path": "src/archivebox/tests/test_migrations_08_to_09.py",
+      "line": 23,
+      "col": 1,
+      "severity": "error",
+      "code": "API001",
+      "message": "package 'pytest' is not installed in this environment",
+      "target": "",
+      "source": "import pytest"
+    },
+    {
+      "path": "src/archivebox/tests/test_migrations_fresh.py",
+      "line": 8,
+      "col": 1,
+      "severity": "error",
+      "code": "API001",
+      "message": "package 'pytest' is not installed in this environment",
+      "target": "",
+      "source": "import pytest"
+    },
+    {
+      "path": "src/archivebox/tests/test_migrations_fuzz.py",
+      "line": 20,
+      "col": 1,
+      "severity": "error",
+      "code": "API001",
+      "message": "package 'pytest' is not installed in this environment",
+      "target": "",
+      "source": "import pytest"
+    },
+    {
+      "path": "src/archivebox/tests/test_misc_checks.py",
+      "line": 7,
+      "col": 1,
+      "severity": "error",
+      "code": "API001",
+      "message": "package 'pytest' is not installed in this environment",
+      "target": "",
+      "source": "import pytest"
+    },
+    {
+      "path": "src/archivebox/tests/test_model_export_streaming.py",
+      "line": 6,
+      "col": 1,
+      "severity": "error",
+      "code": "API001",
+      "message": "package 'pytest' is not installed in this environment",
+      "target": "",
+      "source": "import pytest"
+    },
+    {
+      "path": "src/archivebox/tests/test_model_export_streaming.py",
+      "line": 55,
+      "col": 5,
+      "severity": "error",
+      "code": "API001",
+      "message": "package 'playwright' is not installed in this environment",
+      "target": "",
+      "source": "from playwright.sync_api import sync_playwright"
+    },
+    {
+      "path": "src/archivebox/tests/test_model_preview.py",
+      "line": 12,
+      "col": 1,
+      "severity": "error",
+      "code": "API001",
+      "message": "package 'pytest' is not installed in this environment",
+      "target": "",
+      "source": "import pytest"
+    },
+    {
+      "path": "src/archivebox/tests/test_model_preview.py",
+      "line": 13,
+      "col": 1,
+      "severity": "error",
+      "code": "API001",
+      "message": "package 'playwright' is not installed in this environment",
+      "target": "",
+      "source": "from playwright.sync_api import expect, sync_playwright"
+    },
+    {
+      "path": "src/archivebox/tests/test_native_embedded_pages.py",
+      "line": 3,
+      "col": 1,
+      "severity": "error",
+      "code": "API001",
+      "message": "package 'pytest' is not installed in this environment",
+      "target": "",
+      "source": "import pytest"
+    },
+    {
+      "path": "src/archivebox/tests/test_native_embedded_pages.py",
+      "line": 4,
+      "col": 1,
+      "severity": "error",
+      "code": "API001",
+      "message": "package 'playwright' is not installed in this environment",
+      "target": "",
+      "source": "from playwright.sync_api import expect, sync_playwright"
+    },
+    {
+      "path": "src/archivebox/tests/test_native_feature_interfaces.py",
+      "line": 7,
+      "col": 1,
+      "severity": "error",
+      "code": "API001",
+      "message": "package 'pytest' is not installed in this environment",
+      "target": "",
+      "source": "import pytest"
+    },
+    {
+      "path": "src/archivebox/tests/test_native_feature_interfaces.py",
+      "line": 258,
+      "col": 5,
+      "severity": "error",
+      "code": "API001",
+      "message": "package 'playwright' is not installed in this environment",
+      "target": "",
+      "source": "from playwright.sync_api import sync_playwright, expect"
+    },
+    {
+      "path": "src/archivebox/tests/test_non_ascii_urls.py",
+      "line": 16,
+      "col": 1,
+      "severity": "error",
+      "code": "API001",
+      "message": "package 'pytest' is not installed in this environment",
+      "target": "",
+      "source": "import pytest"
+    },
+    {
+      "path": "src/archivebox/tests/test_opencode_provider_settings.py",
+      "line": 7,
+      "col": 1,
+      "severity": "error",
+      "code": "API001",
+      "message": "package 'pytest' is not installed in this environment",
+      "target": "",
+      "source": "import pytest"
+    },
+    {
+      "path": "src/archivebox/tests/test_opencode_provider_settings.py",
+      "line": 145,
+      "col": 5,
+      "severity": "error",
+      "code": "API001",
+      "message": "package 'playwright' is not installed in this environment",
+      "target": "",
+      "source": "from playwright.sync_api import expect, sync_playwright"
+    },
+    {
+      "path": "src/archivebox/tests/test_operator_field_ui.py",
+      "line": 6,
+      "col": 1,
+      "severity": "error",
+      "code": "API001",
+      "message": "package 'pytest' is not installed in this environment",
+      "target": "",
+      "source": "import pytest"
+    },
+    {
+      "path": "src/archivebox/tests/test_operator_field_ui.py",
+      "line": 11,
+      "col": 5,
+      "severity": "error",
+      "code": "API001",
+      "message": "package 'playwright' is not installed in this environment",
+      "target": "",
+      "source": "from playwright.sync_api import expect, sync_playwright"
+    },
+    {
+      "path": "src/archivebox/tests/test_operator_field_ui.py",
+      "line": 143,
+      "col": 5,
+      "severity": "error",
+      "code": "API001",
+      "message": "package 'playwright' is not installed in this environment",
+      "target": "",
+      "source": "from playwright.sync_api import expect, sync_playwright"
+    },
+    {
+      "path": "src/archivebox/tests/test_operator_field_ui.py",
+      "line": 182,
+      "col": 5,
+      "severity": "error",
+      "code": "API001",
+      "message": "package 'playwright' is not installed in this environment",
+      "target": "",
+      "source": "from playwright.sync_api import expect, sync_playwright"
+    },
+    {
+      "path": "src/archivebox/tests/test_operator_field_ui.py",
+      "line": 225,
+      "col": 5,
+      "severity": "error",
+      "code": "API001",
+      "message": "package 'playwright' is not installed in this environment",
+      "target": "",
+      "source": "from playwright.sync_api import sync_playwright"
+    },
+    {
+      "path": "src/archivebox/tests/test_operator_field_ui.py",
+      "line": 271,
+      "col": 5,
+      "severity": "error",
+      "code": "API001",
+      "message": "package 'playwright' is not installed in this environment",
+      "target": "",
+      "source": "from playwright.sync_api import expect, sync_playwright"
+    },
+    {
+      "path": "src/archivebox/tests/test_operator_field_ui.py",
+      "line": 351,
+      "col": 5,
+      "severity": "error",
+      "code": "API001",
+      "message": "package 'playwright' is not installed in this environment",
+      "target": "",
+      "source": "from playwright.sync_api import expect, sync_playwright"
+    },
+    {
+      "path": "src/archivebox/tests/test_operator_search.py",
+      "line": 8,
+      "col": 1,
+      "severity": "error",
+      "code": "API001",
+      "message": "package 'pytest' is not installed in this environment",
+      "target": "",
+      "source": "import pytest"
+    },
+    {
+      "path": "src/archivebox/tests/test_original_domain_replay.py",
+      "line": 10,
+      "col": 1,
+      "severity": "error",
+      "code": "API001",
+      "message": "package 'pytest' is not installed in this environment",
+      "target": "",
+      "source": "import pytest"
+    },
+    {
+      "path": "src/archivebox/tests/test_original_domain_replay.py",
+      "line": 167,
+      "col": 5,
+      "severity": "error",
+      "code": "API001",
+      "message": "package 'playwright' is not installed in this environment",
+      "target": "",
+      "source": "from playwright.sync_api import sync_playwright"
+    },
+    {
+      "path": "src/archivebox/tests/test_orm_helpers.py",
+      "line": 6,
+      "col": 1,
+      "severity": "error",
+      "code": "API001",
+      "message": "package 'pytest' is not installed in this environment",
+      "target": "",
+      "source": "import pytest"
+    },
+    {
+      "path": "src/archivebox/tests/test_osint_integrations.py",
+      "line": 7,
+      "col": 1,
+      "severity": "error",
+      "code": "API001",
+      "message": "package 'pytest' is not installed in this environment",
+      "target": "",
+      "source": "import pytest"
+    },
+    {
+      "path": "src/archivebox/tests/test_output_path_deletion.py",
+      "line": 3,
+      "col": 1,
+      "severity": "error",
+      "code": "API001",
+      "message": "package 'pytest' is not installed in this environment",
+      "target": "",
+      "source": "import pytest"
+    },
+    {
+      "path": "src/archivebox/tests/test_persona_casing.py",
+      "line": 9,
+      "col": 1,
+      "severity": "error",
+      "code": "API001",
+      "message": "package 'pytest' is not installed in this environment",
+      "target": "",
+      "source": "import pytest"
+    },
+    {
+      "path": "src/archivebox/tests/test_persona_runtime.py",
+      "line": 7,
+      "col": 1,
+      "severity": "error",
+      "code": "API001",
+      "message": "package 'pytest' is not installed in this environment",
+      "target": "",
+      "source": "import pytest"
+    },
+    {
+      "path": "src/archivebox/tests/test_persona_runtime.py",
+      "line": 736,
+      "col": 5,
+      "severity": "error",
+      "code": "API001",
+      "message": "package 'playwright' is not installed in this environment",
+      "target": "",
+      "source": "from playwright.sync_api import sync_playwright"
+    },
+    {
+      "path": "src/archivebox/tests/test_plugin_apps.py",
+      "line": 3,
+      "col": 1,
+      "severity": "error",
+      "code": "API001",
+      "message": "package 'pytest' is not installed in this environment",
+      "target": "",
+      "source": "import pytest"
+    },
+    {
+      "path": "src/archivebox/tests/test_plugin_config_widgets.py",
+      "line": 6,
+      "col": 1,
+      "severity": "error",
+      "code": "API001",
+      "message": "package 'playwright' is not installed in this environment",
+      "target": "",
+      "source": "from playwright.sync_api import expect, sync_playwright"
+    },
+    {
+      "path": "src/archivebox/tests/test_plugin_file_inventory.py",
+      "line": 8,
+      "col": 1,
+      "severity": "error",
+      "code": "API001",
+      "message": "package 'pytest' is not installed in this environment",
+      "target": "",
+      "source": "import pytest"
+    },
+    {
+      "path": "src/archivebox/tests/test_plugin_full_manifests.py",
+      "line": 3,
+      "col": 1,
+      "severity": "error",
+      "code": "API001",
+      "message": "package 'pytest' is not installed in this environment",
+      "target": "",
+      "source": "import pytest"
+    },
+    {
+      "path": "src/archivebox/tests/test_plugin_full_manifests.py",
+      "line": 68,
+      "col": 5,
+      "severity": "error",
+      "code": "API001",
+      "message": "package 'playwright' is not installed in this environment",
+      "target": "",
+      "source": "from playwright.sync_api import expect, sync_playwright"
+    },
+    {
+      "path": "src/archivebox/tests/test_plugin_full_manifests.py",
+      "line": 166,
+      "col": 5,
+      "severity": "error",
+      "code": "API001",
+      "message": "package 'playwright' is not installed in this environment",
+      "target": "",
+      "source": "from playwright.sync_api import expect, sync_playwright"
+    },
+    {
+      "path": "src/archivebox/tests/test_plugin_full_preview.py",
+      "line": 6,
+      "col": 1,
+      "severity": "error",
+      "code": "API001",
+      "message": "package 'pytest' is not installed in this environment",
+      "target": "",
+      "source": "import pytest"
+    },
+    {
+      "path": "src/archivebox/tests/test_plugin_full_preview.py",
+      "line": 66,
+      "col": 5,
+      "severity": "error",
+      "code": "API001",
+      "message": "package 'lxml' is not installed in this environment",
+      "target": "",
+      "source": "from lxml import html"
+    },
+    {
+      "path": "src/archivebox/tests/test_plugin_full_preview.py",
+      "line": 110,
+      "col": 5,
+      "severity": "error",
+      "code": "API001",
+      "message": "package 'playwright' is not installed in this environment",
+      "target": "",
+      "source": "from playwright.sync_api import sync_playwright"
+    },
+    {
+      "path": "src/archivebox/tests/test_plugin_full_preview.py",
+      "line": 178,
+      "col": 5,
+      "severity": "error",
+      "code": "API001",
+      "message": "package 'playwright' is not installed in this environment",
+      "target": "",
+      "source": "from playwright.sync_api import expect, sync_playwright"
+    },
+    {
+      "path": "src/archivebox/tests/test_plugin_metadata_contract.py",
+      "line": 3,
+      "col": 1,
+      "severity": "error",
+      "code": "API001",
+      "message": "package 'pytest' is not installed in this environment",
+      "target": "",
+      "source": "import pytest"
+    },
+    {
+      "path": "src/archivebox/tests/test_plugin_replay_capabilities.py",
+      "line": 5,
+      "col": 1,
+      "severity": "error",
+      "code": "API001",
+      "message": "package 'pytest' is not installed in this environment",
+      "target": "",
+      "source": "import pytest"
+    },
+    {
+      "path": "src/archivebox/tests/test_plugin_replay_metadata.py",
+      "line": 8,
+      "col": 1,
+      "severity": "error",
+      "code": "API001",
+      "message": "package 'pytest' is not installed in this environment",
+      "target": "",
+      "source": "import pytest"
+    },
+    {
+      "path": "src/archivebox/tests/test_plugin_services.py",
+      "line": 7,
+      "col": 1,
+      "severity": "error",
+      "code": "API001",
+      "message": "package 'pytest' is not installed in this environment",
+      "target": "",
+      "source": "import pytest"
+    },
+    {
+      "path": "src/archivebox/tests/test_plugin_settings_navigation.py",
+      "line": 3,
+      "col": 1,
+      "severity": "error",
+      "code": "API001",
+      "message": "package 'playwright' is not installed in this environment",
+      "target": "",
+      "source": "from playwright.sync_api import expect, sync_playwright"
+    },
+    {
+      "path": "src/archivebox/tests/test_plugin_template_results.py",
+      "line": 3,
+      "col": 1,
+      "severity": "error",
+      "code": "API001",
+      "message": "package 'pytest' is not installed in this environment",
+      "target": "",
+      "source": "import pytest"
+    },
+    {
+      "path": "src/archivebox/tests/test_postgres_backend.py",
+      "line": 23,
+      "col": 1,
+      "severity": "error",
+      "code": "API001",
+      "message": "package 'pytest' is not installed in this environment",
+      "target": "",
+      "source": "import pytest"
+    },
+    {
+      "path": "src/archivebox/tests/test_private_file_streaming.py",
+      "line": 10,
+      "col": 1,
+      "severity": "error",
+      "code": "API001",
+      "message": "package 'pytest' is not installed in this environment",
+      "target": "",
+      "source": "import pytest"
+    },
+    {
+      "path": "src/archivebox/tests/test_process_cleanup.py",
+      "line": 9,
+      "col": 1,
+      "severity": "error",
+      "code": "API001",
+      "message": "package 'pytest' is not installed in this environment",
+      "target": "",
+      "source": "import pytest"
+    },
+    {
+      "path": "src/archivebox/tests/test_process_poll_metadata.py",
+      "line": 7,
+      "col": 1,
+      "severity": "error",
+      "code": "API001",
+      "message": "package 'pytest' is not installed in this environment",
+      "target": "",
+      "source": "import pytest"
+    },
+    {
+      "path": "src/archivebox/tests/test_process_runtime_paths.py",
+      "line": 4,
+      "col": 1,
+      "severity": "error",
+      "code": "API001",
+      "message": "package 'pytest' is not installed in this environment",
+      "target": "",
+      "source": "import pytest"
+    },
+    {
+      "path": "src/archivebox/tests/test_process_service.py",
+      "line": 1,
+      "col": 1,
+      "severity": "error",
+      "code": "API001",
+      "message": "package 'pytest' is not installed in this environment",
+      "target": "",
+      "source": "import pytest"
+    },
+    {
+      "path": "src/archivebox/tests/test_progress_archive_size.py",
+      "line": 4,
+      "col": 1,
+      "severity": "error",
+      "code": "API001",
+      "message": "package 'pytest' is not installed in this environment",
+      "target": "",
+      "source": "import pytest"
+    },
+    {
+      "path": "src/archivebox/tests/test_progress_archive_size.py",
+      "line": 75,
+      "col": 5,
+      "severity": "error",
+      "code": "API001",
+      "message": "package 'playwright' is not installed in this environment",
+      "target": "",
+      "source": "from playwright.sync_api import expect, sync_playwright"
+    },
+    {
+      "path": "src/archivebox/tests/test_progress_crawl_summary.py",
+      "line": 5,
+      "col": 1,
+      "severity": "error",
+      "code": "API001",
+      "message": "package 'pytest' is not installed in this environment",
+      "target": "",
+      "source": "import pytest"
+    },
+    {
+      "path": "src/archivebox/tests/test_proof_previews.py",
+      "line": 10,
+      "col": 1,
+      "severity": "error",
+      "code": "API001",
+      "message": "package 'pytest' is not installed in this environment",
+      "target": "",
+      "source": "import pytest"
+    },
+    {
+      "path": "src/archivebox/tests/test_proof_previews.py",
+      "line": 12,
+      "col": 1,
+      "severity": "error",
+      "code": "API001",
+      "message": "package 'playwright' is not installed in this environment",
+      "target": "",
+      "source": "from playwright.sync_api import sync_playwright"
+    },
+    {
+      "path": "src/archivebox/tests/test_provider_plugin_config_ui.py",
+      "line": 8,
+      "col": 1,
+      "severity": "error",
+      "code": "API001",
+      "message": "package 'playwright' is not installed in this environment",
+      "target": "",
+      "source": "from playwright.sync_api import expect, sync_playwright"
+    },
+    {
+      "path": "src/archivebox/tests/test_provider_plugin_replay.py",
+      "line": 13,
+      "col": 1,
+      "severity": "error",
+      "code": "API001",
+      "message": "package 'pytest' is not installed in this environment",
+      "target": "",
+      "source": "import pytest"
+    },
+    {
+      "path": "src/archivebox/tests/test_provider_plugin_replay.py",
+      "line": 15,
+      "col": 1,
+      "severity": "error",
+      "code": "API001",
+      "message": "package 'playwright' is not installed in this environment",
+      "target": "",
+      "source": "from playwright.sync_api import Error as PlaywrightError, expect, sync_playwright"
+    },
+    {
+      "path": "src/archivebox/tests/test_public_folders.py",
+      "line": 1,
+      "col": 1,
+      "severity": "error",
+      "code": "API001",
+      "message": "package 'pytest' is not installed in this environment",
+      "target": "",
+      "source": "import pytest"
+    },
+    {
+      "path": "src/archivebox/tests/test_public_page_index_migration.py",
+      "line": 5,
+      "col": 1,
+      "severity": "error",
+      "code": "API001",
+      "message": "package 'pytest' is not installed in this environment",
+      "target": "",
+      "source": "import pytest"
+    },
+    {
+      "path": "src/archivebox/tests/test_public_page_ordering.py",
+      "line": 5,
+      "col": 1,
+      "severity": "error",
+      "code": "API001",
+      "message": "package 'pytest' is not installed in this environment",
+      "target": "",
+      "source": "import pytest"
+    },
+    {
+      "path": "src/archivebox/tests/test_public_search_browsing.py",
+      "line": 4,
+      "col": 1,
+      "severity": "error",
+      "code": "API001",
+      "message": "package 'pytest' is not installed in this environment",
+      "target": "",
+      "source": "import pytest"
+    },
+    {
+      "path": "src/archivebox/tests/test_public_search_browsing.py",
+      "line": 60,
+      "col": 5,
+      "severity": "error",
+      "code": "API001",
+      "message": "package 'lxml' is not installed in this environment",
+      "target": "",
+      "source": "from lxml import html"
+    },
+    {
+      "path": "src/archivebox/tests/test_public_url_search_pagination.py",
+      "line": 3,
+      "col": 1,
+      "severity": "error",
+      "code": "API001",
+      "message": "package 'pytest' is not installed in this environment",
+      "target": "",
+      "source": "import pytest"
+    },
+    {
+      "path": "src/archivebox/tests/test_readability_wacz_runner.py",
+      "line": 7,
+      "col": 1,
+      "severity": "error",
+      "code": "API001",
+      "message": "package 'pytest' is not installed in this environment",
+      "target": "",
+      "source": "import pytest"
+    },
+    {
+      "path": "src/archivebox/tests/test_record_pickers.py",
+      "line": 1,
+      "col": 1,
+      "severity": "error",
+      "code": "API001",
+      "message": "package 'pytest' is not installed in this environment",
+      "target": "",
+      "source": "import pytest"
+    },
+    {
+      "path": "src/archivebox/tests/test_record_pickers.py",
+      "line": 51,
+      "col": 5,
+      "severity": "error",
+      "code": "API001",
+      "message": "package 'playwright' is not installed in this environment",
+      "target": "",
+      "source": "from playwright.sync_api import expect, sync_playwright"
+    },
+    {
+      "path": "src/archivebox/tests/test_record_pickers.py",
+      "line": 97,
+      "col": 5,
+      "severity": "error",
+      "code": "API001",
+      "message": "package 'playwright' is not installed in this environment",
+      "target": "",
+      "source": "from playwright.sync_api import expect, sync_playwright"
+    },
+    {
+      "path": "src/archivebox/tests/test_record_pickers.py",
+      "line": 215,
+      "col": 5,
+      "severity": "error",
+      "code": "API001",
+      "message": "package 'playwright' is not installed in this environment",
+      "target": "",
+      "source": "from playwright.sync_api import expect, sync_playwright"
+    },
+    {
+      "path": "src/archivebox/tests/test_recursive_crawl_2.py",
+      "line": 8,
+      "col": 1,
+      "severity": "error",
+      "code": "API001",
+      "message": "package 'pytest' is not installed in this environment",
+      "target": "",
+      "source": "import pytest"
+    },
+    {
+      "path": "src/archivebox/tests/test_recursive_crawl_3.py",
+      "line": 8,
+      "col": 1,
+      "severity": "error",
+      "code": "API001",
+      "message": "package 'pytest' is not installed in this environment",
+      "target": "",
+      "source": "import pytest"
+    },
+    {
+      "path": "src/archivebox/tests/test_redirected_resource_replay.py",
+      "line": 10,
+      "col": 1,
+      "severity": "error",
+      "code": "API001",
+      "message": "package 'pytest' is not installed in this environment",
+      "target": "",
+      "source": "import pytest"
+    },
+    {
+      "path": "src/archivebox/tests/test_redirected_resource_replay.py",
+      "line": 11,
+      "col": 1,
+      "severity": "error",
+      "code": "API001",
+      "message": "package 'playwright' is not installed in this environment",
+      "target": "",
+      "source": "from playwright.sync_api import sync_playwright"
+    },
+    {
+      "path": "src/archivebox/tests/test_release_source_fingerprint.py",
+      "line": 8,
+      "col": 1,
+      "severity": "error",
+      "code": "API001",
+      "message": "package 'pytest' is not installed in this environment",
+      "target": "",
+      "source": "import pytest"
+    },
+    {
+      "path": "src/archivebox/tests/test_release_workflow.py",
+      "line": 9,
+      "col": 1,
+      "severity": "error",
+      "code": "API001",
+      "message": "package 'pytest' is not installed in this environment",
+      "target": "",
+      "source": "import pytest"
+    },
+    {
+      "path": "src/archivebox/tests/test_replay_admission.py",
+      "line": 3,
+      "col": 1,
+      "severity": "error",
+      "code": "API001",
+      "message": "package 'pytest' is not installed in this environment",
+      "target": "",
+      "source": "import pytest"
+    },
+    {
+      "path": "src/archivebox/tests/test_replay_asset_cache.py",
+      "line": 8,
+      "col": 1,
+      "severity": "error",
+      "code": "API001",
+      "message": "package 'pytest' is not installed in this environment",
+      "target": "",
+      "source": "import pytest"
+    },
+    {
+      "path": "src/archivebox/tests/test_replay_browser_cache.py",
+      "line": 13,
+      "col": 1,
+      "severity": "error",
+      "code": "API001",
+      "message": "package 'pytest' is not installed in this environment",
+      "target": "",
+      "source": "import pytest"
+    },
+    {
+      "path": "src/archivebox/tests/test_replay_browser_cache.py",
+      "line": 15,
+      "col": 1,
+      "severity": "error",
+      "code": "API001",
+      "message": "package 'playwright' is not installed in this environment",
+      "target": "",
+      "source": "from playwright.sync_api import sync_playwright"
+    },
+    {
+      "path": "src/archivebox/tests/test_replay_crawler_hints.py",
+      "line": 7,
+      "col": 1,
+      "severity": "error",
+      "code": "API001",
+      "message": "package 'pytest' is not installed in this environment",
+      "target": "",
+      "source": "import pytest"
+    },
+    {
+      "path": "src/archivebox/tests/test_replay_page_metadata.py",
+      "line": 8,
+      "col": 1,
+      "severity": "error",
+      "code": "API001",
+      "message": "package 'pytest' is not installed in this environment",
+      "target": "",
+      "source": "import pytest"
+    },
+    {
+      "path": "src/archivebox/tests/test_replay_page_metadata.py",
+      "line": 9,
+      "col": 1,
+      "severity": "error",
+      "code": "API001",
+      "message": "package 'lxml' is not installed in this environment",
+      "target": "",
+      "source": "from lxml.html import fromstring"
+    },
+    {
+      "path": "src/archivebox/tests/test_replay_phase_timing.py",
+      "line": 10,
+      "col": 1,
+      "severity": "error",
+      "code": "API001",
+      "message": "package 'pytest' is not installed in this environment",
+      "target": "",
+      "source": "import pytest"
+    },
+    {
+      "path": "src/archivebox/tests/test_replay_query_memory.py",
+      "line": 9,
+      "col": 1,
+      "severity": "error",
+      "code": "API001",
+      "message": "package 'pytest' is not installed in this environment",
+      "target": "",
+      "source": "import pytest"
+    },
+    {
+      "path": "src/archivebox/tests/test_replay_ranges.py",
+      "line": 9,
+      "col": 1,
+      "severity": "error",
+      "code": "API001",
+      "message": "package 'pytest' is not installed in this environment",
+      "target": "",
+      "source": "import pytest"
+    },
+    {
+      "path": "src/archivebox/tests/test_replay_ranges.py",
+      "line": 11,
+      "col": 1,
+      "severity": "error",
+      "code": "API001",
+      "message": "package 'playwright' is not installed in this environment",
+      "target": "",
+      "source": "from playwright.sync_api import sync_playwright"
+    },
+    {
+      "path": "src/archivebox/tests/test_replay_storage.py",
+      "line": 8,
+      "col": 1,
+      "severity": "error",
+      "code": "API001",
+      "message": "package 'pytest' is not installed in this environment",
+      "target": "",
+      "source": "import pytest"
+    },
+    {
+      "path": "src/archivebox/tests/test_replay_storage.py",
+      "line": 9,
+      "col": 1,
+      "severity": "error",
+      "code": "API001",
+      "message": "package 'playwright' is not installed in this environment",
+      "target": "",
+      "source": "from playwright.sync_api import sync_playwright"
+    },
+    {
+      "path": "src/archivebox/tests/test_request_activity.py",
+      "line": 8,
+      "col": 1,
+      "severity": "error",
+      "code": "API001",
+      "message": "package 'pytest' is not installed in this environment",
+      "target": "",
+      "source": "import pytest"
+    },
+    {
+      "path": "src/archivebox/tests/test_request_activity_websocket.py",
+      "line": 5,
+      "col": 1,
+      "severity": "error",
+      "code": "API001",
+      "message": "package 'pytest' is not installed in this environment",
+      "target": "",
+      "source": "import pytest"
+    },
+    {
+      "path": "src/archivebox/tests/test_request_output_manifests.py",
+      "line": 6,
+      "col": 1,
+      "severity": "error",
+      "code": "API001",
+      "message": "package 'pytest' is not installed in this environment",
+      "target": "",
+      "source": "import pytest"
+    },
+    {
+      "path": "src/archivebox/tests/test_responsive_image_replay.py",
+      "line": 11,
+      "col": 1,
+      "severity": "error",
+      "code": "API001",
+      "message": "package 'pytest' is not installed in this environment",
+      "target": "",
+      "source": "import pytest"
+    },
+    {
+      "path": "src/archivebox/tests/test_responsive_image_replay.py",
+      "line": 12,
+      "col": 1,
+      "severity": "error",
+      "code": "API001",
+      "message": "package 'playwright' is not installed in this environment",
+      "target": "",
+      "source": "from playwright.sync_api import sync_playwright"
+    },
+    {
+      "path": "src/archivebox/tests/test_rule_tag_editor.py",
+      "line": 5,
+      "col": 1,
+      "severity": "error",
+      "code": "API001",
+      "message": "package 'pytest' is not installed in this environment",
+      "target": "",
+      "source": "import pytest"
+    },
+    {
+      "path": "src/archivebox/tests/test_rules_routes.py",
+      "line": 5,
+      "col": 1,
+      "severity": "error",
+      "code": "API001",
+      "message": "package 'pytest' is not installed in this environment",
+      "target": "",
+      "source": "import pytest"
+    },
+    {
+      "path": "src/archivebox/tests/test_runner_deletion.py",
+      "line": 8,
+      "col": 1,
+      "severity": "error",
+      "code": "API001",
+      "message": "package 'pytest' is not installed in this environment",
+      "target": "",
+      "source": "import pytest"
+    },
+    {
+      "path": "src/archivebox/tests/test_runner_query_budget.py",
+      "line": 5,
+      "col": 1,
+      "severity": "error",
+      "code": "API001",
+      "message": "package 'pytest' is not installed in this environment",
+      "target": "",
+      "source": "import pytest"
+    },
+    {
+      "path": "src/archivebox/tests/test_runner_watch.py",
+      "line": 9,
+      "col": 1,
+      "severity": "error",
+      "code": "API001",
+      "message": "package 'pytest' is not installed in this environment",
+      "target": "",
+      "source": "import pytest"
+    },
+    {
+      "path": "src/archivebox/tests/test_runtime_logging.py",
+      "line": 14,
+      "col": 1,
+      "severity": "error",
+      "code": "API001",
+      "message": "package 'pytest' is not installed in this environment",
+      "target": "",
+      "source": "import pytest"
+    },
+    {
+      "path": "src/archivebox/tests/test_saved_html_resources.py",
+      "line": 13,
+      "col": 1,
+      "severity": "error",
+      "code": "API001",
+      "message": "package 'pytest' is not installed in this environment",
+      "target": "",
+      "source": "import pytest"
+    },
+    {
+      "path": "src/archivebox/tests/test_saved_html_resources.py",
+      "line": 15,
+      "col": 1,
+      "severity": "error",
+      "code": "API001",
+      "message": "package 'playwright' is not installed in this environment",
+      "target": "",
+      "source": "from playwright.sync_api import expect, sync_playwright"
+    },
+    {
+      "path": "src/archivebox/tests/test_schedule_presets.py",
+      "line": 5,
+      "col": 1,
+      "severity": "error",
+      "code": "API001",
+      "message": "package 'pytest' is not installed in this environment",
+      "target": "",
+      "source": "import pytest"
+    },
+    {
+      "path": "src/archivebox/tests/test_scheduled_recursive_seeds.py",
+      "line": 7,
+      "col": 1,
+      "severity": "error",
+      "code": "API001",
+      "message": "package 'pytest' is not installed in this environment",
+      "target": "",
+      "source": "import pytest"
+    },
+    {
+      "path": "src/archivebox/tests/test_scheduler_queued_crawl_lookup.py",
+      "line": 6,
+      "col": 1,
+      "severity": "error",
+      "code": "API001",
+      "message": "package 'pytest' is not installed in this environment",
+      "target": "",
+      "source": "import pytest"
+    },
+    {
+      "path": "src/archivebox/tests/test_search.py",
+      "line": 12,
+      "col": 1,
+      "severity": "error",
+      "code": "API001",
+      "message": "package 'pytest' is not installed in this environment",
+      "target": "",
+      "source": "import pytest"
+    },
+    {
+      "path": "src/archivebox/tests/test_search_browsing.py",
+      "line": 4,
+      "col": 1,
+      "severity": "error",
+      "code": "API001",
+      "message": "package 'pytest' is not installed in this environment",
+      "target": "",
+      "source": "import pytest"
+    },
+    {
+      "path": "src/archivebox/tests/test_search_browsing_ui.py",
+      "line": 4,
+      "col": 1,
+      "severity": "error",
+      "code": "API001",
+      "message": "package 'pytest' is not installed in this environment",
+      "target": "",
+      "source": "import pytest"
+    },
+    {
+      "path": "src/archivebox/tests/test_search_browsing_ui.py",
+      "line": 10,
+      "col": 5,
+      "severity": "error",
+      "code": "API001",
+      "message": "package 'playwright' is not installed in this environment",
+      "target": "",
+      "source": "from playwright.sync_api import expect, sync_playwright"
+    },
+    {
+      "path": "src/archivebox/tests/test_search_domain_priority.py",
+      "line": 3,
+      "col": 1,
+      "severity": "error",
+      "code": "API001",
+      "message": "package 'pytest' is not installed in this environment",
+      "target": "",
+      "source": "import pytest"
+    },
+    {
+      "path": "src/archivebox/tests/test_search_filter_preparation.py",
+      "line": 3,
+      "col": 1,
+      "severity": "error",
+      "code": "API001",
+      "message": "package 'pytest' is not installed in this environment",
+      "target": "",
+      "source": "import pytest"
+    },
+    {
+      "path": "src/archivebox/tests/test_search_providers.py",
+      "line": 8,
+      "col": 1,
+      "severity": "error",
+      "code": "API001",
+      "message": "package 'pytest' is not installed in this environment",
+      "target": "",
+      "source": "import pytest"
+    },
+    {
+      "path": "src/archivebox/tests/test_search_rank_alias.py",
+      "line": 3,
+      "col": 1,
+      "severity": "error",
+      "code": "API001",
+      "message": "package 'pytest' is not installed in this environment",
+      "target": "",
+      "source": "import pytest"
+    },
+    {
+      "path": "src/archivebox/tests/test_search_render_completion_ui.py",
+      "line": 4,
+      "col": 1,
+      "severity": "error",
+      "code": "API001",
+      "message": "package 'pytest' is not installed in this environment",
+      "target": "",
+      "source": "import pytest"
+    },
+    {
+      "path": "src/archivebox/tests/test_search_render_completion_ui.py",
+      "line": 9,
+      "col": 5,
+      "severity": "error",
+      "code": "API001",
+      "message": "package 'playwright' is not installed in this environment",
+      "target": "",
+      "source": "from playwright.sync_api import expect, sync_playwright"
+    },
+    {
+      "path": "src/archivebox/tests/test_search_selection_ui.py",
+      "line": 6,
+      "col": 1,
+      "severity": "error",
+      "code": "API001",
+      "message": "package 'pytest' is not installed in this environment",
+      "target": "",
+      "source": "import pytest"
+    },
+    {
+      "path": "src/archivebox/tests/test_search_selection_ui.py",
+      "line": 12,
+      "col": 5,
+      "severity": "error",
+      "code": "API001",
+      "message": "package 'playwright' is not installed in this environment",
+      "target": "",
+      "source": "from playwright.sync_api import expect, sync_playwright"
+    },
+    {
+      "path": "src/archivebox/tests/test_search_url_mode.py",
+      "line": 3,
+      "col": 1,
+      "severity": "error",
+      "code": "API001",
+      "message": "package 'pytest' is not installed in this environment",
+      "target": "",
+      "source": "import pytest"
+    },
+    {
+      "path": "src/archivebox/tests/test_sentry_plugin.py",
+      "line": 16,
+      "col": 1,
+      "severity": "error",
+      "code": "API001",
+      "message": "package 'pytest' is not installed in this environment",
+      "target": "",
+      "source": "import pytest"
+    },
+    {
+      "path": "src/archivebox/tests/test_sentry_plugin.py",
+      "line": 18,
+      "col": 1,
+      "severity": "error",
+      "code": "API001",
+      "message": "package 'playwright' is not installed in this environment",
+      "target": "",
+      "source": "from playwright.sync_api import expect, sync_playwright"
+    },
+    {
+      "path": "src/archivebox/tests/test_sentry_plugin.py",
+      "line": 19,
+      "col": 1,
+      "severity": "error",
+      "code": "API001",
+      "message": "package 'opentelemetry' is not installed in this environment",
+      "target": "",
+      "source": "from opentelemetry.proto.collector.trace.v1.trace_service_pb2 import ExportTraceServiceRequest"
+    },
+    {
+      "path": "src/archivebox/tests/test_sentry_plugin.py",
+      "line": 234,
+      "col": 5,
+      "severity": "error",
+      "code": "API001",
+      "message": "package 'lxml' is not installed in this environment",
+      "target": "",
+      "source": "from lxml import html"
+    },
+    {
+      "path": "src/archivebox/tests/test_serve_static.py",
+      "line": 3,
+      "col": 1,
+      "severity": "error",
+      "code": "API001",
+      "message": "package 'pytest' is not installed in this environment",
+      "target": "",
+      "source": "import pytest"
+    },
+    {
+      "path": "src/archivebox/tests/test_serve_static.py",
+      "line": 124,
+      "col": 5,
+      "severity": "error",
+      "code": "API001",
+      "message": "package 'playwright' is not installed in this environment",
+      "target": "",
+      "source": "from playwright.sync_api import sync_playwright"
+    },
+    {
+      "path": "src/archivebox/tests/test_server_security_browser.py",
+      "line": 17,
+      "col": 1,
+      "severity": "error",
+      "code": "API001",
+      "message": "package 'pytest' is not installed in this environment",
+      "target": "",
+      "source": "import pytest"
+    },
+    {
+      "path": "src/archivebox/tests/test_server_streaming_memory.py",
+      "line": 12,
+      "col": 1,
+      "severity": "error",
+      "code": "API001",
+      "message": "package 'pytest' is not installed in this environment",
+      "target": "",
+      "source": "import pytest"
+    },
+    {
+      "path": "src/archivebox/tests/test_settings_presentation.py",
+      "line": 6,
+      "col": 1,
+      "severity": "error",
+      "code": "API001",
+      "message": "package 'playwright' is not installed in this environment",
+      "target": "",
+      "source": "from playwright.sync_api import expect, sync_playwright"
+    },
+    {
+      "path": "src/archivebox/tests/test_settings_review_regressions.py",
+      "line": 3,
+      "col": 1,
+      "severity": "error",
+      "code": "API001",
+      "message": "package 'playwright' is not installed in this environment",
+      "target": "",
+      "source": "from playwright.sync_api import expect, sync_playwright"
+    },
+    {
+      "path": "src/archivebox/tests/test_settings_sidebar_scroll.py",
+      "line": 5,
+      "col": 1,
+      "severity": "error",
+      "code": "API001",
+      "message": "package 'pytest' is not installed in this environment",
+      "target": "",
+      "source": "import pytest"
+    },
+    {
+      "path": "src/archivebox/tests/test_settings_sidebar_scroll.py",
+      "line": 7,
+      "col": 1,
+      "severity": "error",
+      "code": "API001",
+      "message": "package 'playwright' is not installed in this environment",
+      "target": "",
+      "source": "from playwright.sync_api import expect, sync_playwright"
+    },
+    {
+      "path": "src/archivebox/tests/test_settings_stream.py",
+      "line": 3,
+      "col": 1,
+      "severity": "error",
+      "code": "API001",
+      "message": "package 'pytest' is not installed in this environment",
+      "target": "",
+      "source": "import pytest"
+    },
+    {
+      "path": "src/archivebox/tests/test_settings_stream.py",
+      "line": 9,
+      "col": 1,
+      "severity": "error",
+      "code": "API001",
+      "message": "package 'lxml' is not installed in this environment",
+      "target": "",
+      "source": "from lxml import html"
+    },
+    {
+      "path": "src/archivebox/tests/test_shutdown_util.py",
+      "line": 232,
+      "col": 5,
+      "severity": "error",
+      "code": "API001",
+      "message": "package 'pytest' is not installed in this environment",
+      "target": "",
+      "source": "import pytest"
+    },
+    {
+      "path": "src/archivebox/tests/test_sidebar_drag_dwell.py",
+      "line": 4,
+      "col": 1,
+      "severity": "error",
+      "code": "API001",
+      "message": "package 'pytest' is not installed in this environment",
+      "target": "",
+      "source": "import pytest"
+    },
+    {
+      "path": "src/archivebox/tests/test_sidebar_drag_dwell.py",
+      "line": 5,
+      "col": 1,
+      "severity": "error",
+      "code": "API001",
+      "message": "package 'playwright' is not installed in this environment",
+      "target": "",
+      "source": "from playwright.sync_api import expect, sync_playwright"
+    },
+    {
+      "path": "src/archivebox/tests/test_sidebar_importers.py",
+      "line": 5,
+      "col": 1,
+      "severity": "error",
+      "code": "API001",
+      "message": "package 'pytest' is not installed in this environment",
+      "target": "",
+      "source": "import pytest"
+    },
+    {
+      "path": "src/archivebox/tests/test_sidebar_importers.py",
+      "line": 178,
+      "col": 5,
+      "severity": "error",
+      "code": "API001",
+      "message": "package 'lxml' is not installed in this environment",
+      "target": "",
+      "source": "from lxml import html"
+    },
+    {
+      "path": "src/archivebox/tests/test_sidebar_mobile_scroll.py",
+      "line": 3,
+      "col": 1,
+      "severity": "error",
+      "code": "API001",
+      "message": "package 'pytest' is not installed in this environment",
+      "target": "",
+      "source": "import pytest"
+    },
+    {
+      "path": "src/archivebox/tests/test_sidebar_mobile_scroll.py",
+      "line": 12,
+      "col": 5,
+      "severity": "error",
+      "code": "API001",
+      "message": "package 'playwright' is not installed in this environment",
+      "target": "",
+      "source": "from playwright.sync_api import expect, sync_playwright"
+    },
+    {
+      "path": "src/archivebox/tests/test_sidebar_modes.py",
+      "line": 3,
+      "col": 1,
+      "severity": "error",
+      "code": "API001",
+      "message": "package 'pytest' is not installed in this environment",
+      "target": "",
+      "source": "import pytest"
+    },
+    {
+      "path": "src/archivebox/tests/test_sidebar_modes.py",
+      "line": 86,
+      "col": 5,
+      "severity": "error",
+      "code": "API001",
+      "message": "package 'lxml' is not installed in this environment",
+      "target": "",
+      "source": "from lxml import html"
+    },
+    {
+      "path": "src/archivebox/tests/test_sidebar_modes.py",
+      "line": 132,
+      "col": 5,
+      "severity": "error",
+      "code": "API001",
+      "message": "package 'playwright' is not installed in this environment",
+      "target": "",
+      "source": "from playwright.sync_api import expect, sync_playwright"
+    },
+    {
+      "path": "src/archivebox/tests/test_sidebar_object_modes.py",
+      "line": 6,
+      "col": 1,
+      "severity": "error",
+      "code": "API001",
+      "message": "package 'pytest' is not installed in this environment",
+      "target": "",
+      "source": "import pytest"
+    },
+    {
+      "path": "src/archivebox/tests/test_sidebar_object_modes.py",
+      "line": 21,
+      "col": 5,
+      "severity": "error",
+      "code": "API001",
+      "message": "package 'playwright' is not installed in this environment",
+      "target": "",
+      "source": "from playwright.sync_api import expect, sync_playwright"
+    },
+    {
+      "path": "src/archivebox/tests/test_sidebar_performance.py",
+      "line": 5,
+      "col": 1,
+      "severity": "error",
+      "code": "API001",
+      "message": "package 'pytest' is not installed in this environment",
+      "target": "",
+      "source": "import pytest"
+    },
+    {
+      "path": "src/archivebox/tests/test_sidebar_performance.py",
+      "line": 76,
+      "col": 5,
+      "severity": "error",
+      "code": "API001",
+      "message": "package 'playwright' is not installed in this environment",
+      "target": "",
+      "source": "from playwright.sync_api import expect, sync_playwright"
+    },
+    {
+      "path": "src/archivebox/tests/test_sidebar_performance.py",
+      "line": 168,
+      "col": 5,
+      "severity": "error",
+      "code": "API001",
+      "message": "package 'playwright' is not installed in this environment",
+      "target": "",
+      "source": "from playwright.sync_api import expect, sync_playwright"
+    },
+    {
+      "path": "src/archivebox/tests/test_sidebar_performance.py",
+      "line": 338,
+      "col": 5,
+      "severity": "error",
+      "code": "API001",
+      "message": "package 'playwright' is not installed in this environment",
+      "target": "",
+      "source": "from playwright.sync_api import expect, sync_playwright"
+    },
+    {
+      "path": "src/archivebox/tests/test_sidebar_personas.py",
+      "line": 1,
+      "col": 1,
+      "severity": "error",
+      "code": "API001",
+      "message": "package 'pytest' is not installed in this environment",
+      "target": "",
+      "source": "import pytest"
+    },
+    {
+      "path": "src/archivebox/tests/test_sidebar_public_visibility.py",
+      "line": 3,
+      "col": 1,
+      "severity": "error",
+      "code": "API001",
+      "message": "package 'pytest' is not installed in this environment",
+      "target": "",
+      "source": "import pytest"
+    },
+    {
+      "path": "src/archivebox/tests/test_sidebar_schedules.py",
+      "line": 7,
+      "col": 1,
+      "severity": "error",
+      "code": "API001",
+      "message": "package 'pytest' is not installed in this environment",
+      "target": "",
+      "source": "import pytest"
+    },
+    {
+      "path": "src/archivebox/tests/test_sidebar_sort.py",
+      "line": 3,
+      "col": 1,
+      "severity": "error",
+      "code": "API001",
+      "message": "package 'pytest' is not installed in this environment",
+      "target": "",
+      "source": "import pytest"
+    },
+    {
+      "path": "src/archivebox/tests/test_site_exports.py",
+      "line": 6,
+      "col": 1,
+      "severity": "error",
+      "code": "API001",
+      "message": "package 'pytest' is not installed in this environment",
+      "target": "",
+      "source": "import pytest"
+    },
+    {
+      "path": "src/archivebox/tests/test_site_scope.py",
+      "line": 4,
+      "col": 1,
+      "severity": "error",
+      "code": "API001",
+      "message": "package 'pytest' is not installed in this environment",
+      "target": "",
+      "source": "import pytest"
+    },
+    {
+      "path": "src/archivebox/tests/test_smart_folder_relations.py",
+      "line": 3,
+      "col": 1,
+      "severity": "error",
+      "code": "API001",
+      "message": "package 'pytest' is not installed in this environment",
+      "target": "",
+      "source": "import pytest"
+    },
+    {
+      "path": "src/archivebox/tests/test_smart_folder_relations.py",
+      "line": 70,
+      "col": 5,
+      "severity": "error",
+      "code": "API001",
+      "message": "package 'playwright' is not installed in this environment",
+      "target": "",
+      "source": "from playwright.sync_api import expect, sync_playwright"
+    },
+    {
+      "path": "src/archivebox/tests/test_smart_folders.py",
+      "line": 1,
+      "col": 1,
+      "severity": "error",
+      "code": "API001",
+      "message": "package 'pytest' is not installed in this environment",
+      "target": "",
+      "source": "import pytest"
+    },
+    {
+      "path": "src/archivebox/tests/test_smart_folders.py",
+      "line": 281,
+      "col": 5,
+      "severity": "error",
+      "code": "API001",
+      "message": "package 'playwright' is not installed in this environment",
+      "target": "",
+      "source": "from playwright.sync_api import sync_playwright, expect"
+    },
+    {
+      "path": "src/archivebox/tests/test_smart_folders.py",
+      "line": 463,
+      "col": 5,
+      "severity": "error",
+      "code": "API001",
+      "message": "package 'playwright' is not installed in this environment",
+      "target": "",
+      "source": "from playwright.sync_api import sync_playwright, expect"
+    },
+    {
+      "path": "src/archivebox/tests/test_smart_folders.py",
+      "line": 592,
+      "col": 5,
+      "severity": "error",
+      "code": "API001",
+      "message": "package 'playwright' is not installed in this environment",
+      "target": "",
+      "source": "from playwright.sync_api import sync_playwright, expect"
+    },
+    {
+      "path": "src/archivebox/tests/test_smart_folders.py",
+      "line": 735,
+      "col": 5,
+      "severity": "error",
+      "code": "API001",
+      "message": "package 'playwright' is not installed in this environment",
+      "target": "",
+      "source": "from playwright.sync_api import expect, sync_playwright"
+    },
+    {
+      "path": "src/archivebox/tests/test_snapshot_accessibility.py",
+      "line": 9,
+      "col": 1,
+      "severity": "error",
+      "code": "API001",
+      "message": "package 'pytest' is not installed in this environment",
+      "target": "",
+      "source": "import pytest"
+    },
+    {
+      "path": "src/archivebox/tests/test_snapshot_accessibility.py",
+      "line": 10,
+      "col": 1,
+      "severity": "error",
+      "code": "API001",
+      "message": "package 'lxml' is not installed in this environment",
+      "target": "",
+      "source": "from lxml.html import fromstring"
+    },
+    {
+      "path": "src/archivebox/tests/test_snapshot_accessibility.py",
+      "line": 204,
+      "col": 5,
+      "severity": "error",
+      "code": "API001",
+      "message": "package 'playwright' is not installed in this environment",
+      "target": "",
+      "source": "from playwright.sync_api import sync_playwright"
+    },
+    {
+      "path": "src/archivebox/tests/test_snapshot_cancel_storage.py",
+      "line": 5,
+      "col": 1,
+      "severity": "error",
+      "code": "API001",
+      "message": "package 'pytest' is not installed in this environment",
+      "target": "",
+      "source": "import pytest"
+    },
+    {
+      "path": "src/archivebox/tests/test_snapshot_derived_cards.py",
+      "line": 5,
+      "col": 1,
+      "severity": "error",
+      "code": "API001",
+      "message": "package 'pytest' is not installed in this environment",
+      "target": "",
+      "source": "import pytest"
+    },
+    {
+      "path": "src/archivebox/tests/test_snapshot_derived_cards.py",
+      "line": 10,
+      "col": 1,
+      "severity": "error",
+      "code": "API001",
+      "message": "package 'lxml' is not installed in this environment",
+      "target": "",
+      "source": "from lxml.html import fromstring"
+    },
+    {
+      "path": "src/archivebox/tests/test_snapshot_discovery_navigation.py",
+      "line": 7,
+      "col": 1,
+      "severity": "error",
+      "code": "API001",
+      "message": "package 'pytest' is not installed in this environment",
+      "target": "",
+      "source": "import pytest"
+    },
+    {
+      "path": "src/archivebox/tests/test_snapshot_discovery_navigation.py",
+      "line": 8,
+      "col": 1,
+      "severity": "error",
+      "code": "API001",
+      "message": "package 'playwright' is not installed in this environment",
+      "target": "",
+      "source": "from playwright.sync_api import expect, sync_playwright"
+    },
+    {
+      "path": "src/archivebox/tests/test_snapshot_domains.py",
+      "line": 5,
+      "col": 1,
+      "severity": "error",
+      "code": "API001",
+      "message": "package 'pytest' is not installed in this environment",
+      "target": "",
+      "source": "import pytest"
+    },
+    {
+      "path": "src/archivebox/tests/test_snapshot_export_streaming.py",
+      "line": 10,
+      "col": 1,
+      "severity": "error",
+      "code": "API001",
+      "message": "package 'pytest' is not installed in this environment",
+      "target": "",
+      "source": "import pytest"
+    },
+    {
+      "path": "src/archivebox/tests/test_snapshot_exports.py",
+      "line": 12,
+      "col": 1,
+      "severity": "error",
+      "code": "API001",
+      "message": "package 'pytest' is not installed in this environment",
+      "target": "",
+      "source": "import pytest"
+    },
+    {
+      "path": "src/archivebox/tests/test_snapshot_exports.py",
+      "line": 157,
+      "col": 5,
+      "severity": "error",
+      "code": "API001",
+      "message": "package 'playwright' is not installed in this environment",
+      "target": "",
+      "source": "from playwright.sync_api import sync_playwright, expect"
+    },
+    {
+      "path": "src/archivebox/tests/test_snapshot_exports.py",
+      "line": 258,
+      "col": 5,
+      "severity": "error",
+      "code": "API001",
+      "message": "package 'playwright' is not installed in this environment",
+      "target": "",
+      "source": "from playwright.sync_api import sync_playwright, expect"
+    },
+    {
+      "path": "src/archivebox/tests/test_snapshot_exports.py",
+      "line": 544,
+      "col": 5,
+      "severity": "error",
+      "code": "API001",
+      "message": "package 'playwright' is not installed in this environment",
+      "target": "",
+      "source": "from playwright.sync_api import sync_playwright"
+    },
+    {
+      "path": "src/archivebox/tests/test_snapshot_file_navigation.py",
+      "line": 6,
+      "col": 1,
+      "severity": "error",
+      "code": "API001",
+      "message": "package 'pytest' is not installed in this environment",
+      "target": "",
+      "source": "import pytest"
+    },
+    {
+      "path": "src/archivebox/tests/test_snapshot_file_navigation.py",
+      "line": 7,
+      "col": 1,
+      "severity": "error",
+      "code": "API001",
+      "message": "package 'playwright' is not installed in this environment",
+      "target": "",
+      "source": "from playwright.sync_api import expect, sync_playwright"
+    },
+    {
+      "path": "src/archivebox/tests/test_snapshot_filesystem_migration.py",
+      "line": 3,
+      "col": 1,
+      "severity": "error",
+      "code": "API001",
+      "message": "package 'pytest' is not installed in this environment",
+      "target": "",
+      "source": "import pytest"
+    },
+    {
+      "path": "src/archivebox/tests/test_snapshot_filesystem_migration.py",
+      "line": 196,
+      "col": 9,
+      "severity": "error",
+      "code": "API001",
+      "message": "package 'lxml' is not installed in this environment",
+      "target": "",
+      "source": "from lxml.html import fromstring"
+    },
+    {
+      "path": "src/archivebox/tests/test_snapshot_list_tag_layout.py",
+      "line": 3,
+      "col": 1,
+      "severity": "error",
+      "code": "API001",
+      "message": "package 'pytest' is not installed in this environment",
+      "target": "",
+      "source": "import pytest"
+    },
+    {
+      "path": "src/archivebox/tests/test_snapshot_list_tag_layout.py",
+      "line": 4,
+      "col": 1,
+      "severity": "error",
+      "code": "API001",
+      "message": "package 'playwright' is not installed in this environment",
+      "target": "",
+      "source": "from playwright.sync_api import Error, expect, sync_playwright"
+    },
+    {
+      "path": "src/archivebox/tests/test_snapshot_membership_rules.py",
+      "line": 6,
+      "col": 1,
+      "severity": "error",
+      "code": "API001",
+      "message": "package 'pytest' is not installed in this environment",
+      "target": "",
+      "source": "import pytest"
+    },
+    {
+      "path": "src/archivebox/tests/test_snapshot_membership_rules.py",
+      "line": 289,
+      "col": 5,
+      "severity": "error",
+      "code": "API001",
+      "message": "package 'playwright' is not installed in this environment",
+      "target": "",
+      "source": "from playwright.sync_api import expect, sync_playwright"
+    },
+    {
+      "path": "src/archivebox/tests/test_snapshot_natural_preview_height.py",
+      "line": 8,
+      "col": 1,
+      "severity": "error",
+      "code": "API001",
+      "message": "package 'pytest' is not installed in this environment",
+      "target": "",
+      "source": "import pytest"
+    },
+    {
+      "path": "src/archivebox/tests/test_snapshot_natural_preview_height.py",
+      "line": 9,
+      "col": 1,
+      "severity": "error",
+      "code": "API001",
+      "message": "package 'playwright' is not installed in this environment",
+      "target": "",
+      "source": "from playwright.sync_api import sync_playwright"
+    },
+    {
+      "path": "src/archivebox/tests/test_snapshot_output_stacks.py",
+      "line": 10,
+      "col": 1,
+      "severity": "error",
+      "code": "API001",
+      "message": "package 'pytest' is not installed in this environment",
+      "target": "",
+      "source": "import pytest"
+    },
+    {
+      "path": "src/archivebox/tests/test_snapshot_output_stacks.py",
+      "line": 27,
+      "col": 5,
+      "severity": "error",
+      "code": "API001",
+      "message": "package 'lxml' is not installed in this environment",
+      "target": "",
+      "source": "from lxml.html import fromstring"
+    },
+    {
+      "path": "src/archivebox/tests/test_snapshot_output_stacks.py",
+      "line": 90,
+      "col": 9,
+      "severity": "error",
+      "code": "API001",
+      "message": "package 'lxml' is not installed in this environment",
+      "target": "",
+      "source": "from lxml.html import fromstring"
+    },
+    {
+      "path": "src/archivebox/tests/test_snapshot_output_stacks.py",
+      "line": 119,
+      "col": 5,
+      "severity": "error",
+      "code": "API001",
+      "message": "package 'playwright' is not installed in this environment",
+      "target": "",
+      "source": "from playwright.sync_api import expect, sync_playwright"
+    },
+    {
+      "path": "src/archivebox/tests/test_snapshot_output_stacks.py",
+      "line": 645,
+      "col": 5,
+      "severity": "error",
+      "code": "API001",
+      "message": "package 'playwright' is not installed in this environment",
+      "target": "",
+      "source": "from playwright.sync_api import sync_playwright"
+    },
+    {
+      "path": "src/archivebox/tests/test_snapshot_output_stacks.py",
+      "line": 711,
+      "col": 5,
+      "severity": "error",
+      "code": "API001",
+      "message": "package 'playwright' is not installed in this environment",
+      "target": "",
+      "source": "from playwright.sync_api import expect, sync_playwright"
+    },
+    {
+      "path": "src/archivebox/tests/test_snapshot_output_stacks.py",
+      "line": 794,
+      "col": 5,
+      "severity": "error",
+      "code": "API001",
+      "message": "package 'playwright' is not installed in this environment",
+      "target": "",
+      "source": "from playwright.sync_api import sync_playwright"
+    },
+    {
+      "path": "src/archivebox/tests/test_snapshot_output_stacks.py",
+      "line": 946,
+      "col": 5,
+      "severity": "error",
+      "code": "API001",
+      "message": "package 'playwright' is not installed in this environment",
+      "target": "",
+      "source": "from playwright.sync_api import sync_playwright"
+    },
+    {
+      "path": "src/archivebox/tests/test_snapshot_output_stacks.py",
+      "line": 980,
+      "col": 5,
+      "severity": "error",
+      "code": "API001",
+      "message": "package 'playwright' is not installed in this environment",
+      "target": "",
+      "source": "from playwright.sync_api import sync_playwright"
+    },
+    {
+      "path": "src/archivebox/tests/test_snapshot_output_stacks.py",
+      "line": 1020,
+      "col": 5,
+      "severity": "error",
+      "code": "API001",
+      "message": "package 'playwright' is not installed in this environment",
+      "target": "",
+      "source": "from playwright.sync_api import sync_playwright"
+    },
+    {
+      "path": "src/archivebox/tests/test_snapshot_output_stacks.py",
+      "line": 1078,
+      "col": 5,
+      "severity": "error",
+      "code": "API001",
+      "message": "package 'playwright' is not installed in this environment",
+      "target": "",
+      "source": "from playwright.sync_api import sync_playwright"
+    },
+    {
+      "path": "src/archivebox/tests/test_snapshot_output_stacks.py",
+      "line": 1142,
+      "col": 5,
+      "severity": "error",
+      "code": "API001",
+      "message": "package 'playwright' is not installed in this environment",
+      "target": "",
+      "source": "from playwright.sync_api import sync_playwright"
+    },
+    {
+      "path": "src/archivebox/tests/test_snapshot_output_stacks.py",
+      "line": 1206,
+      "col": 5,
+      "severity": "error",
+      "code": "API001",
+      "message": "package 'playwright' is not installed in this environment",
+      "target": "",
+      "source": "from playwright.sync_api import sync_playwright"
+    },
+    {
+      "path": "src/archivebox/tests/test_snapshot_output_stacks.py",
+      "line": 1258,
+      "col": 5,
+      "severity": "error",
+      "code": "API001",
+      "message": "package 'playwright' is not installed in this environment",
+      "target": "",
+      "source": "from playwright.sync_api import sync_playwright"
+    },
+    {
+      "path": "src/archivebox/tests/test_snapshot_output_stacks.py",
+      "line": 1552,
+      "col": 5,
+      "severity": "error",
+      "code": "API001",
+      "message": "package 'playwright' is not installed in this environment",
+      "target": "",
+      "source": "from playwright.sync_api import sync_playwright"
+    },
+    {
+      "path": "src/archivebox/tests/test_snapshot_output_stacks.py",
+      "line": 1591,
+      "col": 5,
+      "severity": "error",
+      "code": "API001",
+      "message": "package 'playwright' is not installed in this environment",
+      "target": "",
+      "source": "from playwright.sync_api import sync_playwright"
+    },
+    {
+      "path": "src/archivebox/tests/test_snapshot_output_stacks.py",
+      "line": 1663,
+      "col": 5,
+      "severity": "error",
+      "code": "API001",
+      "message": "package 'playwright' is not installed in this environment",
+      "target": "",
+      "source": "from playwright.sync_api import sync_playwright"
+    },
+    {
+      "path": "src/archivebox/tests/test_snapshot_output_stacks.py",
+      "line": 1750,
+      "col": 5,
+      "severity": "error",
+      "code": "API001",
+      "message": "package 'playwright' is not installed in this environment",
+      "target": "",
+      "source": "from playwright.sync_api import sync_playwright"
+    },
+    {
+      "path": "src/archivebox/tests/test_snapshot_output_stacks.py",
+      "line": 1809,
+      "col": 5,
+      "severity": "error",
+      "code": "API001",
+      "message": "package 'playwright' is not installed in this environment",
+      "target": "",
+      "source": "from playwright.sync_api import expect, sync_playwright"
+    },
+    {
+      "path": "src/archivebox/tests/test_snapshot_output_stacks.py",
+      "line": 1920,
+      "col": 5,
+      "severity": "error",
+      "code": "API001",
+      "message": "package 'lxml' is not installed in this environment",
+      "target": "",
+      "source": "from lxml.html import fromstring"
+    },
+    {
+      "path": "src/archivebox/tests/test_snapshot_output_stacks.py",
+      "line": 2011,
+      "col": 5,
+      "severity": "error",
+      "code": "API001",
+      "message": "package 'playwright' is not installed in this environment",
+      "target": "",
+      "source": "from playwright.sync_api import sync_playwright"
+    },
+    {
+      "path": "src/archivebox/tests/test_snapshot_output_stacks.py",
+      "line": 2047,
+      "col": 5,
+      "severity": "error",
+      "code": "API001",
+      "message": "package 'playwright' is not installed in this environment",
+      "target": "",
+      "source": "from playwright.sync_api import expect, sync_playwright"
+    },
+    {
+      "path": "src/archivebox/tests/test_snapshot_preparation.py",
+      "line": 9,
+      "col": 1,
+      "severity": "error",
+      "code": "API001",
+      "message": "package 'pytest' is not installed in this environment",
+      "target": "",
+      "source": "import pytest"
+    },
+    {
+      "path": "src/archivebox/tests/test_snapshot_provenance_scopes.py",
+      "line": 7,
+      "col": 1,
+      "severity": "error",
+      "code": "API001",
+      "message": "package 'pytest' is not installed in this environment",
+      "target": "",
+      "source": "import pytest"
+    },
+    {
+      "path": "src/archivebox/tests/test_snapshot_reader_height.py",
+      "line": 10,
+      "col": 1,
+      "severity": "error",
+      "code": "API001",
+      "message": "package 'pytest' is not installed in this environment",
+      "target": "",
+      "source": "import pytest"
+    },
+    {
+      "path": "src/archivebox/tests/test_snapshot_reader_height.py",
+      "line": 12,
+      "col": 1,
+      "severity": "error",
+      "code": "API001",
+      "message": "package 'playwright' is not installed in this environment",
+      "target": "",
+      "source": "from playwright.sync_api import sync_playwright"
+    },
+    {
+      "path": "src/archivebox/tests/test_snapshot_ref_lookup.py",
+      "line": 1,
+      "col": 1,
+      "severity": "error",
+      "code": "API001",
+      "message": "package 'pytest' is not installed in this environment",
+      "target": "",
+      "source": "import pytest"
+    },
+    {
+      "path": "src/archivebox/tests/test_snapshot_result_completion.py",
+      "line": 9,
+      "col": 1,
+      "severity": "error",
+      "code": "API001",
+      "message": "package 'pytest' is not installed in this environment",
+      "target": "",
+      "source": "import pytest"
+    },
+    {
+      "path": "src/archivebox/tests/test_snapshot_reversed_domain_migration.py",
+      "line": 6,
+      "col": 1,
+      "severity": "error",
+      "code": "API001",
+      "message": "package 'pytest' is not installed in this environment",
+      "target": "",
+      "source": "import pytest"
+    },
+    {
+      "path": "src/archivebox/tests/test_snapshot_screencast.py",
+      "line": 6,
+      "col": 1,
+      "severity": "error",
+      "code": "API001",
+      "message": "package 'pytest' is not installed in this environment",
+      "target": "",
+      "source": "import pytest"
+    },
+    {
+      "path": "src/archivebox/tests/test_snapshot_scroll_layout.py",
+      "line": 8,
+      "col": 1,
+      "severity": "error",
+      "code": "API001",
+      "message": "package 'pytest' is not installed in this environment",
+      "target": "",
+      "source": "import pytest"
+    },
+    {
+      "path": "src/archivebox/tests/test_snapshot_scroll_layout.py",
+      "line": 9,
+      "col": 1,
+      "severity": "error",
+      "code": "API001",
+      "message": "package 'playwright' is not installed in this environment",
+      "target": "",
+      "source": "from playwright.sync_api import expect, sync_playwright"
+    },
+    {
+      "path": "src/archivebox/tests/test_snapshot_seal_storage.py",
+      "line": 7,
+      "col": 1,
+      "severity": "error",
+      "code": "API001",
+      "message": "package 'pytest' is not installed in this environment",
+      "target": "",
+      "source": "import pytest"
+    },
+    {
+      "path": "src/archivebox/tests/test_snapshot_serialization.py",
+      "line": 7,
+      "col": 1,
+      "severity": "error",
+      "code": "API001",
+      "message": "package 'pytest' is not installed in this environment",
+      "target": "",
+      "source": "import pytest"
+    },
+    {
+      "path": "src/archivebox/tests/test_snapshot_service.py",
+      "line": 5,
+      "col": 1,
+      "severity": "error",
+      "code": "API001",
+      "message": "package 'pytest' is not installed in this environment",
+      "target": "",
+      "source": "import pytest"
+    },
+    {
+      "path": "src/archivebox/tests/test_snapshot_tag_id_migration.py",
+      "line": 6,
+      "col": 1,
+      "severity": "error",
+      "code": "API001",
+      "message": "package 'pytest' is not installed in this environment",
+      "target": "",
+      "source": "import pytest"
+    },
+    {
+      "path": "src/archivebox/tests/test_snapshot_url_length.py",
+      "line": 8,
+      "col": 1,
+      "severity": "error",
+      "code": "API001",
+      "message": "package 'pytest' is not installed in this environment",
+      "target": "",
+      "source": "import pytest"
+    },
+    {
+      "path": "src/archivebox/tests/test_snapshot_viewport_preview.py",
+      "line": 6,
+      "col": 1,
+      "severity": "error",
+      "code": "API001",
+      "message": "package 'pytest' is not installed in this environment",
+      "target": "",
+      "source": "import pytest"
+    },
+    {
+      "path": "src/archivebox/tests/test_snapshot_viewport_preview.py",
+      "line": 7,
+      "col": 1,
+      "severity": "error",
+      "code": "API001",
+      "message": "package 'playwright' is not installed in this environment",
+      "target": "",
+      "source": "from playwright.sync_api import sync_playwright"
+    },
+    {
+      "path": "src/archivebox/tests/test_sqlite_backend.py",
+      "line": 14,
+      "col": 1,
+      "severity": "error",
+      "code": "API001",
+      "message": "package 'pytest' is not installed in this environment",
+      "target": "",
+      "source": "import pytest"
+    },
+    {
+      "path": "src/archivebox/tests/test_startup_cgroup_memory.py",
+      "line": 3,
+      "col": 1,
+      "severity": "error",
+      "code": "API001",
+      "message": "package 'pytest' is not installed in this environment",
+      "target": "",
+      "source": "import pytest"
+    },
+    {
+      "path": "src/archivebox/tests/test_static_asset_cache.py",
+      "line": 6,
+      "col": 1,
+      "severity": "error",
+      "code": "API001",
+      "message": "package 'pytest' is not installed in this environment",
+      "target": "",
+      "source": "import pytest"
+    },
+    {
+      "path": "src/archivebox/tests/test_static_asset_cache.py",
+      "line": 10,
+      "col": 1,
+      "severity": "error",
+      "code": "API001",
+      "message": "package 'playwright' is not installed in this environment",
+      "target": "",
+      "source": "from playwright.sync_api import sync_playwright"
+    },
+    {
+      "path": "src/archivebox/tests/test_static_stream_lifecycle.py",
+      "line": 7,
+      "col": 1,
+      "severity": "error",
+      "code": "API001",
+      "message": "package 'pytest' is not installed in this environment",
+      "target": "",
+      "source": "import pytest"
+    },
+    {
+      "path": "src/archivebox/tests/test_tag_colors.py",
+      "line": 3,
+      "col": 1,
+      "severity": "error",
+      "code": "API001",
+      "message": "package 'pytest' is not installed in this environment",
+      "target": "",
+      "source": "import pytest"
+    },
+    {
+      "path": "src/archivebox/tests/test_tag_colors.py",
+      "line": 4,
+      "col": 1,
+      "severity": "error",
+      "code": "API001",
+      "message": "package 'playwright' is not installed in this environment",
+      "target": "",
+      "source": "from playwright.sync_api import expect, sync_playwright"
+    },
+    {
+      "path": "src/archivebox/tests/test_tag_inline_rename.py",
+      "line": 3,
+      "col": 1,
+      "severity": "error",
+      "code": "API001",
+      "message": "package 'pytest' is not installed in this environment",
+      "target": "",
+      "source": "import pytest"
+    },
+    {
+      "path": "src/archivebox/tests/test_tag_inline_rename.py",
+      "line": 71,
+      "col": 5,
+      "severity": "error",
+      "code": "API001",
+      "message": "package 'playwright' is not installed in this environment",
+      "target": "",
+      "source": "from playwright.sync_api import expect, sync_playwright"
+    },
+    {
+      "path": "src/archivebox/tests/test_tag_merge.py",
+      "line": 3,
+      "col": 1,
+      "severity": "error",
+      "code": "API001",
+      "message": "package 'pytest' is not installed in this environment",
+      "target": "",
+      "source": "import pytest"
+    },
+    {
+      "path": "src/archivebox/tests/test_tag_merge.py",
+      "line": 141,
+      "col": 5,
+      "severity": "error",
+      "code": "API001",
+      "message": "package 'playwright' is not installed in this environment",
+      "target": "",
+      "source": "from playwright.sync_api import expect, sync_playwright"
+    },
+    {
+      "path": "src/archivebox/tests/test_tag_reconciliation.py",
+      "line": 3,
+      "col": 1,
+      "severity": "error",
+      "code": "API001",
+      "message": "package 'pytest' is not installed in this environment",
+      "target": "",
+      "source": "import pytest"
+    },
+    {
+      "path": "src/archivebox/tests/test_tag_service.py",
+      "line": 3,
+      "col": 1,
+      "severity": "error",
+      "code": "API001",
+      "message": "package 'pytest' is not installed in this environment",
+      "target": "",
+      "source": "import pytest"
+    },
+    {
+      "path": "src/archivebox/tests/test_takeover_util_1.py",
+      "line": 15,
+      "col": 1,
+      "severity": "error",
+      "code": "API001",
+      "message": "package 'pytest' is not installed in this environment",
+      "target": "",
+      "source": "import pytest"
+    },
+    {
+      "path": "src/archivebox/tests/test_takeover_util_2.py",
+      "line": 17,
+      "col": 1,
+      "severity": "error",
+      "code": "API001",
+      "message": "package 'pytest' is not installed in this environment",
+      "target": "",
+      "source": "import pytest"
+    },
+    {
+      "path": "src/archivebox/tests/test_takeover_util_3.py",
+      "line": 7,
+      "col": 1,
+      "severity": "error",
+      "code": "API001",
+      "message": "package 'pytest' is not installed in this environment",
+      "target": "",
+      "source": "import pytest"
+    },
+    {
+      "path": "src/archivebox/tests/test_takeover_util_4.py",
+      "line": 8,
+      "col": 1,
+      "severity": "error",
+      "code": "API001",
+      "message": "package 'pytest' is not installed in this environment",
+      "target": "",
+      "source": "import pytest"
+    },
+    {
+      "path": "src/archivebox/tests/test_test_harness.py",
+      "line": 4,
+      "col": 1,
+      "severity": "error",
+      "code": "API001",
+      "message": "package 'pytest' is not installed in this environment",
+      "target": "",
+      "source": "import pytest"
+    },
+    {
+      "path": "src/archivebox/tests/test_tools_navigation.py",
+      "line": 1,
+      "col": 1,
+      "severity": "error",
+      "code": "API001",
+      "message": "package 'pytest' is not installed in this environment",
+      "target": "",
+      "source": "import pytest"
+    },
+    {
+      "path": "src/archivebox/tests/test_tools_navigation.py",
+      "line": 4,
+      "col": 1,
+      "severity": "error",
+      "code": "API001",
+      "message": "package 'lxml' is not installed in this environment",
+      "target": "",
+      "source": "from lxml.html import fromstring"
+    },
+    {
+      "path": "src/archivebox/tests/test_ui_activity.py",
+      "line": 3,
+      "col": 1,
+      "severity": "error",
+      "code": "API001",
+      "message": "package 'pytest' is not installed in this environment",
+      "target": "",
+      "source": "import pytest"
+    },
+    {
+      "path": "src/archivebox/tests/test_ui_activity.py",
+      "line": 4,
+      "col": 1,
+      "severity": "error",
+      "code": "API001",
+      "message": "package 'playwright' is not installed in this environment",
+      "target": "",
+      "source": "from playwright.sync_api import expect, sync_playwright"
+    },
+    {
+      "path": "src/archivebox/tests/test_ui_add_view.py",
+      "line": 10,
+      "col": 1,
+      "severity": "error",
+      "code": "API001",
+      "message": "package 'pytest' is not installed in this environment",
+      "target": "",
+      "source": "import pytest"
+    },
+    {
+      "path": "src/archivebox/tests/test_ui_add_view.py",
+      "line": 17,
+      "col": 1,
+      "severity": "error",
+      "code": "API001",
+      "message": "package 'lxml' is not installed in this environment",
+      "target": "",
+      "source": "from lxml.html import fromstring"
+    },
+    {
+      "path": "src/archivebox/tests/test_ui_add_view.py",
+      "line": 507,
+      "col": 5,
+      "severity": "error",
+      "code": "API001",
+      "message": "package 'playwright' is not installed in this environment",
+      "target": "",
+      "source": "from playwright.sync_api import expect, sync_playwright"
+    },
+    {
+      "path": "src/archivebox/tests/test_ui_add_view.py",
+      "line": 633,
+      "col": 5,
+      "severity": "error",
+      "code": "API001",
+      "message": "package 'playwright' is not installed in this environment",
+      "target": "",
+      "source": "from playwright.sync_api import expect, sync_playwright"
+    },
+    {
+      "path": "src/archivebox/tests/test_ui_add_view_runtime.py",
+      "line": 5,
+      "col": 1,
+      "severity": "error",
+      "code": "API001",
+      "message": "package 'pytest' is not installed in this environment",
+      "target": "",
+      "source": "import pytest"
+    },
+    {
+      "path": "src/archivebox/tests/test_ui_admin_actions_rendering.py",
+      "line": 3,
+      "col": 1,
+      "severity": "error",
+      "code": "API001",
+      "message": "package 'pytest' is not installed in this environment",
+      "target": "",
+      "source": "import pytest"
+    },
+    {
+      "path": "src/archivebox/tests/test_ui_admin_actions_rendering.py",
+      "line": 5,
+      "col": 1,
+      "severity": "error",
+      "code": "API001",
+      "message": "package 'lxml' is not installed in this environment",
+      "target": "",
+      "source": "from lxml.html import fromstring"
+    },
+    {
+      "path": "src/archivebox/tests/test_ui_admin_actions_rendering.py",
+      "line": 29,
+      "col": 5,
+      "severity": "error",
+      "code": "API001",
+      "message": "package 'playwright' is not installed in this environment",
+      "target": "",
+      "source": "from playwright.sync_api import expect, sync_playwright"
+    },
+    {
+      "path": "src/archivebox/tests/test_ui_admin_actions_rendering.py",
+      "line": 158,
+      "col": 5,
+      "severity": "error",
+      "code": "API001",
+      "message": "package 'playwright' is not installed in this environment",
+      "target": "",
+      "source": "from playwright.sync_api import expect, sync_playwright"
+    },
+    {
+      "path": "src/archivebox/tests/test_ui_admin_actions_rendering.py",
+      "line": 241,
+      "col": 5,
+      "severity": "error",
+      "code": "API001",
+      "message": "package 'playwright' is not installed in this environment",
+      "target": "",
+      "source": "from playwright.sync_api import expect, sync_playwright"
+    },
+    {
+      "path": "src/archivebox/tests/test_ui_admin_apitoken.py",
+      "line": 3,
+      "col": 1,
+      "severity": "error",
+      "code": "API001",
+      "message": "package 'pytest' is not installed in this environment",
+      "target": "",
+      "source": "import pytest"
+    },
+    {
+      "path": "src/archivebox/tests/test_ui_admin_archiveresult.py",
+      "line": 5,
+      "col": 1,
+      "severity": "error",
+      "code": "API001",
+      "message": "package 'pytest' is not installed in this environment",
+      "target": "",
+      "source": "import pytest"
+    },
+    {
+      "path": "src/archivebox/tests/test_ui_admin_archiveresult.py",
+      "line": 279,
+      "col": 9,
+      "severity": "error",
+      "code": "API001",
+      "message": "package 'playwright' is not installed in this environment",
+      "target": "",
+      "source": "from playwright.sync_api import sync_playwright"
+    },
+    {
+      "path": "src/archivebox/tests/test_ui_admin_config_widget.py",
+      "line": 3,
+      "col": 1,
+      "severity": "error",
+      "code": "API001",
+      "message": "package 'pytest' is not installed in this environment",
+      "target": "",
+      "source": "import pytest"
+    },
+    {
+      "path": "src/archivebox/tests/test_ui_admin_config_widget.py",
+      "line": 490,
+      "col": 5,
+      "severity": "error",
+      "code": "API001",
+      "message": "package 'playwright' is not installed in this environment",
+      "target": "",
+      "source": "from playwright.sync_api import expect, sync_playwright"
+    },
+    {
+      "path": "src/archivebox/tests/test_ui_admin_crawl.py",
+      "line": 5,
+      "col": 1,
+      "severity": "error",
+      "code": "API001",
+      "message": "package 'pytest' is not installed in this environment",
+      "target": "",
+      "source": "import pytest"
+    },
+    {
+      "path": "src/archivebox/tests/test_ui_admin_crawl.py",
+      "line": 644,
+      "col": 5,
+      "severity": "error",
+      "code": "API001",
+      "message": "package 'playwright' is not installed in this environment",
+      "target": "",
+      "source": "from playwright.sync_api import expect, sync_playwright"
+    },
+    {
+      "path": "src/archivebox/tests/test_ui_admin_crawl.py",
+      "line": 702,
+      "col": 5,
+      "severity": "error",
+      "code": "API001",
+      "message": "package 'lxml' is not installed in this environment",
+      "target": "",
+      "source": "from lxml.html import fromstring"
+    },
+    {
+      "path": "src/archivebox/tests/test_ui_admin_crawl.py",
+      "line": 703,
+      "col": 5,
+      "severity": "error",
+      "code": "API001",
+      "message": "package 'playwright' is not installed in this environment",
+      "target": "",
+      "source": "from playwright.sync_api import expect, sync_playwright"
+    },
+    {
+      "path": "src/archivebox/tests/test_ui_admin_crawl_resume.py",
+      "line": 12,
+      "col": 1,
+      "severity": "error",
+      "code": "API001",
+      "message": "package 'pytest' is not installed in this environment",
+      "target": "",
+      "source": "import pytest"
+    },
+    {
+      "path": "src/archivebox/tests/test_ui_admin_links.py",
+      "line": 1,
+      "col": 1,
+      "severity": "error",
+      "code": "API001",
+      "message": "package 'pytest' is not installed in this environment",
+      "target": "",
+      "source": "import pytest"
+    },
+    {
+      "path": "src/archivebox/tests/test_ui_admin_links.py",
+      "line": 11,
+      "col": 1,
+      "severity": "error",
+      "code": "API001",
+      "message": "package 'lxml' is not installed in this environment",
+      "target": "",
+      "source": "from lxml.html import fromstring"
+    },
+    {
+      "path": "src/archivebox/tests/test_ui_admin_links.py",
+      "line": 328,
+      "col": 5,
+      "severity": "error",
+      "code": "API001",
+      "message": "package 'playwright' is not installed in this environment",
+      "target": "",
+      "source": "from playwright.sync_api import expect, sync_playwright"
+    },
+    {
+      "path": "src/archivebox/tests/test_ui_admin_machine.py",
+      "line": 9,
+      "col": 1,
+      "severity": "error",
+      "code": "API001",
+      "message": "package 'pytest' is not installed in this environment",
+      "target": "",
+      "source": "import pytest"
+    },
+    {
+      "path": "src/archivebox/tests/test_ui_admin_persona.py",
+      "line": 4,
+      "col": 1,
+      "severity": "error",
+      "code": "API001",
+      "message": "package 'pytest' is not installed in this environment",
+      "target": "",
+      "source": "import pytest"
+    },
+    {
+      "path": "src/archivebox/tests/test_ui_admin_snapshot.py",
+      "line": 14,
+      "col": 1,
+      "severity": "error",
+      "code": "API001",
+      "message": "package 'pytest' is not installed in this environment",
+      "target": "",
+      "source": "import pytest"
+    },
+    {
+      "path": "src/archivebox/tests/test_ui_admin_snapshot.py",
+      "line": 136,
+      "col": 5,
+      "severity": "error",
+      "code": "API001",
+      "message": "package 'playwright' is not installed in this environment",
+      "target": "",
+      "source": "from playwright.sync_api import sync_playwright"
+    },
+    {
+      "path": "src/archivebox/tests/test_ui_admin_snapshot.py",
+      "line": 1119,
+      "col": 9,
+      "severity": "error",
+      "code": "API001",
+      "message": "package 'playwright' is not installed in this environment",
+      "target": "",
+      "source": "from playwright.sync_api import expect, sync_playwright"
+    },
+    {
+      "path": "src/archivebox/tests/test_ui_admin_snapshot.py",
+      "line": 2045,
+      "col": 5,
+      "severity": "error",
+      "code": "API001",
+      "message": "package 'playwright' is not installed in this environment",
+      "target": "",
+      "source": "from playwright.sync_api import sync_playwright"
+    },
+    {
+      "path": "src/archivebox/tests/test_ui_admin_snapshot.py",
+      "line": 2233,
+      "col": 5,
+      "severity": "error",
+      "code": "API001",
+      "message": "package 'playwright' is not installed in this environment",
+      "target": "",
+      "source": "from playwright.sync_api import sync_playwright, expect"
+    },
+    {
+      "path": "src/archivebox/tests/test_ui_admin_snapshot.py",
+      "line": 2403,
+      "col": 5,
+      "severity": "error",
+      "code": "API001",
+      "message": "package 'playwright' is not installed in this environment",
+      "target": "",
+      "source": "from playwright.sync_api import sync_playwright"
+    },
+    {
+      "path": "src/archivebox/tests/test_ui_admin_tag.py",
+      "line": 3,
+      "col": 1,
+      "severity": "error",
+      "code": "API001",
+      "message": "package 'pytest' is not installed in this environment",
+      "target": "",
+      "source": "import pytest"
+    },
+    {
+      "path": "src/archivebox/tests/test_ui_admin_tag.py",
+      "line": 104,
+      "col": 5,
+      "severity": "error",
+      "code": "API001",
+      "message": "package 'playwright' is not installed in this environment",
+      "target": "",
+      "source": "from playwright.sync_api import expect, sync_playwright"
+    },
+    {
+      "path": "src/archivebox/tests/test_ui_admin_tag.py",
+      "line": 289,
+      "col": 5,
+      "severity": "error",
+      "code": "API001",
+      "message": "package 'playwright' is not installed in this environment",
+      "target": "",
+      "source": "from playwright.sync_api import expect, sync_playwright"
+    },
+    {
+      "path": "src/archivebox/tests/test_ui_admin_user.py",
+      "line": 3,
+      "col": 1,
+      "severity": "error",
+      "code": "API001",
+      "message": "package 'pytest' is not installed in this environment",
+      "target": "",
+      "source": "import pytest"
+    },
+    {
+      "path": "src/archivebox/tests/test_ui_config_views.py",
+      "line": 1,
+      "col": 1,
+      "severity": "error",
+      "code": "API001",
+      "message": "package 'pytest' is not installed in this environment",
+      "target": "",
+      "source": "import pytest"
+    },
+    {
+      "path": "src/archivebox/tests/test_ui_list_results.py",
+      "line": 17,
+      "col": 1,
+      "severity": "error",
+      "code": "API001",
+      "message": "package 'pytest' is not installed in this environment",
+      "target": "",
+      "source": "import pytest"
+    },
+    {
+      "path": "src/archivebox/tests/test_ui_list_results.py",
+      "line": 22,
+      "col": 1,
+      "severity": "error",
+      "code": "API001",
+      "message": "package 'lxml' is not installed in this environment",
+      "target": "",
+      "source": "from lxml.html import fromstring, tostring"
+    },
+    {
+      "path": "src/archivebox/tests/test_ui_list_results.py",
+      "line": 245,
+      "col": 5,
+      "severity": "error",
+      "code": "API001",
+      "message": "package 'playwright' is not installed in this environment",
+      "target": "",
+      "source": "from playwright.sync_api import expect, sync_playwright"
+    },
+    {
+      "path": "src/archivebox/tests/test_ui_live_progress.py",
+      "line": 18,
+      "col": 1,
+      "severity": "error",
+      "code": "API001",
+      "message": "package 'pytest' is not installed in this environment",
+      "target": "",
+      "source": "import pytest"
+    },
+    {
+      "path": "src/archivebox/tests/test_ui_live_progress.py",
+      "line": 35,
+      "col": 5,
+      "severity": "error",
+      "code": "API001",
+      "message": "package 'playwright' is not installed in this environment",
+      "target": "",
+      "source": "from playwright.sync_api import expect, sync_playwright"
+    },
+    {
+      "path": "src/archivebox/tests/test_ui_live_progress.py",
+      "line": 114,
+      "col": 5,
+      "severity": "error",
+      "code": "API001",
+      "message": "package 'playwright' is not installed in this environment",
+      "target": "",
+      "source": "from playwright.sync_api import expect, sync_playwright"
+    },
+    {
+      "path": "src/archivebox/tests/test_ui_live_progress.py",
+      "line": 300,
+      "col": 9,
+      "severity": "error",
+      "code": "API001",
+      "message": "package 'playwright' is not installed in this environment",
+      "target": "",
+      "source": "from playwright.sync_api import expect, sync_playwright"
+    },
+    {
+      "path": "src/archivebox/tests/test_ui_live_progress.py",
+      "line": 1712,
+      "col": 9,
+      "severity": "error",
+      "code": "API001",
+      "message": "package 'playwright' is not installed in this environment",
+      "target": "",
+      "source": "from playwright.sync_api import sync_playwright"
+    },
+    {
+      "path": "src/archivebox/tests/test_ui_machine_settings.py",
+      "line": 6,
+      "col": 1,
+      "severity": "error",
+      "code": "API001",
+      "message": "package 'pytest' is not installed in this environment",
+      "target": "",
+      "source": "import pytest"
+    },
+    {
+      "path": "src/archivebox/tests/test_ui_machine_settings.py",
+      "line": 9,
+      "col": 1,
+      "severity": "error",
+      "code": "API001",
+      "message": "package 'playwright' is not installed in this environment",
+      "target": "",
+      "source": "from playwright.sync_api import expect, sync_playwright"
+    },
+    {
+      "path": "src/archivebox/tests/test_ui_networkgraph.py",
+      "line": 5,
+      "col": 1,
+      "severity": "error",
+      "code": "API001",
+      "message": "package 'pytest' is not installed in this environment",
+      "target": "",
+      "source": "import pytest"
+    },
+    {
+      "path": "src/archivebox/tests/test_ui_networkgraph.py",
+      "line": 6,
+      "col": 1,
+      "severity": "error",
+      "code": "API001",
+      "message": "package 'playwright' is not installed in this environment",
+      "target": "",
+      "source": "from playwright.sync_api import expect, sync_playwright"
+    },
+    {
+      "path": "src/archivebox/tests/test_ui_persona_actions.py",
+      "line": 3,
+      "col": 1,
+      "severity": "error",
+      "code": "API001",
+      "message": "package 'pytest' is not installed in this environment",
+      "target": "",
+      "source": "import pytest"
+    },
+    {
+      "path": "src/archivebox/tests/test_ui_persona_browser_state.py",
+      "line": 5,
+      "col": 1,
+      "severity": "error",
+      "code": "API001",
+      "message": "package 'pytest' is not installed in this environment",
+      "target": "",
+      "source": "import pytest"
+    },
+    {
+      "path": "src/archivebox/tests/test_ui_persona_browser_state.py",
+      "line": 9,
+      "col": 1,
+      "severity": "error",
+      "code": "API001",
+      "message": "package 'playwright' is not installed in this environment",
+      "target": "",
+      "source": "from playwright.sync_api import expect, sync_playwright"
+    },
+    {
+      "path": "src/archivebox/tests/test_ui_progress_metrics.py",
+      "line": 8,
+      "col": 1,
+      "severity": "error",
+      "code": "API001",
+      "message": "package 'pytest' is not installed in this environment",
+      "target": "",
+      "source": "import pytest"
+    },
+    {
+      "path": "src/archivebox/tests/test_ui_progress_metrics.py",
+      "line": 119,
+      "col": 5,
+      "severity": "error",
+      "code": "API001",
+      "message": "package 'playwright' is not installed in this environment",
+      "target": "",
+      "source": "from playwright.sync_api import expect, sync_playwright"
+    },
+    {
+      "path": "src/archivebox/tests/test_ui_progress_metrics.py",
+      "line": 294,
+      "col": 5,
+      "severity": "error",
+      "code": "API001",
+      "message": "package 'playwright' is not installed in this environment",
+      "target": "",
+      "source": "from playwright.sync_api import sync_playwright, expect"
+    },
+    {
+      "path": "src/archivebox/tests/test_ui_progress_polling.py",
+      "line": 7,
+      "col": 1,
+      "severity": "error",
+      "code": "API001",
+      "message": "package 'pytest' is not installed in this environment",
+      "target": "",
+      "source": "import pytest"
+    },
+    {
+      "path": "src/archivebox/tests/test_ui_progress_polling.py",
+      "line": 8,
+      "col": 1,
+      "severity": "error",
+      "code": "API001",
+      "message": "package 'playwright' is not installed in this environment",
+      "target": "",
+      "source": "from playwright.sync_api import expect, sync_playwright"
+    },
+    {
+      "path": "src/archivebox/tests/test_ui_progress_storage.py",
+      "line": 7,
+      "col": 1,
+      "severity": "error",
+      "code": "API001",
+      "message": "package 'pytest' is not installed in this environment",
+      "target": "",
+      "source": "import pytest"
+    },
+    {
+      "path": "src/archivebox/tests/test_ui_progress_storage.py",
+      "line": 14,
+      "col": 5,
+      "severity": "error",
+      "code": "API001",
+      "message": "package 'playwright' is not installed in this environment",
+      "target": "",
+      "source": "from playwright.sync_api import expect, sync_playwright"
+    },
+    {
+      "path": "src/archivebox/tests/test_ui_public_snapshot.py",
+      "line": 7,
+      "col": 1,
+      "severity": "error",
+      "code": "API001",
+      "message": "package 'pytest' is not installed in this environment",
+      "target": "",
+      "source": "import pytest"
+    },
+    {
+      "path": "src/archivebox/tests/test_ui_public_snapshot.py",
+      "line": 9,
+      "col": 1,
+      "severity": "error",
+      "code": "API001",
+      "message": "package 'lxml' is not installed in this environment",
+      "target": "",
+      "source": "from lxml.html import fromstring"
+    },
+    {
+      "path": "src/archivebox/tests/test_ui_schedule_presets.py",
+      "line": 3,
+      "col": 1,
+      "severity": "error",
+      "code": "API001",
+      "message": "package 'pytest' is not installed in this environment",
+      "target": "",
+      "source": "import pytest"
+    },
+    {
+      "path": "src/archivebox/tests/test_ui_schedule_presets.py",
+      "line": 4,
+      "col": 1,
+      "severity": "error",
+      "code": "API001",
+      "message": "package 'playwright' is not installed in this environment",
+      "target": "",
+      "source": "from playwright.sync_api import expect, sync_playwright"
+    },
+    {
+      "path": "src/archivebox/tests/test_ui_search_view_toggle.py",
+      "line": 5,
+      "col": 1,
+      "severity": "error",
+      "code": "API001",
+      "message": "package 'pytest' is not installed in this environment",
+      "target": "",
+      "source": "import pytest"
+    },
+    {
+      "path": "src/archivebox/tests/test_ui_search_view_toggle.py",
+      "line": 11,
+      "col": 5,
+      "severity": "error",
+      "code": "API001",
+      "message": "package 'playwright' is not installed in this environment",
+      "target": "",
+      "source": "from playwright.sync_api import expect, sync_playwright"
+    },
+    {
+      "path": "src/archivebox/tests/test_ui_settings_multiselect.py",
+      "line": 4,
+      "col": 1,
+      "severity": "error",
+      "code": "API001",
+      "message": "package 'playwright' is not installed in this environment",
+      "target": "",
+      "source": "from playwright.sync_api import expect, sync_playwright"
+    },
+    {
+      "path": "src/archivebox/tests/test_ui_snapshot_pagination.py",
+      "line": 6,
+      "col": 1,
+      "severity": "error",
+      "code": "API001",
+      "message": "package 'pytest' is not installed in this environment",
+      "target": "",
+      "source": "import pytest"
+    },
+    {
+      "path": "src/archivebox/tests/test_ui_snapshot_pagination.py",
+      "line": 244,
+      "col": 5,
+      "severity": "error",
+      "code": "API001",
+      "message": "package 'playwright' is not installed in this environment",
+      "target": "",
+      "source": "from playwright.sync_api import expect, sync_playwright"
+    },
+    {
+      "path": "src/archivebox/tests/test_ui_snapshot_pagination.py",
+      "line": 296,
+      "col": 5,
+      "severity": "error",
+      "code": "API001",
+      "message": "package 'playwright' is not installed in this environment",
+      "target": "",
+      "source": "from playwright.sync_api import expect, sync_playwright"
+    },
+    {
+      "path": "src/archivebox/tests/test_ui_system_settings.py",
+      "line": 6,
+      "col": 1,
+      "severity": "error",
+      "code": "API001",
+      "message": "package 'pytest' is not installed in this environment",
+      "target": "",
+      "source": "import pytest"
+    },
+    {
+      "path": "src/archivebox/tests/test_ui_system_settings.py",
+      "line": 8,
+      "col": 1,
+      "severity": "error",
+      "code": "API001",
+      "message": "package 'playwright' is not installed in this environment",
+      "target": "",
+      "source": "from playwright.sync_api import expect, sync_playwright"
+    },
+    {
+      "path": "src/archivebox/tests/test_urls.py",
+      "line": 10,
+      "col": 1,
+      "severity": "error",
+      "code": "API001",
+      "message": "package 'pytest' is not installed in this environment",
+      "target": "",
+      "source": "import pytest"
+    },
+    {
+      "path": "src/archivebox/tests/test_util.py",
+      "line": 7,
+      "col": 1,
+      "severity": "error",
+      "code": "API001",
+      "message": "package 'pytest' is not installed in this environment",
+      "target": "",
+      "source": "import pytest"
+    },
+    {
+      "path": "src/archivebox/tests/test_wayback_snapshot_permissions.py",
+      "line": 3,
+      "col": 1,
+      "severity": "error",
+      "code": "API001",
+      "message": "package 'pytest' is not installed in this environment",
+      "target": "",
+      "source": "import pytest"
+    },
+    {
+      "path": "src/archivebox/tests/test_web_tag_colors.py",
+      "line": 3,
+      "col": 1,
+      "severity": "error",
+      "code": "API001",
+      "message": "package 'pytest' is not installed in this environment",
+      "target": "",
+      "source": "import pytest"
+    },
+    {
+      "path": "src/archivebox/tests/test_web_tag_colors.py",
+      "line": 8,
+      "col": 5,
+      "severity": "error",
+      "code": "API001",
+      "message": "package 'playwright' is not installed in this environment",
+      "target": "",
+      "source": "from playwright.sync_api import expect, sync_playwright"
+    },
+    {
+      "path": "src/archivebox/tests/test_webhook_actions.py",
+      "line": 6,
+      "col": 1,
+      "severity": "error",
+      "code": "API001",
+      "message": "package 'pytest' is not installed in this environment",
+      "target": "",
+      "source": "import pytest"
+    },
+    {
+      "path": "src/archivebox/tests/test_webhook_events.py",
+      "line": 3,
+      "col": 1,
+      "severity": "error",
+      "code": "API001",
+      "message": "package 'pytest' is not installed in this environment",
+      "target": "",
+      "source": "import pytest"
+    },
+    {
+      "path": "src/archivebox/tests/test_webhook_membership.py",
+      "line": 5,
+      "col": 1,
+      "severity": "error",
+      "code": "API001",
+      "message": "package 'pytest' is not installed in this environment",
+      "target": "",
+      "source": "import pytest"
+    },
+    {
+      "path": "src/archivebox/tests/test_webhook_views.py",
+      "line": 5,
+      "col": 1,
+      "severity": "error",
+      "code": "API001",
+      "message": "package 'pytest' is not installed in this environment",
+      "target": "",
+      "source": "import pytest"
+    },
+    {
+      "path": "src/archivebox/tests/test_workflow_persona_merge.py",
+      "line": 10,
+      "col": 1,
+      "severity": "error",
+      "code": "API001",
+      "message": "package 'pytest' is not installed in this environment",
+      "target": "",
+      "source": "import pytest"
+    },
+    {
+      "path": "src/archivebox/tests/test_zip_download_lifecycle.py",
+      "line": 10,
+      "col": 1,
+      "severity": "error",
+      "code": "API001",
+      "message": "package 'pytest' is not installed in this environment",
+      "target": "",
+      "source": "import pytest"
+    },
+    {
+      "path": "src/archivebox/tests/test_zip_preview.py",
+      "line": 6,
+      "col": 1,
+      "severity": "error",
+      "code": "API001",
+      "message": "package 'pytest' is not installed in this environment",
+      "target": "",
+      "source": "import pytest"
+    },
+    {
+      "path": "src/archivebox/tests/test_zip_preview.py",
+      "line": 7,
+      "col": 1,
+      "severity": "error",
+      "code": "API001",
+      "message": "package 'playwright' is not installed in this environment",
+      "target": "",
+      "source": "from playwright.sync_api import expect, sync_playwright"
+    },
+    {
+      "path": "src/bin/screenshot_gallery_helpers.py",
+      "line": 1771,
+      "col": 9,
+      "severity": "error",
+      "code": "API001",
+      "message": "package 'artifacts' is not installed in this environment",
+      "target": "",
+      "source": "import artifacts"
+    },
+    {
+      "path": "src/docs/.mkdocs.unused/gen_docs_refs.py",
+      "line": 5,
+      "col": 1,
+      "severity": "error",
+      "code": "API001",
+      "message": "package 'mkdocs_gen_files' is not installed in this environment",
+      "target": "",
+      "source": "import mkdocs_gen_files"
+    },
+    {
+      "path": "src/docs/conf.py",
+      "line": 22,
+      "col": 1,
+      "severity": "error",
+      "code": "API001",
+      "message": "package 'docutils' is not installed in this environment",
+      "target": "",
+      "source": "from docutils import nodes"
+    },
+    {
+      "path": "src/docs/conf.py",
+      "line": 24,
+      "col": 1,
+      "severity": "error",
+      "code": "API001",
+      "message": "package 'myst_parser' is not installed in this environment",
+      "target": "",
+      "source": "from myst_parser.mdit_to_docutils.base import default_slugify"
+    },
+    {
+      "path": "src/docs/test_codeblocks_manifest.py",
+      "line": 354,
+      "col": 5,
+      "severity": "error",
+      "code": "API001",
+      "message": "package 'pytest_httpserver' is not installed in this environment",
+      "target": "",
+      "source": "from pytest_httpserver import HTTPServer"
+    },
+    {
+      "path": "src/docs/test_codeblocks_manifest.py",
+      "line": 355,
+      "col": 5,
+      "severity": "error",
+      "code": "API001",
+      "message": "package 'werkzeug' is not installed in this environment",
+      "target": "",
+      "source": "from werkzeug.wrappers import Response"
+    },
+    {
+      "path": "src/pdm_build.py",
+      "line": 7,
+      "col": 1,
+      "severity": "error",
+      "code": "API001",
+      "message": "package 'pdm' is not installed in this environment",
+      "target": "",
+      "source": "from pdm.backend.hooks import Context"
+    }
+  ],
+  "dependencies": [
+    {
+      "path": "ninja/signature/utils.py",
+      "line": 9,
+      "col": 1,
+      "severity": "warning",
+      "code": "API101",
+      "message": "django-ninja==1.8.0: 'pydantic._internal._typing_extra.eval_type_lenient' is deprecated in pydantic==2.14.4: `eval_type_lenient()` is deprecated, use `try_eval_type()` instead.",
+      "target": "pydantic._internal._typing_extra",
+      "source": ""
+    },
+    {
+      "path": "twisted/internet/_service_identity.py",
+      "line": 34,
+      "col": 5,
+      "severity": "warning",
+      "code": "API101",
+      "message": "Twisted==26.10.0: 'service_identity.pyopenssl.extract_ids' is deprecated in service-identity==26.1.0: Deprecated and never public API.  Use :func:`extract_patterns` instead.",
+      "target": "service_identity.pyopenssl",
+      "source": ""
+    },
+    {
+      "path": "twisted/internet/_sslverify.py",
+      "line": 694,
+      "col": 16,
+      "severity": "warning",
+      "code": "API101",
+      "message": "Twisted==26.10.0: 'crypto.dump_privatekey' is deprecated in pyOpenSSL==26.4.0: 26.3.0 Use the serialization APIs on ``cryptography`` private key types instead.",
+      "target": "OpenSSL.crypto",
+      "source": ""
+    },
+    {
+      "path": "twisted/internet/_sslverify.py",
+      "line": 718,
+      "col": 9,
+      "severity": "warning",
+      "code": "API101",
+      "message": "Twisted==26.10.0: 'PKey.generate_key' is deprecated in pyOpenSSL==26.4.0: PKey.generate_key is deprecated. You should use the key generation APIs in cryptography instead.",
+      "target": "OpenSSL.crypto",
+      "source": ""
+    },
+    {
+      "path": "twisted/internet/_sslverify.py",
+      "line": 808,
+      "col": 43,
+      "severity": "warning",
+      "code": "API101",
+      "message": "Twisted==26.10.0: 'X509.get_issuer' is deprecated in pyOpenSSL==26.4.0: X509.get_issuer is deprecated. You should use cryptography's X.509 APIs instead.",
+      "target": "OpenSSL.crypto",
+      "source": ""
+    },
+    {
+      "path": "twisted/internet/_sslverify.py",
+      "line": 809,
+      "col": 46,
+      "severity": "warning",
+      "code": "API101",
+      "message": "Twisted==26.10.0: 'X509.get_subject' is deprecated in pyOpenSSL==26.4.0: X509.get_subject is deprecated. You should use cryptography's X.509 APIs instead.",
+      "target": "OpenSSL.crypto",
+      "source": ""
+    },
+    {
+      "path": "twisted/internet/_sslverify.py",
+      "line": 810,
+      "col": 9,
+      "severity": "warning",
+      "code": "API101",
+      "message": "Twisted==26.10.0: 'X509.set_pubkey' is deprecated in pyOpenSSL==26.4.0: X509.set_pubkey is deprecated. You should use cryptography's CertificateBuilder instead.",
+      "target": "OpenSSL.crypto",
+      "source": ""
+    },
+    {
+      "path": "twisted/internet/_sslverify.py",
+      "line": 811,
+      "col": 9,
+      "severity": "warning",
+      "code": "API101",
+      "message": "Twisted==26.10.0: 'X509.gmtime_adj_notBefore' is deprecated in pyOpenSSL==26.4.0: X509.gmtime_adj_notBefore is deprecated. You should use cryptography's CertificateBuilder instead.",
+      "target": "OpenSSL.crypto",
+      "source": ""
+    },
+    {
+      "path": "twisted/internet/_sslverify.py",
+      "line": 812,
+      "col": 9,
+      "severity": "warning",
+      "code": "API101",
+      "message": "Twisted==26.10.0: 'X509.gmtime_adj_notAfter' is deprecated in pyOpenSSL==26.4.0: X509.gmtime_adj_notAfter is deprecated. You should use cryptography's CertificateBuilder instead.",
+      "target": "OpenSSL.crypto",
+      "source": ""
+    },
+    {
+      "path": "twisted/internet/_sslverify.py",
+      "line": 813,
+      "col": 9,
+      "severity": "warning",
+      "code": "API101",
+      "message": "Twisted==26.10.0: 'X509.set_serial_number' is deprecated in pyOpenSSL==26.4.0: X509.set_serial_number is deprecated. You should use cryptography's CertificateBuilder instead.",
+      "target": "OpenSSL.crypto",
+      "source": ""
+    },
+    {
+      "path": "twisted/internet/_sslverify.py",
+      "line": 814,
+      "col": 9,
+      "severity": "warning",
+      "code": "API101",
+      "message": "Twisted==26.10.0: 'X509.sign' is deprecated in pyOpenSSL==26.4.0: X509.sign is deprecated. You should use cryptography's CertificateBuilder instead.",
+      "target": "OpenSSL.crypto",
+      "source": ""
+    }
+  ]
+}

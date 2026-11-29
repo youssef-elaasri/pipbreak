@@ -1,0 +1,293 @@
+{
+  "repo": "searxng/searxng",
+  "files": [
+    "requirements.txt"
+  ],
+  "status": "ok",
+  "head": "b5605b8f2fa2591108ab8e3f4fc16e88f7d66fe4",
+  "declared": 17,
+  "failed": [],
+  "app": [
+    {
+      "path": "src/searxng_extra/update/update_ahmia_blacklist.py",
+      "line": 14,
+      "col": 1,
+      "severity": "error",
+      "code": "API001",
+      "message": "package 'requests' is not installed in this environment",
+      "target": "",
+      "source": "import requests"
+    },
+    {
+      "path": "src/searxng_extra/update/update_firefox_version.py",
+      "line": 15,
+      "col": 1,
+      "severity": "error",
+      "code": "API001",
+      "message": "package 'packaging' is not installed in this environment",
+      "target": "",
+      "source": "from packaging.version import parse"
+    },
+    {
+      "path": "src/searxng_extra/update/update_firefox_version.py",
+      "line": 17,
+      "col": 1,
+      "severity": "error",
+      "code": "API001",
+      "message": "package 'requests' is not installed in this environment",
+      "target": "",
+      "source": "import requests"
+    },
+    {
+      "path": "src/setup.py",
+      "line": 4,
+      "col": 1,
+      "severity": "error",
+      "code": "API001",
+      "message": "package 'setuptools' is not installed in this environment",
+      "target": "",
+      "source": "from setuptools import setup, find_packages"
+    },
+    {
+      "path": "src/tests/__init__.py",
+      "line": 6,
+      "col": 1,
+      "severity": "error",
+      "code": "API001",
+      "message": "package 'aiounittest' is not installed in this environment",
+      "target": "",
+      "source": "import aiounittest"
+    },
+    {
+      "path": "src/tests/robot/__main__.py",
+      "line": 12,
+      "col": 1,
+      "severity": "error",
+      "code": "API001",
+      "message": "package 'splinter' is not installed in this environment",
+      "target": "",
+      "source": "from splinter import Browser"
+    },
+    {
+      "path": "src/tests/unit/engines/test_json_engine.py",
+      "line": 5,
+      "col": 1,
+      "severity": "error",
+      "code": "API001",
+      "message": "package 'mock' is not installed in this environment",
+      "target": "",
+      "source": "import mock"
+    },
+    {
+      "path": "src/tests/unit/engines/test_xpath.py",
+      "line": 6,
+      "col": 1,
+      "severity": "error",
+      "code": "API001",
+      "message": "package 'mock' is not installed in this environment",
+      "target": "",
+      "source": "import mock"
+    },
+    {
+      "path": "src/tests/unit/network/test_network.py",
+      "line": 5,
+      "col": 1,
+      "severity": "error",
+      "code": "API001",
+      "message": "package 'mock' is not installed in this environment",
+      "target": "",
+      "source": "from mock import Mock, patch"
+    },
+    {
+      "path": "src/tests/unit/test_answerers.py",
+      "line": 4,
+      "col": 1,
+      "severity": "error",
+      "code": "API001",
+      "message": "package 'parameterized' is not installed in this environment",
+      "target": "",
+      "source": "from parameterized import parameterized"
+    },
+    {
+      "path": "src/tests/unit/test_engine_brave.py",
+      "line": 6,
+      "col": 1,
+      "severity": "error",
+      "code": "API001",
+      "message": "package 'parameterized' is not installed in this environment",
+      "target": "",
+      "source": "from parameterized import parameterized"
+    },
+    {
+      "path": "src/tests/unit/test_engine_github_code.py",
+      "line": 7,
+      "col": 1,
+      "severity": "error",
+      "code": "API001",
+      "message": "package 'parameterized' is not installed in this environment",
+      "target": "",
+      "source": "from parameterized import parameterized"
+    },
+    {
+      "path": "src/tests/unit/test_engine_tineye.py",
+      "line": 7,
+      "col": 1,
+      "severity": "error",
+      "code": "API001",
+      "message": "package 'requests' is not installed in this environment",
+      "target": "",
+      "source": "from requests import HTTPError"
+    },
+    {
+      "path": "src/tests/unit/test_engine_tineye.py",
+      "line": 8,
+      "col": 1,
+      "severity": "error",
+      "code": "API001",
+      "message": "package 'parameterized' is not installed in this environment",
+      "target": "",
+      "source": "from parameterized import parameterized"
+    },
+    {
+      "path": "src/tests/unit/test_exceptions.py",
+      "line": 4,
+      "col": 1,
+      "severity": "error",
+      "code": "API001",
+      "message": "package 'parameterized' is not installed in this environment",
+      "target": "",
+      "source": "from parameterized import parameterized"
+    },
+    {
+      "path": "src/tests/unit/test_js_variable_to_python.py",
+      "line": 15,
+      "col": 1,
+      "severity": "error",
+      "code": "API001",
+      "message": "package 'parameterized' is not installed in this environment",
+      "target": "",
+      "source": "from parameterized import parameterized"
+    },
+    {
+      "path": "src/tests/unit/test_locales.py",
+      "line": 6,
+      "col": 1,
+      "severity": "error",
+      "code": "API001",
+      "message": "package 'parameterized' is not installed in this environment",
+      "target": "",
+      "source": "from parameterized import parameterized"
+    },
+    {
+      "path": "src/tests/unit/test_plugin_hash.py",
+      "line": 4,
+      "col": 1,
+      "severity": "error",
+      "code": "API001",
+      "message": "package 'parameterized' is not installed in this environment",
+      "target": "",
+      "source": "from parameterized.parameterized import parameterized"
+    },
+    {
+      "path": "src/tests/unit/test_plugin_hostnames.py",
+      "line": 6,
+      "col": 1,
+      "severity": "error",
+      "code": "API001",
+      "message": "package 'parameterized' is not installed in this environment",
+      "target": "",
+      "source": "from parameterized.parameterized import parameterized"
+    },
+    {
+      "path": "src/tests/unit/test_plugin_self_info.py",
+      "line": 4,
+      "col": 1,
+      "severity": "error",
+      "code": "API001",
+      "message": "package 'parameterized' is not installed in this environment",
+      "target": "",
+      "source": "from parameterized.parameterized import parameterized"
+    },
+    {
+      "path": "src/tests/unit/test_plugins.py",
+      "line": 5,
+      "col": 1,
+      "severity": "error",
+      "code": "API001",
+      "message": "package 'mock' is not installed in this environment",
+      "target": "",
+      "source": "from mock import Mock"
+    },
+    {
+      "path": "src/tests/unit/test_preferences.py",
+      "line": 5,
+      "col": 1,
+      "severity": "error",
+      "code": "API001",
+      "message": "package 'mock' is not installed in this environment",
+      "target": "",
+      "source": "from mock import Mock"
+    },
+    {
+      "path": "src/tests/unit/test_query.py",
+      "line": 4,
+      "col": 1,
+      "severity": "error",
+      "code": "API001",
+      "message": "package 'parameterized' is not installed in this environment",
+      "target": "",
+      "source": "from parameterized.parameterized import parameterized"
+    },
+    {
+      "path": "src/tests/unit/test_settings_loader.py",
+      "line": 9,
+      "col": 1,
+      "severity": "error",
+      "code": "API001",
+      "message": "package 'parameterized' is not installed in this environment",
+      "target": "",
+      "source": "from parameterized import parameterized"
+    },
+    {
+      "path": "src/tests/unit/test_utils.py",
+      "line": 8,
+      "col": 1,
+      "severity": "error",
+      "code": "API001",
+      "message": "package 'parameterized' is not installed in this environment",
+      "target": "",
+      "source": "from parameterized.parameterized import parameterized"
+    },
+    {
+      "path": "src/tests/unit/test_webapp.py",
+      "line": 6,
+      "col": 1,
+      "severity": "error",
+      "code": "API001",
+      "message": "package 'mock' is not installed in this environment",
+      "target": "",
+      "source": "from mock import Mock"
+    },
+    {
+      "path": "src/tests/unit/test_webutils.py",
+      "line": 4,
+      "col": 1,
+      "severity": "error",
+      "code": "API001",
+      "message": "package 'mock' is not installed in this environment",
+      "target": "",
+      "source": "import mock"
+    },
+    {
+      "path": "src/tests/unit/test_webutils.py",
+      "line": 5,
+      "col": 1,
+      "severity": "error",
+      "code": "API001",
+      "message": "package 'parameterized' is not installed in this environment",
+      "target": "",
+      "source": "from parameterized.parameterized import parameterized"
+    }
+  ],
+  "dependencies": []
+}

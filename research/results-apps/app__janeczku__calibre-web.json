@@ -1,0 +1,336 @@
+{
+  "repo": "janeczku/calibre-web",
+  "files": [
+    "requirements.txt"
+  ],
+  "status": "ok",
+  "head": "79d35711d73491881ecd2b13ded02c277543dbcb",
+  "declared": 28,
+  "failed": [
+    "Flask-Principal>=0.3.2,<0.5.1"
+  ],
+  "app": [
+    {
+      "path": "src/cps/__init__.py",
+      "line": 32,
+      "col": 1,
+      "severity": "error",
+      "code": "API001",
+      "message": "package 'flask_principal' is not installed in this environment",
+      "target": "",
+      "source": "from flask_principal import Principal"
+    },
+    {
+      "path": "src/cps/audio.py",
+      "line": 19,
+      "col": 1,
+      "severity": "error",
+      "code": "API001",
+      "message": "package 'mutagen' is not installed in this environment",
+      "target": "",
+      "source": "import mutagen"
+    },
+    {
+      "path": "src/cps/config_sql.py",
+      "line": 34,
+      "col": 5,
+      "severity": "warning",
+      "code": "API101",
+      "message": "'sqlalchemy.ext.declarative.declarative_base' is deprecated in SQLAlchemy==2.1.9: 2.0 The ``declarative_base()`` function is now available as :func:`sqlalchemy.orm.declarative_base`. (Background on SQLAlchemy 2.0 at: :ref:`migration_20_toplevel`)",
+      "target": "sqlalchemy.ext.declarative",
+      "source": "from sqlalchemy.ext.declarative import declarative_base"
+    },
+    {
+      "path": "src/cps/db.py",
+      "line": 41,
+      "col": 5,
+      "severity": "warning",
+      "code": "API101",
+      "message": "'sqlalchemy.ext.declarative.declarative_base' is deprecated in SQLAlchemy==2.1.9: 2.0 The ``declarative_base()`` function is now available as :func:`sqlalchemy.orm.declarative_base`. (Background on SQLAlchemy 2.0 at: :ref:`migration_20_toplevel`)",
+      "target": "sqlalchemy.ext.declarative",
+      "source": "from sqlalchemy.ext.declarative import declarative_base"
+    },
+    {
+      "path": "src/cps/gdriveutils.py",
+      "line": 37,
+      "col": 5,
+      "severity": "warning",
+      "code": "API101",
+      "message": "'sqlalchemy.ext.declarative.declarative_base' is deprecated in SQLAlchemy==2.1.9: 2.0 The ``declarative_base()`` function is now available as :func:`sqlalchemy.orm.declarative_base`. (Background on SQLAlchemy 2.0 at: :ref:`migration_20_toplevel`)",
+      "target": "sqlalchemy.ext.declarative",
+      "source": "from sqlalchemy.ext.declarative import declarative_base"
+    },
+    {
+      "path": "src/cps/gevent_wsgi.py",
+      "line": 20,
+      "col": 1,
+      "severity": "error",
+      "code": "API001",
+      "message": "package 'gevent' is not installed in this environment",
+      "target": "",
+      "source": "from gevent.pywsgi import WSGIHandler"
+    },
+    {
+      "path": "src/cps/metadata_provider/amazon.py",
+      "line": 21,
+      "col": 1,
+      "severity": "error",
+      "code": "API001",
+      "message": "package 'bs4' is not installed in this environment",
+      "target": "",
+      "source": "from bs4 import BeautifulSoup as BS  # requirement"
+    },
+    {
+      "path": "src/cps/metadata_provider/douban.py",
+      "line": 23,
+      "col": 1,
+      "severity": "error",
+      "code": "API001",
+      "message": "package 'html2text' is not installed in this environment",
+      "target": "",
+      "source": "from html2text import HTML2Text"
+    },
+    {
+      "path": "src/cps/metadata_provider/lubimyczytac.py",
+      "line": 25,
+      "col": 1,
+      "severity": "error",
+      "code": "API001",
+      "message": "package 'dateutil' is not installed in this environment",
+      "target": "",
+      "source": "from dateutil import parser"
+    },
+    {
+      "path": "src/cps/metadata_provider/lubimyczytac.py",
+      "line": 26,
+      "col": 1,
+      "severity": "error",
+      "code": "API001",
+      "message": "package 'html2text' is not installed in this environment",
+      "target": "",
+      "source": "from html2text import HTML2Text"
+    },
+    {
+      "path": "src/cps/metadata_provider/lubimyczytac.py",
+      "line": 28,
+      "col": 1,
+      "severity": "error",
+      "code": "API001",
+      "message": "package 'markdown2' is not installed in this environment",
+      "target": "",
+      "source": "from markdown2 import Markdown"
+    },
+    {
+      "path": "src/cps/metadata_provider/scholar.py",
+      "line": 27,
+      "col": 5,
+      "severity": "error",
+      "code": "API001",
+      "message": "package 'scholarly' is not installed in this environment",
+      "target": "",
+      "source": "from scholarly import scholarly"
+    },
+    {
+      "path": "src/cps/oauth_bb.py",
+      "line": 29,
+      "col": 1,
+      "severity": "error",
+      "code": "API001",
+      "message": "package 'flask_dance' is not installed in this environment",
+      "target": "",
+      "source": "from flask_dance.consumer import oauth_authorized, oauth_error"
+    },
+    {
+      "path": "src/cps/oauth_bb.py",
+      "line": 30,
+      "col": 1,
+      "severity": "error",
+      "code": "API001",
+      "message": "package 'flask_dance' is not installed in this environment",
+      "target": "",
+      "source": "from flask_dance.contrib.github import make_github_blueprint, github"
+    },
+    {
+      "path": "src/cps/oauth_bb.py",
+      "line": 31,
+      "col": 1,
+      "severity": "error",
+      "code": "API001",
+      "message": "package 'flask_dance' is not installed in this environment",
+      "target": "",
+      "source": "from flask_dance.contrib.google import make_google_blueprint, google"
+    },
+    {
+      "path": "src/cps/oauth_bb.py",
+      "line": 32,
+      "col": 1,
+      "severity": "error",
+      "code": "API001",
+      "message": "package 'oauthlib' is not installed in this environment",
+      "target": "",
+      "source": "from oauthlib.oauth2 import TokenExpiredError, InvalidGrantError"
+    },
+    {
+      "path": "src/cps/server.py",
+      "line": 284,
+      "col": 31,
+      "severity": "warning",
+      "code": "API101",
+      "message": "'IOLoop.current' is deprecated in tornado==6.6.1: 6.2 It is deprecated to call ``IOLoop.current()`` when no `asyncio` event loop is running.",
+      "target": "tornado.ioloop",
+      "source": "self.wsgiserver = IOLoop.current()"
+    },
+    {
+      "path": "src/cps/services/SyncToken.py",
+      "line": 22,
+      "col": 1,
+      "severity": "error",
+      "code": "API001",
+      "message": "package 'jsonschema' is not installed in this environment",
+      "target": "",
+      "source": "from jsonschema import validate, exceptions"
+    },
+    {
+      "path": "src/cps/services/gmail.py",
+      "line": 20,
+      "col": 1,
+      "severity": "error",
+      "code": "API001",
+      "message": "package 'google_auth_oauthlib' is not installed in this environment",
+      "target": "",
+      "source": "from google_auth_oauthlib.flow import InstalledAppFlow"
+    },
+    {
+      "path": "src/cps/services/gmail.py",
+      "line": 21,
+      "col": 1,
+      "severity": "error",
+      "code": "API001",
+      "message": "package 'google' is not installed in this environment",
+      "target": "",
+      "source": "from google.auth.transport.requests import Request"
+    },
+    {
+      "path": "src/cps/services/gmail.py",
+      "line": 22,
+      "col": 1,
+      "severity": "error",
+      "code": "API001",
+      "message": "package 'googleapiclient' is not installed in this environment",
+      "target": "",
+      "source": "from googleapiclient.discovery import build"
+    },
+    {
+      "path": "src/cps/services/gmail.py",
+      "line": 23,
+      "col": 1,
+      "severity": "error",
+      "code": "API001",
+      "message": "package 'google' is not installed in this environment",
+      "target": "",
+      "source": "from google.oauth2.credentials import Credentials"
+    },
+    {
+      "path": "src/cps/services/goodreads_support.py",
+      "line": 23,
+      "col": 1,
+      "severity": "error",
+      "code": "API001",
+      "message": "package 'goodreads' is not installed in this environment",
+      "target": "",
+      "source": "from goodreads.client import GoodreadsClient"
+    },
+    {
+      "path": "src/cps/services/goodreads_support.py",
+      "line": 24,
+      "col": 1,
+      "severity": "error",
+      "code": "API001",
+      "message": "package 'goodreads' is not installed in this environment",
+      "target": "",
+      "source": "from goodreads.request import GoodreadsRequest"
+    },
+    {
+      "path": "src/cps/services/simpleldap.py",
+      "line": 21,
+      "col": 1,
+      "severity": "error",
+      "code": "API001",
+      "message": "package 'flask_simpleldap' is not installed in this environment",
+      "target": "",
+      "source": "from flask_simpleldap import LDAP, LDAPException"
+    },
+    {
+      "path": "src/cps/services/simpleldap.py",
+      "line": 22,
+      "col": 1,
+      "severity": "error",
+      "code": "API001",
+      "message": "package 'flask_simpleldap' is not installed in this environment",
+      "target": "",
+      "source": "from flask_simpleldap import ldap as pyLDAP"
+    },
+    {
+      "path": "src/cps/tornado_wsgi.py",
+      "line": 19,
+      "col": 1,
+      "severity": "warning",
+      "code": "API101",
+      "message": "'tornado.wsgi.WSGIContainer' is deprecated in tornado==6.6.1: 6.3 The default behavior of running the WSGI application on the event loop thread is deprecated and will change in Tornado 7.0 to use a thread pool by default.",
+      "target": "tornado.wsgi",
+      "source": "from tornado.wsgi import WSGIContainer"
+    },
+    {
+      "path": "src/cps/tornado_wsgi.py",
+      "line": 91,
+      "col": 13,
+      "severity": "warning",
+      "code": "API101",
+      "message": "'IOLoop.current' is deprecated in tornado==6.6.1: 6.2 It is deprecated to call ``IOLoop.current()`` when no `asyncio` event loop is running.",
+      "target": "tornado.ioloop",
+      "source": "IOLoop.current().spawn_callback(self.handle_request, request)"
+    },
+    {
+      "path": "src/cps/ub.py",
+      "line": 52,
+      "col": 5,
+      "severity": "warning",
+      "code": "API101",
+      "message": "'sqlalchemy.ext.declarative.declarative_base' is deprecated in SQLAlchemy==2.1.9: 2.0 The ``declarative_base()`` function is now available as :func:`sqlalchemy.orm.declarative_base`. (Background on SQLAlchemy 2.0 at: :ref:`migration_20_toplevel`)",
+      "target": "sqlalchemy.ext.declarative",
+      "source": "from sqlalchemy.ext.declarative import declarative_base"
+    },
+    {
+      "path": "src/cps.py",
+      "line": 34,
+      "col": 16,
+      "severity": "error",
+      "code": "API002",
+      "message": "'ctypes' has no attribute 'WinDLL' in Python 3.12. Did you mean 'CDLL'?",
+      "target": "ctypes",
+      "source": "kernel32 = ctypes.WinDLL('kernel32')"
+    },
+    {
+      "path": "src/cps.py",
+      "line": 35,
+      "col": 14,
+      "severity": "error",
+      "code": "API002",
+      "message": "'ctypes' has no attribute 'WinDLL' in Python 3.12. Did you mean 'CDLL'?",
+      "target": "ctypes",
+      "source": "user32 = ctypes.WinDLL('user32')"
+    }
+  ],
+  "dependencies": [
+    {
+      "path": "apscheduler/schedulers/tornado.py",
+      "line": 51,
+      "col": 66,
+      "severity": "warning",
+      "code": "API101",
+      "message": "APScheduler==3.11.3: 'IOLoop.current' is deprecated in tornado==6.6.1: 6.2 It is deprecated to call ``IOLoop.current()`` when no `asyncio` event loop is running.",
+      "target": "tornado.ioloop",
+      "source": ""
+    }
+  ]
+}

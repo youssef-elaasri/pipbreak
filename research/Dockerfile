@@ -12,7 +12,7 @@ RUN useradd --uid 10001 --create-home miner \
  && chown miner:miner /work /results
 
 COPY --chown=root:root pipbreak /app/pipbreak
-COPY --chown=root:root research/mine.py research/upgrades.py research/run_check.py research/known_breaks.py /app/research/
+COPY --chown=root:root research/mine.py research/upgrades.py research/run_check.py research/known_breaks.py research/apps.py /app/research/
 
 ENV PIPBREAK_SAMPLE=/data/sample.json \
     PIPBREAK_WORK=/work \
