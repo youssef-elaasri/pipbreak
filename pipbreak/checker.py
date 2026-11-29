@@ -836,9 +836,50 @@ def guarded_nodes(tree: ast.Module) -> set[ast.AST]:
                             if not probed or (isinstance(n, (ast.Attribute, ast.Call)) and uses_any(n, probed)):
                                 guarded.update(ast.walk(n))
                     break
+    # `with suppress(Exception): from x import New; return New` then `from x import old`: what
+    # follows a try that returns is the fallback for versions where the try failed.
+    for node in ast.walk(tree):
+        for field in ("body", "orelse", "finalbody"):
+            stmts = getattr(node, field, None)
+            if isinstance(stmts, list):
+                for i, stmt in enumerate(stmts):
+                    if is_returning_try(stmt):
+                        for rest in stmts[i + 1:]:
+                            guarded.update(ast.walk(rest))
+                        break
     for func in import_hints(tree):
         guarded.update(ast.walk(func))
+    # With `from __future__ import annotations` no annotation is ever evaluated: weblate's
+    # `objhash: hashlib._Hash` names a class that only exists in typeshed.
+    if any(isinstance(n, ast.ImportFrom) and n.module == "__future__" and any(a.name == "annotations" for a in n.names)
+           for n in tree.body):
+        for node in ast.walk(tree):
+            for ann in annotations_of(node):
+                guarded.update(ast.walk(ann))
     return guarded
+
+
+def annotations_of(node: ast.AST) -> list[ast.expr]:
+    if isinstance(node, ast.arg) and node.annotation:
+        return [node.annotation]
+    if isinstance(node, (ast.FunctionDef, ast.AsyncFunctionDef)) and node.returns:
+        return [node.returns]
+    if isinstance(node, ast.AnnAssign):
+        return [node.annotation]
+    return []
+
+
+def is_returning_try(stmt: ast.AST) -> bool:
+    """A `try` or `with suppress(...)` whose body returns, and whose failure falls through."""
+    if not isinstance(stmt, (ast.With, ast.Try)) or not isinstance(stmt.body[-1], ast.Return):
+        return False
+    if isinstance(stmt, ast.With):
+        return any(isinstance(item.context_expr, ast.Call)
+                   and decorator_name(item.context_expr.func).endswith("suppress") for item in stmt.items)
+    if isinstance(stmt, ast.Try):
+        return bool(stmt.handlers) and all(
+            not any(isinstance(n, (ast.Return, ast.Raise)) for n in h.body) for h in stmt.handlers)
+    return False
 
 
 def probed_objects(test: ast.AST) -> set[str]:
@@ -893,6 +934,10 @@ def store_counts(tree: ast.AST) -> Counter:
     return counts
 
 
+def is_mangled(name: str) -> bool:
+    return name.startswith("__") and not name.endswith("__")
+
+
 def walk_scope(body: list[ast.AST]):
     """ast.walk over one scope's statements (parents first), not descending into nested scopes."""
     stack = list(reversed(body))
@@ -926,6 +971,7 @@ class FileChecker(ast.NodeVisitor):
         self.local_classes: dict[str, LocalClass] = {}
         self.scopes: list[dict] = []
         self.class_stack: list[LocalClass | None] = []
+        self.class_names: list[str] = []  # lexically enclosing classes, for name mangling
         self.findings: list[Finding] = []
         self.guarded = guarded_nodes(self.tree)
         self.stores = store_counts(self.tree)
@@ -983,6 +1029,11 @@ class FileChecker(ast.NodeVisitor):
     def report_missing_member(self, node: ast.AST, owner, name: str, value, what: str):
         module = owner_module(owner)
         if re.search(r"(^|\.)six\.moves\b", module):  # its contents depend on the platform (winreg)
+            return
+        if inspect.ismodule(owner) and getattr(owner, "__file__", None) is None and hasattr(owner, "__path__"):
+            # `from google.cloud import storage`: a namespace package has no contents of its own,
+            # so the name is a distribution that isn't installed (google-cloud-storage).
+            self.report(node, "error", "API001", f"package '{owner.__name__}.{name}' is not installed in this environment")
             return
         where = self.env.label(module)
         if type(value) is Removed:
@@ -1252,6 +1303,9 @@ class FileChecker(ast.NodeVisitor):
                 value = self.lookup_name(expr.id)
             elif isinstance(expr, ast.Call):
                 value = self.call_result(expr)
+            elif isinstance(expr, ast.Attribute) and self.class_names and is_mangled(expr.attr):
+                # `Socket.__handle` in a class body is really `Socket._Admin__handle`, set elsewhere.
+                value = None
             elif isinstance(expr, ast.Attribute):
                 base = self.resolve(expr.value)
                 value = None if base is None else self.resolve_member(expr, base)
@@ -1400,8 +1454,10 @@ class FileChecker(ast.NodeVisitor):
             self.visit(child)
         local = self.local_classes.get(node.name)
         self.class_stack.append(local if local is not None and local.node is node else None)
+        self.class_names.append(node.name)
         for stmt in node.body:
             self.visit(stmt)
+        self.class_names.pop()
         self.class_stack.pop()
 
     def visit_FunctionDef(self, node: ast.FunctionDef):
@@ -1515,6 +1571,11 @@ class FileChecker(ast.NodeVisitor):
         has_star = any(isinstance(a, ast.Starred) for a in node.args)
         if inspect.Parameter.VAR_POSITIONAL not in kinds and not has_star:
             max_positional = sum(p.kind in (p.POSITIONAL_ONLY, p.POSITIONAL_OR_KEYWORD) for p in params)
+            if (inspect.isbuiltin(func) and module.split(".")[0] not in sys.stdlib_module_names | {"builtins"}):
+                # A third-party C function's hand-written text signature can be stricter than its
+                # parser: numpy 2.5 says `arange(start, /, stop, step, *, dtype)` but takes dtype
+                # positionally. (The stdlib's come from Argument Clinic and are exact.)
+                max_positional = sum(p.kind is not p.VAR_KEYWORD for p in params)
             if len(node.args) > max_positional:
                 self.report(node, "error", "API004",
                             f"{name}() takes at most {max_positional} positional argument(s) "

@@ -338,6 +338,66 @@ class NoFalsePositives(unittest.TestCase):
     def test_rebound_name_is_not_tracked(self):
         self.assertEqual(codes("import json\njson = make_thing()\njson.parse\n"), [])
 
+    def test_private_names_in_a_class_are_mangled(self):
+        # python-socketio: `Socket.__handle` inside class InstrumentedServer is `Socket._InstrumentedServer__handle`.
+        source = """
+            import os
+            class Instrumented:
+                def install(self):
+                    os.handle = os.__handle
+        """
+        self.assertEqual(codes(source), [])
+
+    def test_private_names_outside_a_class_are_checked(self):
+        self.assertEqual(codes("import os\nos.__made_up\n"), ["API002"])
+
+    def test_fallback_after_a_suppressed_return(self):
+        # django-dbbackup: the old Django API is only reached when the new one failed to import.
+        source = """
+            import contextlib
+            def storage():
+                with contextlib.suppress(Exception):
+                    from os import path
+                    return path
+                from os import made_up_old
+                return made_up_old
+            def other():
+                try:
+                    from os import path
+                    return path
+                except ImportError:
+                    pass
+                import os
+                return os.made_up_old()
+        """
+        self.assertEqual(codes(source), [])
+
+    def test_code_after_a_try_that_does_not_return_is_checked(self):
+        source = """
+            import os
+            def f():
+                try:
+                    x = 1
+                except Exception:
+                    pass
+                os.made_up()
+        """
+        self.assertEqual(codes(source), ["API002"])
+
+    def test_lazy_annotations_are_not_evaluated(self):
+        # weblate: `objhash: hashlib._Hash` names a class that only exists in typeshed.
+        source = """
+            from __future__ import annotations
+            import os
+            def f(x: os.MadeUp) -> os.AlsoMadeUp:
+                y: os.Nope = 1
+        """
+        self.assertEqual(codes(source), [])
+        self.assertEqual(codes("import os\ndef f(x: os.MadeUp): pass\n"), ["API002"])
+
+    def test_stdlib_builtin_positional_limits_are_kept(self):
+        self.assertEqual(codes("sorted([1], None, False)\n"), ["API004"])
+
     def test_ignore_comment(self):
         self.assertEqual(codes("import json\njson.parse('{}')  # pipbreak: ignore\n"), [])
 
@@ -978,6 +1038,13 @@ class InstalledPackages(unittest.TestCase):
     def test_uninstalled_piece_of_a_namespace_is_an_optional_extra(self):
         findings = check_installed({"nsp.one"})[0]
         self.assertEqual([f.path for f in findings], ["nsp/two/__init__.py"])
+
+    def test_missing_piece_of_a_namespace_is_not_installed(self):
+        # `from google.cloud import storage` without google-cloud-storage installed.
+        [f] = check_source("from nsp import absent\n")
+        self.assertEqual((f.code, f.message), ("API001", "package 'nsp.absent' is not installed in this environment"))
+        [f] = check_source("import nsp.one\nnsp.absent\n")
+        self.assertEqual(f.code, "API001")
 
     def test_shared_top_level_owner_does_not_depend_on_install_order(self):
         self.assertEqual(distribution_of({"top": ["zed", "core"]}, "top.sub"), "core")
